@@ -1,0 +1,474 @@
+{
+  "htmlLang": "pt-PT",
+  "pageTitle": "Elisângelo Freire — Analista de Cibersegurança em Formação | Operações de Segurança · Linux · Segurança na Cloud Azure",
+  "metaDescription": "Antigo docente e formador informático em transição para a cibersegurança em França. A desenvolver competências em segurança Linux, monitorização, análise de incidentes e Segurança na Cloud Microsoft Azure.",
+  "a11y": {
+    "skipToContent": "Saltar para o conteúdo principal",
+    "enableDarkMode": "Ativar modo escuro",
+    "enableLightMode": "Ativar modo claro",
+    "openMenu": "Abrir menu de navegação",
+    "closeMenu": "Fechar menu de navegação",
+    "closeDialog": "Fechar janela",
+    "languageSelector": "Selecionar idioma do website",
+    "githubProfile": "Ver perfil no GitHub",
+    "linkedinProfile": "Ver perfil no LinkedIn",
+    "credlyProfile": "Ver credenciais no Credly",
+    "sharePortfolio": "Partilhar este portefólio"
+  },
+  "profile": {
+    "positioning": "Analista de Cibersegurança em Formação",
+    "location": "Marselha, França"
+  },
+  "nav": {
+    "home": "Início",
+    "about": "Sobre",
+    "skills": "Competências",
+    "portfolio": "Portefólio",
+    "labs": "Laboratórios Cyber",
+    "journey": "Percurso Técnico",
+    "certifications": "Certificações",
+    "experience": "Experiência",
+    "blog": "Blog Técnico",
+    "contact": "Contacto"
+  },
+  "actions": {
+    "downloadCv": "Obter CV",
+    "explorePortfolio": "Explorar Portefólio",
+    "viewGitHub": "Ver GitHub",
+    "contactMe": "Contactar",
+    "shareProfile": "Partilhar Perfil",
+    "viewAllPortfolio": "Ver portefólio completo →",
+    "viewLearningJourney": "Ver Percurso de Aprendizagem →",
+    "close": "Fechar",
+    "copy": "Copiar"
+  },
+  "home": {
+    "eyebrow": "Transição de Carreira",
+    "headline": "Analista de Cibersegurança em Formação",
+    "subtitle": "Operações de Segurança · Linux · Segurança na Cloud Azure",
+    "introParagraphs": [
+      "Antigo docente e formador informático em transição para a cibersegurança, com mais de nove anos de experiência no ensino aliados à prática em suporte técnico, manutenção de sistemas e sensibilização em segurança.",
+      "Encontro-me a desenvolver competências práticas em segurança Linux, monitorização de segurança e análise de incidentes, com foco a longo prazo em Segurança na Cloud Microsoft Azure.",
+      "Procuro a minha primeira oportunidade profissional em cibersegurança e operações de segurança em França."
+    ],
+    "focusHeading": "Foco Atual",
+    "focusGroups": [
+      {
+        "id": "learning",
+        "heading": "Em Aprendizagem",
+        "statusLabel": "Em curso",
+        "items": [
+          "Google Cybersecurity Professional Certificate",
+          "Segurança Linux",
+          "Operações SOC"
+        ]
+      },
+      {
+        "id": "completed",
+        "heading": "Concluídos Recentemente",
+        "statusLabel": "Concluído",
+        "items": [
+          "Google AI Professional Certificate",
+          "Accelerate Your Job Search with AI"
+        ]
+      },
+      {
+        "id": "objective",
+        "heading": "Objetivo de Carreira",
+        "statusLabel": "Meta a longo prazo",
+        "items": [
+          "Engenheiro de Segurança na Cloud Microsoft Azure"
+        ]
+      }
+    ],
+    "stats": {
+      "completedCyberProjects": "Projetos de Cibersegurança Documentados",
+      "documentedLabs": "Laboratórios de Cibersegurança Documentados",
+      "publishedArticles": "Artigos Técnicos Publicados",
+      "educationYears": "Anos na Educação",
+      "publicRepos": "Repositórios Públicos no GitHub",
+      "googleCredentials": "Certificações Google Concluídas",
+      "languages": "Idiomas"
+    },
+    "featuredHeading": "Repositórios em Destaque",
+    "featuredSubtitle": "Seleção de repositórios públicos de desenvolvimento web documentados com transparência enquanto novos projetos de cibersegurança são desenvolvidos."
+  },
+  "about": {
+    "kicker": "02 · Percurso e Posicionamento",
+    "title": "Sobre a Minha Transição",
+    "leadQuote": "Boas operações de segurança e um bom ensino assentam nos mesmos alicerces: estrutura clara, priorização serena e capacidade de tornar compreensíveis problemas complexos.",
+    "introParagraph": "Sou um profissional em transição de carreira para a cibersegurança, residente em Marselha, França. Durante mais de nove anos trabalhei na educação — a lecionar Português, coordenar programas, acompanhar turmas como tutor, gerir horários, redigir documentação clara e resolver problemas sob pressão. Em paralelo, ministrei formação informática básica e avançada e assegurei manutenção de sistemas Windows, Linux e redes locais. Hoje trago essa disciplina para a cibersegurança enquanto trabalho a tempo inteiro na construção civil e prossigo os meus estudos.",
+    "highlightsHeading": "O que trago a uma equipa de segurança:",
+    "highlights": [
+      {
+        "label": "Comunicação e coordenação:",
+        "detail": "Mais de nove anos no ensino, coordenação académica, tutoria de turma e formação informática / sensibilização em segurança."
+      },
+      {
+        "label": "Prática técnica no terreno:",
+        "detail": "Manutenção Windows e Linux (Ubuntu), experiência em system hardening, proteção de endpoints, remoção de malware, recuperação de dados, diagnóstico de rede e manutenção de cablagem LAN / RJ45."
+      },
+      {
+        "label": "Preparação para SOC:",
+        "detail": "Laboratório doméstico em contentores com Wazuh SIEM e Linux auditd (familiaridade com Ubuntu, Docker, LXD/LXC) para praticar monitorização, análise de logs e resposta a incidentes."
+      },
+      {
+        "label": "Aprendizagem contínua:",
+        "detail": "Google AI Professional Certificate e Accelerate Your Job Search with AI concluídos; atualmente a frequentar Assets, Threats, and Vulnerabilities no Google Cybersecurity Professional Certificate."
+      }
+    ],
+    "webBridgeHeading": "Como o Desenvolvimento Web Fortalece a Segurança",
+    "webBridgeText": "O percurso autodidata em desenvolvimento web desde 2020 (HTML, CSS, JavaScript e Git/GitHub) representa uma base técnica sólida para segurança aplicacional, código seguro, automação, DevSecOps e segurança na cloud.",
+    "closingParagraphs": [
+      "Objetivos imediatos: Analista Júnior de Cibersegurança, Analista SOC Nível 1, Técnico de Segurança IT ou Analista de Segurança da Informação. Objetivo a longo prazo: Engenheiro de Segurança na Cloud especializado em Microsoft Azure.",
+      "Acolho com entusiasmo contactos com recrutadores, líderes de SOC, profissionais de segurança na cloud e organizações que apoiam profissionais em transição de carreira."
+    ]
+  },
+  "skills": {
+    "kicker": "03 · Competências com Evidência",
+    "title": "Competências Técnicas e Transferíveis",
+    "subtitle": "Organizadas por domínio com níveis baseados em evidências reais — sem barras arbitrárias de percentagem.",
+    "evidenceLabel": "Evidência associada:",
+    "viewCertificate": "Ver Certificado",
+    "certifiedLabel": "Certificado",
+    "levels": {
+      "learning": "Em aprendizagem",
+      "foundational": "Fundamental",
+      "hands-on": "Prática técnica",
+      "applied": "Aplicado",
+      "professional": "Experiência profissional"
+    },
+    "categories": {
+      "operating-systems": "Sistemas Operativos",
+      "networking": "Redes",
+      "cybersecurity": "Cibersegurança",
+      "security-operations": "Operações de Segurança (SOC)",
+      "cloud-security": "Segurança na Cloud",
+      "programming-scripting": "Programação e Scripting",
+      "web-development": "Desenvolvimento Web",
+      "containers": "Contentores",
+      "version-control": "Controlo de Versões",
+      "artificial-intelligence": "Inteligência Artificial",
+      "communication-teaching": "Comunicação e Ensino"
+    }
+  },
+  "portfolio": {
+    "kicker": "04 · Repositórios Curados",
+    "title": "Portefólio Técnico",
+    "subtitle": "Do Desenvolvimento Web à Cibersegurança e Segurança na Cloud.",
+    "transparencyNote": "As datas indicam atualizações nos repositórios GitHub e não datas de criação. Os repositórios educativos são apresentados com atribuição original e sem alegar prontidão para produção.",
+    "filters": {
+      "all": "Todos os Projetos",
+      "featured": "Em Destaque",
+      "cybersecurity": "Cibersegurança",
+      "azure-cloud-security": "Cloud Security Azure",
+      "linux-infrastructure": "Linux e Infraestrutura",
+      "automation-scripting": "Automação e Scripting",
+      "web-development": "Desenvolvimento Web",
+      "ai-technology": "IA e Tecnologia"
+    },
+    "controls": {
+      "technology": "Tecnologia",
+      "allTechnologies": "Todas as tecnologias",
+      "status": "Estado",
+      "allStatuses": "Todos os estados",
+      "type": "Tipo de projeto",
+      "allTypes": "Todos os tipos",
+      "year": "Ano de atualização",
+      "allYears": "Todos os anos",
+      "sort": "Ordenar por",
+      "sortFeatured": "Em destaque",
+      "sortRecent": "Mais recente",
+      "sortOldest": "Mais antigo",
+      "sortAlpha": "Ordem alfabética (A–Z)",
+      "reset": "Limpar filtros"
+    },
+    "statuses": {
+      "planned": "Planeado",
+      "in-progress": "Em curso",
+      "completed": "Concluído",
+      "maintaining": "Em manutenção",
+      "archived": "Arquivado",
+      "unverified": "Não auditado"
+    },
+    "types": {
+      "personal": "Projeto pessoal",
+      "educational": "Projeto educativo",
+      "laboratory": "Laboratório",
+      "case-study": "Caso de estudo",
+      "fork": "Fork educativo",
+      "open-source": "Contribuição open-source"
+    },
+    "card": {
+      "updated": "Atualizado",
+      "repoId": "Repo",
+      "github": "Repositório GitHub ↗",
+      "liveDemo": "Demo Online ↗",
+      "caseStudy": "Caso de Estudo"
+    },
+    "emptyState": "Nenhum projeto publicado corresponde aos filtros selecionados.",
+    "roadmapHeading": "Roteiro de Projetos Futuros (Planeados — Ainda Não Publicados)",
+    "roadmapSubtitle": "Arquitetura de dados preparada para os próximos projetos de cibersegurança, Linux, automação e segurança Azure, separados dos repositórios existentes.",
+    "caseStudy": {
+      "overview": "1. Visão Geral",
+      "problemStatement": "2. Definição do Problema",
+      "learningObjectives": "3. Objetivos de Aprendizagem",
+      "technologies": "4. Tecnologias",
+      "architecture": "5. Arquitetura",
+      "implementation": "6. Implementação",
+      "securityConsiderations": "7. Considerações de Segurança",
+      "testing": "8. Testes",
+      "resultsAndEvidence": "9. Resultados e Evidências",
+      "challenges": "10. Desafios",
+      "lessonsLearned": "11. Lições Aprendidas",
+      "futureImprovements": "12. Melhorias Futuras",
+      "repository": "13. Repositório GitHub",
+      "verificationNote": "Nota de Verificação e Âmbito"
+    }
+  },
+  "labs": {
+    "kicker": "05 · Prática Técnica",
+    "title": "Laboratórios de Cibersegurança",
+    "subtitle": "Laboratórios domésticos e exercícios técnicos documentados. Dados privados, credenciais e telemetria sensível são estritamente excluídos.",
+    "allCategories": "Todas as Categorias",
+    "categories": {
+      "linux-security": "Segurança Linux",
+      "networking": "Redes",
+      "soc-operations": "Operações SOC",
+      "siem-log-analysis": "SIEM e Análise de Logs",
+      "python-cybersecurity": "Python para Cibersegurança",
+      "docker-containers": "Docker e Contentores",
+      "microsoft-azure": "Microsoft Azure",
+      "iam": "Gestão de Identidades (IAM)",
+      "cloud-security": "Segurança na Cloud",
+      "security-awareness": "Sensibilização em Segurança"
+    },
+    "fields": {
+      "date": "Período",
+      "difficulty": "Nível",
+      "duration": "Duração",
+      "environment": "Ambiente",
+      "tools": "Ferramentas",
+      "objectives": "Objetivos de Aprendizagem",
+      "implementation": "Implementação",
+      "evidence": "Evidências",
+      "results": "Resultados",
+      "lessons": "Lições Aprendidas",
+      "relatedSkills": "Competências Relacionadas",
+      "github": "Ver Repositório do Lab ↗"
+    },
+    "emptyState": "Ainda não existem laboratórios publicados nesta categoria."
+  },
+  "journey": {
+    "kicker": "06 · Evolução Técnica",
+    "title": "Percurso de Aprendizagem",
+    "subtitle": "Uma evolução coerente desde os fundamentos de HTML/CSS em 2020, passando por JavaScript, IA e cibersegurança até à Engenharia de Segurança na Cloud Azure."
+  },
+  "certifications": {
+    "kicker": "07 · Qualificações e Roteiro",
+    "title": "Certificações e Formação",
+    "subtitle": "Separação clara entre qualificações académicas, técnicas e linguísticas concluídas, estudos em curso e certificações planeadas.",
+    "tabs": {
+      "all": "Todas",
+      "completed": "Concluídas",
+      "inProgress": "Em Curso",
+      "planned": "Planeadas"
+    },
+    "allCategories": "Todas as Categorias",
+    "categories": {
+      "academic": "Formação Académica",
+      "professional": "Formação Profissional",
+      "cybersecurity": "Cibersegurança",
+      "ai": "Inteligência Artificial",
+      "career": "Desenvolvimento de Carreira",
+      "languages": "Idiomas",
+      "cloud": "Computação na Cloud"
+    },
+    "types": {
+      "academic": "Qualificação Académica",
+      "technical": "Qualificação Técnica",
+      "certification": "Certificado Profissional",
+      "language": "Certificação Linguística",
+      "course": "Curso / Formação"
+    },
+    "statuses": {
+      "completed": "Concluído",
+      "in-progress": "Em curso",
+      "planned": "Planeado"
+    },
+    "fields": {
+      "issuer": "Entidade Emissora",
+      "platform": "Plataforma",
+      "completedDate": "Conclusão",
+      "expirationDate": "Validade",
+      "level": "Nível",
+      "skills": "Competências",
+      "status": "Estado"
+    },
+    "actions": {
+      "viewCertificate": "Ver Certificado ↗",
+      "verifyCredential": "Verificar Credencial ↗"
+    },
+    "hoverHint": "Passe o cursor para ampliar no computador ou clique para abrir o visualizador",
+    "imageAlt": "Documento de certificado para",
+    "certificateIconLabel": "Registo de qualificação verificado",
+    "inProgressNotice": "Formação em curso — certificado ainda não atribuído.",
+    "emptyState": "Nenhuma certificação corresponde aos filtros selecionados.",
+    "lightbox": {
+      "title": "Visualizador de Certificados",
+      "close": "Fechar visualizador de certificados",
+      "zoomIn": "Aumentar zoom",
+      "zoomOut": "Reduzir zoom",
+      "resetZoom": "Repor zoom",
+      "fullscreen": "Ecrã inteiro",
+      "exitFullscreen": "Sair do ecrã inteiro",
+      "prevCert": "Certificado anterior",
+      "nextCert": "Próximo certificado",
+      "prevImage": "Imagem anterior",
+      "nextImage": "Próxima imagem",
+      "imageOf": "Imagem {current} de {total}",
+      "keyboardHint": "Teclas: Esc fechar · ←/→ navegar · +/- zoom · 0 repor",
+      "fallbackNotice": "Não foi possível carregar a imagem do certificado."
+    },
+    "privacyNote": "Apenas são apresentadas qualificações públicas verificadas e metas públicas. Notas privadas, pontuações e registos de candidaturas permanecem fora do site."
+  },
+  "experience": {
+    "kicker": "08 · Histórico Profissional",
+    "title": "Experiência Profissional",
+    "subtitle": "Mais de nove anos de ensino, coordenação académica, formação informática, manutenção de equipamentos e vigilância operacional.",
+    "languagesHeading": "Idiomas e Comunicação",
+    "cefrSubheading": "Detalhe de Proficiência (QECR)",
+    "languagesNote": "Resumo alinhado com o Quadro Europeu Comum de Referência para as Línguas (A1–C2) e certificações linguísticas concluídas.",
+    "certifiedBadge": "Certificado CLOE",
+    "viewCertificate": "Ver Certificado",
+    "table": {
+      "language": "Língua",
+      "listening": "Compreensão oral",
+      "reading": "Leitura",
+      "interaction": "Interação",
+      "writing": "Escrita"
+    }
+  },
+  "blog": {
+    "kicker": "09 · Escrita Técnica",
+    "title": "Blog Técnico",
+    "subtitle": "Espaço editorial estruturado para notas de laboratórios, administração Linux, segurança Azure, segurança web e transição de carreira.",
+    "allCategories": "Todos os Temas",
+    "categories": {
+      "cybersecurity": "Cibersegurança",
+      "linux": "Linux",
+      "azure": "Microsoft Azure",
+      "web-security": "Segurança Web",
+      "programming": "Programação",
+      "ai": "Inteligência Artificial",
+      "career-transition": "Transição de Carreira"
+    },
+    "emptyTitle": "Ainda sem artigos publicados",
+    "emptyBody": "Em vez de publicar textos fictícios ou provisórios, cada artigo será publicado apenas após revisão rigorosa e validação prática em laboratório.",
+    "plannedHeading": "Temas Planeados",
+    "readingTime": "min de leitura",
+    "readArticle": "Ler artigo →",
+    "tocHeading": "Índice",
+    "relatedProjectsHeading": "Projetos Relacionados",
+    "referencesHeading": "Referências"
+  },
+  "contact": {
+    "kicker": "10 · Comunicação Direta",
+    "title": "Contactar",
+    "intro": "Disponível para oportunidades de Analista Júnior de Cibersegurança, Analista SOC Nível 1, Técnico de Segurança IT ou Analista de Segurança da Informação em Marselha, em França ou em regime remoto.",
+    "emailLabel": "E-mail",
+    "locationLabel": "Localização",
+    "locationValue": "Marselha, França · Presencial, Híbrido e Remoto",
+    "copiedEmail": "Endereço de e-mail copiado para a área de transferência.",
+    "copiedDraft": "Mensagem formatada copiada para a área de transferência.",
+    "form": {
+      "nameLabel": "Nome completo",
+      "namePlaceholder": "O seu nome",
+      "emailLabel": "Endereço de e-mail",
+      "emailPlaceholder": "nome@organizacao.pt",
+      "topicLabel": "Tema do contacto",
+      "topics": {
+        "soc": "Analista SOC Nível 1 / Cibersegurança Júnior",
+        "tech": "Técnico de Segurança IT / Analista InfoSec",
+        "azure": "Cloud Security Azure / Mentoria",
+        "other": "Outro contacto profissional"
+      },
+      "subjectLabel": "Assunto",
+      "subjectPlaceholder": "Entrevista ou colaboração",
+      "messageLabel": "Mensagem",
+      "messagePlaceholder": "Partilhe detalhes sobre a função, equipa ou oportunidade...",
+      "submit": "Preparar e enviar e-mail",
+      "helper": "Abre o cliente de e-mail predefinido localmente — sem servidores externos nem rastreamento.",
+      "openMailApp": "Abrir aplicação de e-mail",
+      "copyDraft": "Copiar mensagem",
+      "readyMessage": "A mensagem para elisfreire1@gmail.com está pronta. Utilize os botões abaixo caso a aplicação de e-mail não tenha aberto automaticamente.",
+      "errors": {
+        "name": "Por favor, introduza o seu nome.",
+        "email": "Por favor, introduza um endereço de e-mail válido.",
+        "subject": "Por favor, introduza um assunto.",
+        "message": "Por favor, escreva uma mensagem com pelo menos 10 caracteres."
+      }
+    }
+  },
+  "cvModal": {
+    "kicker": "Curriculum Vitae · Pré-visualização Protegida",
+    "title": "Elisângelo Afonseca Freire",
+    "versionLabel": "Idioma do CV:",
+    "enVersion": "CV Inglês",
+    "frVersion": "CV Francês",
+    "requestPdf": "Solicitar Acesso ao PDF",
+    "downloadPdf": "Transferir PDF Oficial",
+    "printBlockedToast": "A impressão direta está desativada. Utilize «Solicitar Acesso ao PDF» para pedir o ficheiro oficial.",
+    "printBlockedTitle": "Documento Protegido — Autorização Necessária",
+    "printBlockedText": "A impressão ou gravação direta desta pré-visualização está desativada. Solicite acesso autorizado ao PDF oficial (Inglês ou Francês) através de elisfreire1@gmail.com.",
+    "privacyFooter": "Pré-visualização apenas de leitura (telefone e data de nascimento omitidos). As versões oficiais em PDF (Inglês e Francês) são partilhadas mediante autorização.",
+    "requestPanel": {
+      "kicker": "Acesso Autorizado ao PDF",
+      "title": "Solicitar o CV Oficial em Inglês ou Francês (PDF)",
+      "description": "A impressão direta no navegador está desativada para proteger dados pessoais. Indique o seu nome e organização para solicitar acesso ao ficheiro PDF oficial.",
+      "nameLabel": "O Seu Nome",
+      "orgLabel": "Organização / Função",
+      "orgPlaceholder": "Empresa ou Recrutador",
+      "sendEmail": "Solicitar por E-mail",
+      "openCloud": "Abrir Pedido na Cloud",
+      "copyRequest": "Copiar Pedido",
+      "validationError": "Por favor, indique o seu nome e organização ou função.",
+      "readyFeedback": "Pedido de acesso preparado para elisfreire1@gmail.com.",
+      "copiedToast": "Texto do pedido de acesso copiado."
+    }
+  },
+  "shareModal": {
+    "kicker": "Partilhar Portefólio",
+    "title": "Partilhar o Perfil de Elisângelo Freire",
+    "description": "Partilhe esta ligação com recrutadores, líderes de SOC ou colegas de cibersegurança.",
+    "copyLink": "Copiar Ligação",
+    "linkedin": "Partilhar no LinkedIn",
+    "email": "Partilhar por E-mail",
+    "copiedToast": "Ligação do portefólio copiada para a área de transferência.",
+    "shareText": "Elisângelo Freire — Analista de Cibersegurança em Formação | Operações de Segurança · Linux · Segurança na Cloud Azure"
+  },
+  "footer": {
+    "subtitle": "Analista de Cibersegurança em Formação · Operações de Segurança · Linux · Segurança na Cloud Azure",
+    "backToTop": "Voltar ao topo",
+    "security": "Política de Segurança"
+  },
+  "pages": {
+    "backToHome": "← Voltar ao portefólio",
+    "allArticles": "Todos os artigos",
+    "allProjects": "Todos os projetos",
+    "allLabs": "Todos os laboratórios",
+    "standaloneCv": "Abrir página do CV",
+    "breadcrumbsLabel": "Navegação estrutural",
+    "copyCode": "Copiar código",
+    "codeCopied": "Código copiado para a área de transferência.",
+    "publishedOn": "Publicado em",
+    "updatedOn": "Atualizado em",
+    "translation": {
+      "originalLanguage": "Idioma original",
+      "availableLanguages": "Idiomas disponíveis",
+      "fallbackNotice": "Este artigo encontra-se atualmente apresentado no idioma original enquanto a versão em português europeu é revista ou gerada.",
+      "machineTranslatedNotice": "Traduzido automaticamente a partir do artigo original, preservando blocos de código e terminologia técnica.",
+      "reviewedNotice": "Tradução revista e aprovada."
+    }
+  }
+}

@@ -1,0 +1,62 @@
+{
+  "categories": [
+    "cybersecurity",
+    "linux",
+    "azure",
+    "web-security",
+    "programming",
+    "ai",
+    "career-transition"
+  ],
+  "articles": [],
+  "plannedTopics": [
+    {
+      "id": "draft-education-to-soc",
+      "category": "career-transition",
+      "status": "planned",
+      "title": {
+        "en": "From Nine Years in Education to SOC Tier 1: Transferable Disciplines",
+        "fr": "De neuf ans d'enseignement au SOC Niveau 1 : compétences transférables",
+        "pt": "De nove anos no ensino ao SOC Nível 1: competências transferíveis"
+      },
+      "description": {
+        "en": "How clear documentation, calm prioritization, and program coordination translate into structured alert triage.",
+        "fr": "Comment la documentation claire, la priorisation sereine et la coordination se traduisent en triage d'alertes structuré.",
+        "pt": "Como a documentação clara, priorização serena e coordenação se traduzem em triagem estruturada de alertas."
+      },
+      "tags": ["SOC", "Career Transition", "Documentation"]
+    },
+    {
+      "id": "draft-wazuh-auditd-lab",
+      "category": "linux",
+      "status": "planned",
+      "title": {
+        "en": "Building a Containerized Wazuh SIEM and Linux auditd Home Lab",
+        "fr": "Mettre en place un laboratoire domestique conteneurisé Wazuh SIEM et Linux auditd",
+        "pt": "Construir um laboratório doméstico em contentores com Wazuh SIEM e Linux auditd"
+      },
+      "description": {
+        "en": "Notes on lab isolation, Ubuntu telemetry collection, and reading authentication and audit events responsibly.",
+        "fr": "Notes sur l'isolation du laboratoire, la collecte de télémétrie Ubuntu et la lecture d'événements d'audit.",
+        "pt": "Notas sobre isolamento de laboratório, recolha de telemetria Ubuntu e leitura de eventos de auditoria."
+      },
+      "tags": ["Wazuh", "Linux", "auditd", "Docker"]
+    },
+    {
+      "id": "draft-web-dev-to-appsec",
+      "category": "web-security",
+      "status": "planned",
+      "title": {
+        "en": "Why Static Web Development Foundations Strengthen Application Security Thinking",
+        "fr": "Pourquoi les bases du développement web statique renforcent l'approche sécurité applicative",
+        "pt": "Porque os fundamentos de desenvolvimento web estático fortalecem a visão de segurança aplicacional"
+      },
+      "description": {
+        "en": "Connecting safe DOM rendering, Content Security Policy, and minimal dependencies to defensive engineering.",
+        "fr": "Relier le rendu DOM sûr, la Content Security Policy et la réduction des dépendances à l'ingénierie défensive.",
+        "pt": "Ligar renderização DOM segura, Content Security Policy e redução de dependências à engenharia defensiva."
+      },
+      "tags": ["AppSec", "CSP", "Web Security"]
+    }
+  ]
+}

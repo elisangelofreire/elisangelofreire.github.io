@@ -1,0 +1,252 @@
+{
+  "positions": [
+    {
+      "id": "exp-samm",
+      "period": {
+        "en": "June 2025",
+        "fr": "Juin 2025",
+        "pt": "Junho 2025"
+      },
+      "location": "Marseille, France",
+      "role": {
+        "en": "Private Security Intern",
+        "fr": "Sécurité Privée (Stage)",
+        "pt": "Segurança Privada (Estágio)"
+      },
+      "organization": "SAMM Sécurité — Carrefour Market (Rouet & Castellane)",
+      "bullets": {
+        "en": [
+          "Monitored CCTV camera feeds and site access points with sustained situational awareness",
+          "Applied structured observation, incident vigilance, and calm escalation procedures",
+          "Assisted, oriented, and communicated clearly with visitors under dynamic retail conditions"
+        ],
+        "fr": [
+          "Contrôle des caméras de vidéosurveillance et surveillance des accès avec vigilance continue",
+          "Application de procédures d'observation structurée et de gestion sereine des situations imprévues",
+          "Accueil, orientation et renseignement des clients dans un environnement à fort flux"
+        ],
+        "pt": [
+          "Monitorização de câmaras de videovigilância e controlo de acessos com atenção contínua",
+          "Aplicação de procedimentos de observação estruturada e gestão serena de situações imprevistas",
+          "Acolhimento, orientação e comunicação clara com clientes em ambiente dinâmico"
+        ]
+      }
+    },
+    {
+      "id": "exp-ldr",
+      "period": {
+        "en": "2013 – 2024",
+        "fr": "2013 – 2024",
+        "pt": "2013 – 2024"
+      },
+      "location": "Praia, Cabo Verde",
+      "role": {
+        "en": "Portuguese Language Teacher, Academic Coordinator & Class Tutor",
+        "fr": "Professeur de Langue Portugaise, Coordinateur Pédagogique & Tuteur de Classe",
+        "pt": "Professor de Língua Portuguesa, Coordenador Pedagógico e Diretor/Tutor de Turma"
+      },
+      "organization": "Ministry of Education of Cabo Verde — Lycée Domingos Ramos (LDR)",
+      "bullets": {
+        "en": [
+          "Over nine years teaching communication, expression, and literature while translating complex material clearly",
+          "Served as academic coordinator and class tutor: managing schedules, aligning teams, and writing clear documentation",
+          "Strengthened calm prioritization, stakeholder communication, and problem-solving under pressure"
+        ],
+        "fr": [
+          "Plus de neuf ans d'enseignement de la communication, de l'expression et de la littérature avec une pédagogie structurée",
+          "Coordinateur de discipline et tuteur de classe : gestion de plannings, alignement des équipes et rédaction de documentation claire",
+          "Développement d'une priorisation sereine et de la résolution de problèmes sous pression"
+        ],
+        "pt": [
+          "Mais de nove anos a lecionar comunicação, expressão e literatura com clareza estrutural",
+          "Coordenador de disciplina e tutor de turma: gestão de horários, alinhamento de equipas e documentação rigorosa",
+          "Consolidação de priorização calma, comunicação clara e resolução de problemas sob pressão"
+        ]
+      }
+    },
+    {
+      "id": "exp-fif",
+      "period": {
+        "en": "2016 – 2018",
+        "fr": "2016 – 2018",
+        "pt": "2016 – 2018"
+      },
+      "location": "Praia, Cabo Verde",
+      "role": {
+        "en": "IT Coordinator, Trainer & Workstation Maintenance Technician",
+        "fr": "Coordinateur, Formateur Informatique & Maintenance des Postes",
+        "pt": "Coordenador, Formador Informático e Manutenção de Equipamentos"
+      },
+      "organization": "FIF — Fondation l'Enfant Heureux (NGO)",
+      "bullets": {
+        "en": [
+          "Delivered basic and advanced IT training alongside practical security awareness hygiene for users",
+          "Maintained Windows and Linux workstations, performed endpoint protection, malware removal, and data recovery",
+          "Diagnosed network issues and maintained LAN connectivity and RJ45 cabling"
+        ],
+        "fr": [
+          "Animation de formations informatiques de base et avancées incluant la sensibilisation aux bonnes pratiques de sécurité",
+          "Maintenance de postes Windows et Linux, protection des endpoints, suppression de malwares et récupération de données",
+          "Diagnostic réseau et maintenance des connexions LAN et câbles RJ45"
+        ],
+        "pt": [
+          "Ministração de formação informática básica e avançada, incluindo boas práticas de sensibilização em segurança",
+          "Manutenção de equipamentos Windows e Linux, proteção de endpoints, remoção de malware e recuperação de dados",
+          "Diagnóstico de rede e manutenção de ligações LAN e cablagem RJ45"
+        ]
+      }
+    },
+    {
+      "id": "exp-azm",
+      "period": {
+        "en": "2011 – 2013",
+        "fr": "2011 – 2013",
+        "pt": "2011 – 2013"
+      },
+      "location": "Praia, Cabo Verde",
+      "role": {
+        "en": "IT Trainer & HelpDesk Support Technician",
+        "fr": "Formateur Informatique & Technicien Support HelpDesk",
+        "pt": "Formador Informático e Técnico de Suporte HelpDesk"
+      },
+      "organization": "Espace Ouvert Safende — AZM (Associação Zé Moniz, NGO)",
+      "bullets": {
+        "en": [
+          "Coordinated user-centered IT training and provided day-to-day HelpDesk technical support to staff",
+          "Performed workstation maintenance, OS troubleshooting, endpoint hygiene, and local LAN support",
+          "Documented recurring technical issues to help non-technical users work safely and independently"
+        ],
+        "fr": [
+          "Coordination des formations informatiques utilisateurs et support technique HelpDesk quotidien au personnel",
+          "Entretien des ordinateurs, dépannage OS, hygiène des postes et support réseau local",
+          "Documentation des incidents récurrents pour accompagner les utilisateurs non techniques en toute autonomie"
+        ],
+        "pt": [
+          "Coordenação de formação informática orientada ao utilizador e assistência técnica HelpDesk diária a funcionários",
+          "Manutenção de computadores, diagnóstico de sistemas operativos, proteção de postes e suporte LAN",
+          "Documentação de ocorrências frequentes para apoiar utilizadores não técnicos com segurança e autonomia"
+        ]
+      }
+    },
+    {
+      "id": "exp-pension",
+      "period": {
+        "en": "2010 – 2012",
+        "fr": "2010 – 2012",
+        "pt": "2010 – 2012"
+      },
+      "location": "Praia, Cabo Verde",
+      "role": {
+        "en": "Assistant Concierge",
+        "fr": "Concierge (Assistant)",
+        "pt": "Concierge (Assistente)"
+      },
+      "organization": "Pension Vip",
+      "bullets": {
+        "en": [
+          "Coordinated guest inquiries, reservations, and local itinerary preparation with attention to service reliability"
+        ],
+        "fr": [
+          "Coordination des demandes clients, réservations et préparation d'activités avec rigueur et sens du service"
+        ],
+        "pt": [
+          "Coordenação de pedidos de clientes, reservas e preparação de visitas com rigor e orientação para o serviço"
+        ]
+      }
+    }
+  ],
+  "languageSummary": [
+    {
+      "id": "lang-pt",
+      "name": {
+        "en": "Portuguese",
+        "fr": "Portugais",
+        "pt": "Português"
+      },
+      "levelLabel": {
+        "en": "Advanced",
+        "fr": "Avancé",
+        "pt": "Avançado"
+      },
+      "certificateId": ""
+    },
+    {
+      "id": "lang-fr",
+      "name": {
+        "en": "French",
+        "fr": "Français",
+        "pt": "Francês"
+      },
+      "levelLabel": {
+        "en": "B1 Intermediate, CLOE Certified",
+        "fr": "B1 Intermédiaire, certifié CLOE",
+        "pt": "B1 Intermédio, Certificado CLOE"
+      },
+      "certificateId": "cloe-french-b1"
+    },
+    {
+      "id": "lang-en",
+      "name": {
+        "en": "English",
+        "fr": "Anglais",
+        "pt": "Inglês"
+      },
+      "levelLabel": {
+        "en": "Intermediate",
+        "fr": "Intermédiaire",
+        "pt": "Intermédio"
+      },
+      "certificateId": ""
+    }
+  ],
+  "languages": [
+    {
+      "name": {
+        "en": "Cape Verdean Creole",
+        "fr": "Créole capverdien",
+        "pt": "Crioulo Cabo-verdiano"
+      },
+      "listening": "Native",
+      "reading": "Native",
+      "interaction": "Native",
+      "writing": "Native",
+      "certificateId": ""
+    },
+    {
+      "name": {
+        "en": "Portuguese",
+        "fr": "Portugais",
+        "pt": "Português"
+      },
+      "listening": "C2",
+      "reading": "C2",
+      "interaction": "C1",
+      "writing": "C1",
+      "certificateId": ""
+    },
+    {
+      "name": {
+        "en": "French",
+        "fr": "Français",
+        "pt": "Francês"
+      },
+      "listening": "B1",
+      "reading": "B1",
+      "interaction": "B2",
+      "writing": "B1",
+      "certificateId": "cloe-french-b1"
+    },
+    {
+      "name": {
+        "en": "English",
+        "fr": "Anglais",
+        "pt": "Inglês"
+      },
+      "listening": "B1",
+      "reading": "B1",
+      "interaction": "A2",
+      "writing": "A2",
+      "certificateId": ""
+    }
+  ]
+}

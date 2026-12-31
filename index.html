@@ -1,0 +1,740 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests"
+  />
+  <title>Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security</title>
+  <meta
+    name="description"
+    content="Former educator and IT trainer transitioning into cybersecurity in France. Developing hands-on skills in Linux security, security monitoring, incident analysis, and Microsoft Azure Cloud Security."
+  />
+  <meta property="og:type" content="website" />
+  <meta property="og:site_name" content="Elisângelo Freire — Cybersecurity Portfolio" />
+  <meta property="og:title" content="Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security" />
+  <meta
+    property="og:description"
+    content="Former educator and IT trainer transitioning into cybersecurity. Linux security, security monitoring, incident analysis, and Microsoft Azure Cloud Security."
+  />
+  <meta name="twitter:card" content="summary" />
+  <meta name="twitter:title" content="Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security" />
+  <meta
+    name="twitter:description"
+    content="Professional cybersecurity portfolio and CV in English, French, and Portuguese."
+  />
+
+  <!-- Multilingual hreflang annotations (GitHub Pages compatible query routes) -->
+  <link rel="canonical" href="https://elisangelofreire.github.io/" id="canonical-link" />
+  <link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/?lang=en" />
+  <link rel="alternate" hreflang="fr" href="https://elisangelofreire.github.io/?lang=fr" />
+  <link rel="alternate" hreflang="pt" href="https://elisangelofreire.github.io/?lang=pt" />
+  <link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/" />
+
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="./src/styles/main.css" />
+
+  <!-- Person Structured Data (JSON-LD — strictly public professional info, no phone/DOB) -->
+  <script type="application/ld+json">
+    {
+      "@context": "https://schema.org",
+      "@type": "Person",
+      "name": "Elisângelo Freire",
+      "jobTitle": "Cybersecurity Analyst in Training",
+      "address": {
+        "@type": "PostalAddress",
+        "addressLocality": "Marseille",
+        "addressCountry": "FR"
+      },
+      "email": "mailto:elisfreire1@gmail.com",
+      "sameAs": [
+        "https://github.com/elisangelofreire",
+        "https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1",
+        "https://www.credly.com/users/elisangelo-afonseca-freire"
+      ],
+      "knowsAbout": [
+        "Cybersecurity",
+        "SOC Operations",
+        "Linux Administration",
+        "Endpoint Protection",
+        "Network Troubleshooting",
+        "Microsoft Azure Cloud Security",
+        "Web Development"
+      ]
+    }
+  </script>
+</head>
+<body>
+  <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
+  <div id="sidebar-backdrop" class="sidebar-backdrop" hidden></div>
+
+  <div class="app-shell">
+    <!-- Left Sidebar (260px · Purple Imperial #2E1065) -->
+    <aside id="sidebar" class="sidebar" aria-label="Primary profile and navigation">
+      <div class="sidebar-profile">
+        <button id="sidebar-close-btn" type="button" class="sidebar-close-btn" aria-label="Close navigation menu">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+
+        <div class="avatar-frame">
+          <img
+            src="./profile-photo.jpg"
+            alt="Portrait of Elisângelo Freire"
+            class="avatar-photo"
+            width="82"
+            height="82"
+            loading="eager"
+            decoding="async"
+          />
+        </div>
+        <h1 class="sidebar-name">Elisângelo Freire</h1>
+        <p class="sidebar-positioning" data-i18n="profile.positioning">Cybersecurity Analyst in Training</p>
+        <p class="sidebar-location">
+          <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"></path>
+            <circle cx="12" cy="10" r="3"></circle>
+          </svg>
+          <span data-i18n="profile.location">Marseille, France</span>
+        </p>
+      </div>
+
+      <nav class="sidebar-nav" aria-label="Main sections">
+        <ul class="sidebar-nav-list">
+          <li><a href="#home" class="sidebar-link active" data-section="home"><span class="sidebar-num">01</span><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="#about" class="sidebar-link" data-section="about"><span class="sidebar-num">02</span><span data-i18n="nav.about">About</span></a></li>
+          <li><a href="#skills" class="sidebar-link" data-section="skills"><span class="sidebar-num">03</span><span data-i18n="nav.skills">Skills</span></a></li>
+          <li><a href="#portfolio" class="sidebar-link" data-section="portfolio"><span class="sidebar-num">04</span><span data-i18n="nav.portfolio">Portfolio</span></a></li>
+          <li><a href="#labs" class="sidebar-link" data-section="labs"><span class="sidebar-num">05</span><span data-i18n="nav.labs">Cybersecurity Labs</span></a></li>
+          <li><a href="#learning-journey" class="sidebar-link" data-section="learning-journey"><span class="sidebar-num">06</span><span data-i18n="nav.journey">Learning Journey</span></a></li>
+          <li><a href="#certifications" class="sidebar-link" data-section="certifications"><span class="sidebar-num">07</span><span data-i18n="nav.certifications">Certifications</span></a></li>
+          <li><a href="#experience" class="sidebar-link" data-section="experience"><span class="sidebar-num">08</span><span data-i18n="nav.experience">Experience</span></a></li>
+          <li><a href="#blog" class="sidebar-link" data-section="blog"><span class="sidebar-num">09</span><span data-i18n="nav.blog">Technical Blog</span></a></li>
+          <li><a href="#contact" class="sidebar-link" data-section="contact"><span class="sidebar-num">10</span><span data-i18n="nav.contact">Contact</span></a></li>
+        </ul>
+      </nav>
+
+      <div class="sidebar-footer">
+        <a
+          id="sidebar-github-link"
+          href="https://github.com/elisangelofreire"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="sidebar-social-btn"
+          data-i18n-aria="a11y.githubProfile"
+          data-tooltip="GitHub"
+          aria-label="View GitHub profile"
+          title="View GitHub profile"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M12 2A10 10 0 0 0 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
+          </svg>
+        </a>
+        <a
+          id="sidebar-linkedin-link"
+          href="https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="sidebar-social-btn"
+          data-i18n-aria="a11y.linkedinProfile"
+          data-tooltip="LinkedIn"
+          aria-label="View LinkedIn profile"
+          title="View LinkedIn profile"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+            <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
+          </svg>
+        </a>
+        <a
+          id="sidebar-credly-link"
+          href="https://www.credly.com/users/elisangelo-afonseca-freire"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="sidebar-social-btn"
+          data-i18n-aria="a11y.credlyProfile"
+          data-tooltip="Credly"
+          aria-label="View Credly credentials"
+          title="View Credly credentials"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="8" r="6"></circle>
+            <path d="M15.477 12.89 17 22l-5-3-5 3 1.523-9.11"></path>
+          </svg>
+        </a>
+        <button
+          id="sidebar-share-btn"
+          type="button"
+          class="sidebar-social-btn share-trigger-btn"
+          data-i18n-aria="a11y.sharePortfolio"
+          data-tooltip="Share"
+          aria-label="Share this portfolio"
+          title="Share this portfolio"
+        >
+          <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="18" cy="5" r="3"></circle>
+            <circle cx="6" cy="12" r="3"></circle>
+            <circle cx="18" cy="19" r="3"></circle>
+            <line x1="8.59" y1="13.51" x2="15.42" y2="17.49"></line>
+            <line x1="15.41" y1="6.51" x2="8.59" y2="10.49"></line>
+          </svg>
+        </button>
+      </div>
+    </aside>
+
+    <!-- Main Editorial Workspace -->
+    <div class="workspace">
+      <!-- Minimal Top Bar: Mobile Drawer Trigger + 3 Core Actions (Language, Theme, Download CV) -->
+      <header class="topbar">
+        <div class="topbar-mobile-brand">
+          <button
+            id="mobile-menu-btn"
+            type="button"
+            class="mobile-menu-btn"
+            aria-label="Open navigation menu"
+            aria-controls="sidebar"
+            aria-expanded="false"
+          >
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="4" y1="6" x2="20" y2="6"></line>
+              <line x1="4" y1="12" x2="20" y2="12"></line>
+              <line x1="4" y1="18" x2="20" y2="18"></line>
+            </svg>
+          </button>
+          <span class="mobile-brand-name">Elisângelo Freire</span>
+        </div>
+
+        <div class="topbar-actions">
+          <div class="lang-switcher" role="group" aria-label="Language selector">
+            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" title="English">EN</button>
+            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false" title="Français">FR</button>
+            <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" title="Português">PT</button>
+          </div>
+
+          <button
+            type="button"
+            id="theme-toggle-btn"
+            class="theme-toggle-btn"
+            aria-pressed="false"
+            aria-label="Switch to dark mode"
+            title="Switch to dark mode"
+          >
+            <svg class="icon-moon" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <path d="M12 3a6 6 0 0 0 9 9 9 9 0 1 1-9-9Z"></path>
+            </svg>
+            <svg class="icon-sun" width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <circle cx="12" cy="12" r="4"></circle>
+              <path d="M12 2v2"></path>
+              <path d="M12 20v2"></path>
+              <path d="m4.93 4.93 1.41 1.41"></path>
+              <path d="m17.66 17.66 1.41 1.41"></path>
+              <path d="M2 12h2"></path>
+              <path d="M20 12h2"></path>
+              <path d="m6.34 17.66-1.41 1.41"></path>
+              <path d="m19.07 4.93-1.41 1.41"></path>
+            </svg>
+          </button>
+
+          <button type="button" id="header-cv-btn" class="btn btn-primary btn-sm" data-i18n="actions.downloadCv">
+            Download CV
+          </button>
+        </div>
+      </header>
+
+      <main id="main-content" class="main-content">
+        <!-- 01. Home -->
+        <section id="home" class="section hero-section" aria-labelledby="hero-title">
+          <div class="container">
+            <div class="hero-grid">
+              <div>
+                <p class="hero-eyebrow" data-i18n="home.eyebrow">Career Transition</p>
+                <h2 id="hero-title" class="hero-headline" data-i18n="home.headline">Cybersecurity Analyst in Training</h2>
+                <p class="hero-subtitle" data-i18n="home.subtitle">Security Operations · Linux · Azure Cloud Security</p>
+                <div id="hero-intro-group" class="hero-intro-group"></div>
+                <div class="hero-actions">
+                  <a href="#portfolio" class="btn btn-primary" data-i18n="actions.explorePortfolio">Explore Portfolio</a>
+                  <a
+                    id="hero-github-btn"
+                    href="https://github.com/elisangelofreire"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    class="btn btn-secondary"
+                    data-i18n="actions.viewGitHub"
+                  >View GitHub</a>
+                  <a href="#contact" class="btn btn-ghost" data-i18n="actions.contactMe">Contact Me</a>
+                </div>
+              </div>
+
+              <aside class="focus-card" aria-labelledby="focus-card-heading">
+                <h3 id="focus-card-heading" class="focus-card-title" data-i18n="home.focusHeading">Current Focus</h3>
+                <div id="home-focus-groups" class="focus-groups"></div>
+                <div class="focus-card-footer">
+                  <a href="#learning-journey" class="focus-card-link" data-i18n="actions.viewLearningJourney">View Learning Journey →</a>
+                </div>
+              </aside>
+            </div>
+
+            <!-- Verified Dynamic Statistics (Zero-value indicators automatically hidden, max 4) -->
+            <div id="home-stats-block" class="stats-block">
+              <div id="home-stats-grid" class="stats-grid" aria-label="Verified portfolio statistics"></div>
+            </div>
+
+            <!-- Featured Projects Preview -->
+            <div class="featured-home">
+              <div class="featured-home-head">
+                <div>
+                  <h3 class="featured-home-title" data-i18n="home.featuredHeading">Featured Portfolio Repositories</h3>
+                  <p class="featured-home-sub" data-i18n="home.featuredSubtitle"></p>
+                </div>
+                <a href="#portfolio" class="inline-link" data-i18n="actions.viewAllPortfolio">View full portfolio →</a>
+              </div>
+              <div id="featured-projects-grid" class="projects-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 02. About -->
+        <section id="about" class="section section-alt" aria-labelledby="about-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="about.kicker">02 · Background &amp; Positioning</p>
+              <h2 id="about-title" class="section-title" data-i18n="about.title">About My Transition</h2>
+            </div>
+
+            <div class="about-layout">
+              <div id="about-copy" class="about-copy"></div>
+              <aside class="about-side-card" aria-labelledby="web-bridge-title">
+                <h3 id="web-bridge-title" class="about-side-title" data-i18n="about.webBridgeHeading">
+                  How Web Development Supports Security Engineering
+                </h3>
+                <p class="about-side-text" data-i18n="about.webBridgeText"></p>
+              </aside>
+            </div>
+          </div>
+        </section>
+
+        <!-- 03. Skills -->
+        <section id="skills" class="section" aria-labelledby="skills-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="skills.kicker">03 · Evidence-Based Capabilities</p>
+              <h2 id="skills-title" class="section-title" data-i18n="skills.title">Technical &amp; Transferable Skills</h2>
+              <p class="section-subtitle" data-i18n="skills.subtitle"></p>
+            </div>
+            <div id="skills-grid" class="skills-grid"></div>
+          </div>
+        </section>
+
+        <!-- 04. Technical Portfolio -->
+        <section id="portfolio" class="section section-alt" aria-labelledby="portfolio-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="portfolio.kicker">04 · Curated Repositories</p>
+              <h2 id="portfolio-title" class="section-title" data-i18n="portfolio.title">Technical Portfolio</h2>
+              <p class="section-subtitle" data-i18n="portfolio.subtitle">From Web Development to Cybersecurity and Cloud Security.</p>
+            </div>
+
+            <p class="portfolio-note" data-i18n="portfolio.transparencyNote"></p>
+
+            <!-- Dynamic Category Tabs (Empty categories automatically hidden) -->
+            <div id="portfolio-category-tabs" class="filter-tabs" role="tablist" aria-label="Portfolio categories"></div>
+
+            <!-- Optional Facet Filters + Sorting -->
+            <div class="portfolio-controls">
+              <div class="control-group">
+                <label for="filter-tech" data-i18n="portfolio.controls.technology">Technology</label>
+                <select id="filter-tech" class="control-select"></select>
+              </div>
+              <div class="control-group">
+                <label for="filter-type" data-i18n="portfolio.controls.type">Project type</label>
+                <select id="filter-type" class="control-select"></select>
+              </div>
+              <div class="control-group">
+                <label for="filter-status" data-i18n="portfolio.controls.status">Status</label>
+                <select id="filter-status" class="control-select"></select>
+              </div>
+              <div class="control-group">
+                <label for="filter-year" data-i18n="portfolio.controls.year">Update year</label>
+                <select id="filter-year" class="control-select"></select>
+              </div>
+              <div class="control-group">
+                <label for="sort-projects" data-i18n="portfolio.controls.sort">Sort by</label>
+                <select id="sort-projects" class="control-select"></select>
+              </div>
+            </div>
+
+            <div id="portfolio-grid" class="projects-grid" aria-live="polite"></div>
+
+            <!-- Future Planned Roadmap (Strictly separated from published projects) -->
+            <div class="roadmap-drawer">
+              <div class="roadmap-drawer-head">
+                <h3 class="roadmap-drawer-title" data-i18n="portfolio.roadmapHeading">Future Project Roadmap</h3>
+                <p class="roadmap-drawer-sub" data-i18n="portfolio.roadmapSubtitle"></p>
+              </div>
+              <div id="planned-roadmap-grid" class="planned-grid"></div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 05. Cybersecurity Labs -->
+        <section id="labs" class="section" aria-labelledby="labs-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="labs.kicker">05 · Practical Practice</p>
+              <h2 id="labs-title" class="section-title" data-i18n="labs.title">Cybersecurity Labs</h2>
+              <p class="section-subtitle" data-i18n="labs.subtitle"></p>
+            </div>
+            <div id="labs-category-tabs" class="filter-tabs" role="tablist" aria-label="Laboratory categories"></div>
+            <div id="labs-list" class="labs-list" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- 06. Learning Journey -->
+        <section id="learning-journey" class="section section-alt" aria-labelledby="journey-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="journey.kicker">06 · Technical Evolution</p>
+              <h2 id="journey-title" class="section-title" data-i18n="journey.title">Learning Journey</h2>
+              <p class="section-subtitle" data-i18n="journey.subtitle"></p>
+            </div>
+            <ol id="journey-timeline" class="journey-timeline"></ol>
+          </div>
+        </section>
+
+        <!-- 07. Certifications & Education -->
+        <section id="certifications" class="section" aria-labelledby="certifications-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="certifications.kicker">07 · Qualifications &amp; Roadmap</p>
+              <h2 id="certifications-title" class="section-title" data-i18n="certifications.title">Certifications &amp; Education</h2>
+              <p class="section-subtitle" data-i18n="certifications.subtitle"></p>
+            </div>
+
+            <div id="cert-tabs" class="filter-tabs" role="tablist" aria-label="Credential status">
+              <button type="button" role="tab" class="filter-tab active" data-cert-tab="all" aria-selected="true" data-i18n="certifications.tabs.all">All</button>
+              <button type="button" role="tab" class="filter-tab" data-cert-tab="completed" aria-selected="false" data-i18n="certifications.tabs.completed">Completed</button>
+              <button type="button" role="tab" class="filter-tab" data-cert-tab="in-progress" aria-selected="false" data-i18n="certifications.tabs.inProgress">In Progress</button>
+              <button type="button" role="tab" class="filter-tab" data-cert-tab="planned" aria-selected="false" data-i18n="certifications.tabs.planned">Planned</button>
+            </div>
+
+            <div id="cert-category-tabs" class="filter-tabs filter-tabs--secondary" role="tablist" aria-label="Certificate categories"></div>
+
+            <div id="certifications-grid" class="credentials-grid" aria-live="polite"></div>
+            <p class="section-footnote" data-i18n="certifications.privacyNote"></p>
+          </div>
+        </section>
+
+        <!-- 08. Professional Experience -->
+        <section id="experience" class="section section-alt" aria-labelledby="experience-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="experience.kicker">08 · Career History</p>
+              <h2 id="experience-title" class="section-title" data-i18n="experience.title">Professional Experience</h2>
+              <p class="section-subtitle" data-i18n="experience.subtitle"></p>
+            </div>
+
+            <div id="experience-list" class="experience-list"></div>
+
+            <div class="languages-subsection">
+              <h3 class="subsection-title" data-i18n="experience.languagesHeading">Languages &amp; Communication</h3>
+              <p class="section-footnote" data-i18n="experience.languagesNote"></p>
+              <div id="languages-summary" class="languages-summary-grid"></div>
+              <h4 class="cefr-subheading" data-i18n="experience.cefrSubheading">CEFR Proficiency Breakdown</h4>
+              <div class="table-wrap">
+                <table class="cefr-table">
+                  <thead>
+                    <tr>
+                      <th scope="col" data-i18n="experience.table.language">Language</th>
+                      <th scope="col" data-i18n="experience.table.listening">Listening</th>
+                      <th scope="col" data-i18n="experience.table.reading">Reading</th>
+                      <th scope="col" data-i18n="experience.table.interaction">Interaction</th>
+                      <th scope="col" data-i18n="experience.table.writing">Writing</th>
+                    </tr>
+                  </thead>
+                  <tbody id="languages-tbody"></tbody>
+                </table>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <!-- 09. Technical Blog -->
+        <section id="blog" class="section" aria-labelledby="blog-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="blog.kicker">09 · Technical Writing</p>
+              <h2 id="blog-title" class="section-title" data-i18n="blog.title">Technical Blog</h2>
+              <p class="section-subtitle" data-i18n="blog.subtitle"></p>
+            </div>
+            <div id="blog-category-tabs" class="filter-tabs" role="tablist" aria-label="Blog categories"></div>
+            <div id="blog-content" aria-live="polite"></div>
+          </div>
+        </section>
+
+        <!-- 10. Contact -->
+        <section id="contact" class="section section-alt" aria-labelledby="contact-title">
+          <div class="container">
+            <div class="section-head">
+              <p class="section-kicker" data-i18n="contact.kicker">10 · Direct Communication</p>
+              <h2 id="contact-title" class="section-title" data-i18n="contact.title">Contact Me</h2>
+            </div>
+
+            <div class="contact-grid">
+              <div>
+                <p class="contact-intro" data-i18n="contact.intro"></p>
+                <dl class="contact-dl">
+                  <div class="contact-row">
+                    <dt data-i18n="contact.emailLabel">Email</dt>
+                    <dd class="contact-email-flex">
+                      <a href="mailto:elisfreire1@gmail.com" class="contact-link">elisfreire1@gmail.com</a>
+                      <button type="button" id="copy-email-btn" class="btn btn-ghost btn-xs" data-i18n="actions.copy">Copy</button>
+                    </dd>
+                  </div>
+                  <div class="contact-row">
+                    <dt data-i18n="contact.locationLabel">Location</dt>
+                    <dd data-i18n="contact.locationValue">Marseille, France · On-site, Hybrid &amp; Remote</dd>
+                  </div>
+                  <div class="contact-row">
+                    <dt>GitHub</dt>
+                    <dd><a href="https://github.com/elisangelofreire" target="_blank" rel="noopener noreferrer" class="contact-link">github.com/elisangelofreire</a></dd>
+                  </div>
+                  <div class="contact-row">
+                    <dt>LinkedIn</dt>
+                    <dd><a href="https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1" target="_blank" rel="noopener noreferrer" class="contact-link">linkedin.com/in/elisângelo-freire-elisfreire1</a></dd>
+                  </div>
+                  <div class="contact-row">
+                    <dt>Credly</dt>
+                    <dd><a href="https://www.credly.com/users/elisangelo-afonseca-freire" target="_blank" rel="noopener noreferrer" class="contact-link">credly.com/users/elisangelo-afonseca-freire</a></dd>
+                  </div>
+                </dl>
+              </div>
+
+              <div class="contact-form-card">
+                <form id="contact-form" class="contact-form" novalidate>
+                  <div class="form-row-2">
+                    <div class="form-field">
+                      <label for="contact-name" data-i18n="contact.form.nameLabel">Full name</label>
+                      <input id="contact-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
+                      <span class="field-error" id="error-name" role="alert"></span>
+                    </div>
+                    <div class="form-field">
+                      <label for="contact-email" data-i18n="contact.form.emailLabel">Email address</label>
+                      <input id="contact-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="you@organization.com" />
+                      <span class="field-error" id="error-email" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-row-2">
+                    <div class="form-field">
+                      <label for="contact-topic" data-i18n="contact.form.topicLabel">Inquiry topic</label>
+                      <select id="contact-topic" name="topic">
+                        <option value="soc" data-i18n="contact.form.topics.soc"></option>
+                        <option value="tech" data-i18n="contact.form.topics.tech"></option>
+                        <option value="azure" data-i18n="contact.form.topics.azure"></option>
+                        <option value="other" data-i18n="contact.form.topics.other"></option>
+                      </select>
+                    </div>
+                    <div class="form-field">
+                      <label for="contact-subject" data-i18n="contact.form.subjectLabel">Subject</label>
+                      <input id="contact-subject" name="subject" type="text" required data-i18n-placeholder="contact.form.subjectPlaceholder" placeholder="Interview or collaboration" />
+                      <span class="field-error" id="error-subject" role="alert"></span>
+                    </div>
+                  </div>
+
+                  <div class="form-field">
+                    <label for="contact-message" data-i18n="contact.form.messageLabel">Message</label>
+                    <textarea id="contact-message" name="message" rows="4" required data-i18n-placeholder="contact.form.messagePlaceholder"></textarea>
+                    <span class="field-error" id="error-message" role="alert"></span>
+                  </div>
+
+                  <div class="form-actions">
+                    <button type="submit" class="btn btn-primary" data-i18n="contact.form.submit">Prepare &amp; Send Email</button>
+                    <p class="form-helper" data-i18n="contact.form.helper"></p>
+                  </div>
+
+                  <div id="form-status" class="form-status" role="status" aria-live="polite" hidden>
+                    <p id="form-status-text"></p>
+                    <div class="form-status-actions">
+                      <a id="mailto-fallback-link" href="mailto:elisfreire1@gmail.com" class="btn btn-secondary btn-xs" data-i18n="contact.form.openMailApp">Open Email App</a>
+                      <button type="button" id="copy-draft-btn" class="btn btn-ghost btn-xs" data-i18n="contact.form.copyDraft">Copy Message</button>
+                    </div>
+                  </div>
+                </form>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <p class="footer-copy">
+            &copy; <span id="footer-year">2026</span> Elisângelo Afonseca Freire ·
+            <span data-i18n="footer.subtitle">Cybersecurity Analyst in Training · Security Operations · Linux · Azure Cloud Security</span>
+          </p>
+          <div class="footer-links">
+            <a href="#home" data-i18n="footer.backToTop">Back to top</a>
+            <a href="https://github.com/elisangelofreire" target="_blank" rel="noopener noreferrer">GitHub</a>
+            <a href="https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+            <a href="https://www.credly.com/users/elisangelo-afonseca-freire" target="_blank" rel="noopener noreferrer">Credly</a>
+            <a href="mailto:elisfreire1@gmail.com">elisfreire1@gmail.com</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </div>
+
+  <!-- Project Case Study Modal -->
+  <div id="project-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="project-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p id="project-modal-meta" class="modal-kicker"></p>
+          <h3 id="project-modal-title" class="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="project-modal" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="project-modal-body" class="modal-body"></div>
+      <div class="modal-footer">
+        <div id="project-modal-links" class="modal-header-actions"></div>
+        <button type="button" class="btn btn-ghost btn-sm" data-close-modal="project-modal" data-i18n="actions.close">Close</button>
+      </div>
+    </div>
+  </div>
+
+  <!-- Article Reader Modal (activates automatically when articles are published) -->
+  <div id="article-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="article-modal-title" hidden>
+    <div class="modal-dialog">
+      <div class="modal-header">
+        <div>
+          <p id="article-modal-meta" class="modal-kicker"></p>
+          <h3 id="article-modal-title" class="modal-title"></h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="article-modal" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div id="article-modal-body" class="modal-body"></div>
+    </div>
+  </div>
+
+  <!-- CV Modal (EN & FR Selector + Protected Access Request / Direct Download) -->
+  <div id="cv-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="cv-modal-title" hidden>
+    <div class="modal-dialog modal-dialog--cv">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker" data-i18n="cvModal.kicker">Curriculum Vitae · Protected Preview</p>
+          <h3 id="cv-modal-title" class="modal-title" data-i18n="cvModal.title">Elisângelo Afonseca Freire</h3>
+        </div>
+        <div class="modal-header-actions">
+          <button type="button" class="btn btn-ghost btn-sm share-trigger-btn" data-i18n="actions.shareProfile">Share Profile</button>
+          <button type="button" class="modal-close-btn" data-close-modal="cv-modal" aria-label="Close dialog">
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+              <line x1="18" y1="6" x2="6" y2="18"></line>
+              <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+          </button>
+        </div>
+      </div>
+
+      <div class="cv-toolbar">
+        <div class="cv-lang-group">
+          <span class="cv-lang-label" data-i18n="cvModal.versionLabel">CV Language:</span>
+          <div class="lang-switcher" role="group" aria-label="CV document language">
+            <button type="button" class="lang-btn active" data-cv-lang="en" aria-pressed="true" data-i18n="cvModal.enVersion">English CV</button>
+            <button type="button" class="lang-btn" data-cv-lang="fr" aria-pressed="false" data-i18n="cvModal.frVersion">French CV</button>
+          </div>
+        </div>
+        <div class="modal-header-actions">
+          <a id="cv-direct-download-link" href="#" class="btn btn-primary btn-sm" download hidden data-i18n="cvModal.downloadPdf">Download Official PDF</a>
+          <button type="button" id="cv-request-toggle-btn" class="btn btn-primary btn-sm" data-i18n="cvModal.requestPdf">Request PDF Access</button>
+        </div>
+      </div>
+
+      <div id="cv-request-panel" class="cv-request-panel" hidden>
+        <p class="cv-request-title" data-i18n="cvModal.requestPanel.title"></p>
+        <p class="cv-request-desc" data-i18n="cvModal.requestPanel.description"></p>
+        <form id="cv-request-form" class="contact-form" novalidate>
+          <div class="form-row-2">
+            <div class="form-field">
+              <label for="cv-req-name" data-i18n="cvModal.requestPanel.nameLabel">Your Name</label>
+              <input id="cv-req-name" type="text" required data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
+            </div>
+            <div class="form-field">
+              <label for="cv-req-org" data-i18n="cvModal.requestPanel.orgLabel">Organization / Role</label>
+              <input id="cv-req-org" type="text" required data-i18n-placeholder="cvModal.requestPanel.orgPlaceholder" placeholder="Company or Recruiter" />
+            </div>
+          </div>
+          <div class="modal-header-actions">
+            <button type="submit" class="btn btn-primary btn-sm" data-i18n="cvModal.requestPanel.sendEmail">Request via Email</button>
+            <a id="cv-cloud-link" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" hidden data-i18n="cvModal.requestPanel.openCloud">Open Cloud Request Link</a>
+            <button type="button" id="cv-req-copy-btn" class="btn btn-ghost btn-sm" data-i18n="cvModal.requestPanel.copyRequest">Copy Request Text</button>
+          </div>
+          <p id="cv-request-feedback" class="cv-request-feedback" role="status" aria-live="polite" hidden></p>
+        </form>
+      </div>
+
+      <div id="cv-preview-sheet" class="cv-sheet"></div>
+    </div>
+  </div>
+
+  <!-- Share Modal -->
+  <div id="share-modal" class="modal-overlay" role="dialog" aria-modal="true" aria-labelledby="share-modal-title" hidden>
+    <div class="modal-dialog modal-dialog--share">
+      <div class="modal-header">
+        <div>
+          <p class="modal-kicker" data-i18n="shareModal.kicker">Share Portfolio</p>
+          <h3 id="share-modal-title" class="modal-title" data-i18n="shareModal.title">Share Elisângelo Freire's Portfolio</h3>
+        </div>
+        <button type="button" class="modal-close-btn" data-close-modal="share-modal" aria-label="Close dialog">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <line x1="18" y1="6" x2="6" y2="18"></line>
+            <line x1="6" y1="6" x2="18" y2="18"></line>
+          </svg>
+        </button>
+      </div>
+      <div class="modal-body">
+        <p class="about-text" data-i18n="shareModal.description"></p>
+        <div class="share-url-row">
+          <input id="share-url-input" type="text" readonly aria-label="Portfolio URL" />
+          <button type="button" id="share-copy-btn" class="btn btn-primary btn-sm" data-i18n="shareModal.copyLink">Copy Link</button>
+        </div>
+        <div class="share-channels">
+          <a id="share-linkedin-link" href="https://www.linkedin.com/" target="_blank" rel="noopener noreferrer" class="btn btn-secondary btn-sm" data-i18n="shareModal.linkedin">Share on LinkedIn</a>
+          <a id="share-email-link" href="mailto:?" class="btn btn-secondary btn-sm" data-i18n="shareModal.email">Share via Email</a>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Certificate Lightbox -->
+  <div id="certificate-lightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden></div>
+
+  <!-- Print Protection Notice -->
+  <div id="print-blocked-notice" class="print-only-notice" aria-hidden="true">
+    <h2 data-i18n="cvModal.printBlockedTitle">Protected Document — Authorization Required</h2>
+    <p data-i18n="cvModal.printBlockedText"></p>
+  </div>
+
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>

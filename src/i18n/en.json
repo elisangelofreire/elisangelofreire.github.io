@@ -1,0 +1,474 @@
+{
+  "htmlLang": "en",
+  "pageTitle": "Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security",
+  "metaDescription": "Former educator and IT trainer transitioning into cybersecurity in France. Developing hands-on skills in Linux security, security monitoring, incident analysis, and Microsoft Azure Cloud Security.",
+  "a11y": {
+    "skipToContent": "Skip to main content",
+    "enableDarkMode": "Switch to dark mode",
+    "enableLightMode": "Switch to light mode",
+    "openMenu": "Open navigation menu",
+    "closeMenu": "Close navigation menu",
+    "closeDialog": "Close dialog",
+    "languageSelector": "Select website language",
+    "githubProfile": "View GitHub profile",
+    "linkedinProfile": "View LinkedIn profile",
+    "credlyProfile": "View Credly credentials",
+    "sharePortfolio": "Share this portfolio"
+  },
+  "profile": {
+    "positioning": "Cybersecurity Analyst in Training",
+    "location": "Marseille, France"
+  },
+  "nav": {
+    "home": "Home",
+    "about": "About",
+    "skills": "Skills",
+    "portfolio": "Portfolio",
+    "labs": "Cybersecurity Labs",
+    "journey": "Learning Journey",
+    "certifications": "Certifications",
+    "experience": "Experience",
+    "blog": "Technical Blog",
+    "contact": "Contact"
+  },
+  "actions": {
+    "downloadCv": "Download CV",
+    "explorePortfolio": "Explore Portfolio",
+    "viewGitHub": "View GitHub",
+    "contactMe": "Contact Me",
+    "shareProfile": "Share Profile",
+    "viewAllPortfolio": "View full portfolio →",
+    "viewLearningJourney": "View Learning Journey →",
+    "close": "Close",
+    "copy": "Copy"
+  },
+  "home": {
+    "eyebrow": "Career Transition",
+    "headline": "Cybersecurity Analyst in Training",
+    "subtitle": "Security Operations · Linux · Azure Cloud Security",
+    "introParagraphs": [
+      "Former educator and IT trainer transitioning into cybersecurity, bringing over nine years of teaching experience alongside practical experience in IT support, system maintenance and security awareness.",
+      "Currently developing hands-on skills in Linux security, security monitoring and incident analysis, with a long-term focus on Microsoft Azure Cloud Security.",
+      "Seeking my first opportunity in cybersecurity and security operations in France."
+    ],
+    "focusHeading": "Current Focus",
+    "focusGroups": [
+      {
+        "id": "learning",
+        "heading": "Currently Learning",
+        "statusLabel": "In progress",
+        "items": [
+          "Google Cybersecurity Professional Certificate",
+          "Linux Security",
+          "SOC Operations"
+        ]
+      },
+      {
+        "id": "completed",
+        "heading": "Recently Completed",
+        "statusLabel": "Completed",
+        "items": [
+          "Google AI Professional Certificate",
+          "Accelerate Your Job Search with AI"
+        ]
+      },
+      {
+        "id": "objective",
+        "heading": "Career Objective",
+        "statusLabel": "Long-term goal",
+        "items": [
+          "Microsoft Azure Cloud Security Engineer"
+        ]
+      }
+    ],
+    "stats": {
+      "completedCyberProjects": "Documented Cybersecurity Projects",
+      "documentedLabs": "Documented Cybersecurity Labs",
+      "publishedArticles": "Published Technical Articles",
+      "educationYears": "Years in Education",
+      "publicRepos": "Public GitHub Repositories",
+      "googleCredentials": "Completed Google Credentials",
+      "languages": "Languages"
+    },
+    "featuredHeading": "Featured Portfolio Repositories",
+    "featuredSubtitle": "Selected public web development repositories documented transparently while new cybersecurity projects are being completed."
+  },
+  "about": {
+    "kicker": "02 · Background & Positioning",
+    "title": "About My Transition",
+    "leadQuote": "Good security operations and good education rely on the same foundation: clear structure, calm prioritization, and the ability to make complex problems understandable.",
+    "introParagraph": "I’m a career-transitioning cybersecurity professional based in Marseille, France. For over nine years, I worked in education—teaching Portuguese, coordinating programs, mentoring as class tutor, managing schedules, writing clear documentation, and solving problems under pressure. Alongside education, I trained users in basic and advanced IT and maintained Windows, Linux, and LAN environments. Today, I bring that disciplined mindset into cybersecurity while working full-time in construction and continuing my studies.",
+    "highlightsHeading": "What I bring to a security team:",
+    "highlights": [
+      {
+        "label": "Communication and coordination:",
+        "detail": "More than nine years in education, academic coordination, class tutoring, and basic/advanced IT and security awareness training."
+      },
+      {
+        "label": "Hands-on technical practice:",
+        "detail": "Windows and Linux (Ubuntu) maintenance, system hardening experience, endpoint protection, malware removal, data recovery, network troubleshooting, and LAN / RJ45 cable maintenance."
+      },
+      {
+        "label": "SOC readiness:",
+        "detail": "A containerized Wazuh SIEM and Linux auditd home lab (Ubuntu, Docker, LXD/LXC familiarity) used to practice security monitoring, log analysis, and incident response."
+      },
+      {
+        "label": "Continuous learning:",
+        "detail": "Google AI Professional Certificate and Accelerate Your Job Search with AI completed; currently studying Assets, Threats, and Vulnerabilities in the Google Cybersecurity Professional Certificate."
+      }
+    ],
+    "webBridgeHeading": "How Web Development Supports Security Engineering",
+    "webBridgeText": "Self-directed web development since 2020 (HTML, CSS, JavaScript, and Git/GitHub) is not a detour—it is a technical foundation for application security, secure coding awareness, client-side vulnerability analysis, automation, DevSecOps workflows, and cloud security.",
+    "closingParagraphs": [
+      "Immediate objectives: Junior Cybersecurity Analyst, SOC Analyst Tier 1, IT Security Technician, or Information Security Analyst. Long-term objective: Cloud Security Engineer specializing in Microsoft Azure.",
+      "I welcome connections with recruiters, SOC leads, cloud security professionals, and organizations supporting career changers."
+    ]
+  },
+  "skills": {
+    "kicker": "03 · Evidence-Based Capabilities",
+    "title": "Technical & Transferable Skills",
+    "subtitle": "Organized by domain with evidence-based proficiency tiers — no arbitrary percentage bars.",
+    "evidenceLabel": "Supporting evidence:",
+    "viewCertificate": "View Certificate",
+    "certifiedLabel": "Certified",
+    "levels": {
+      "learning": "Learning",
+      "foundational": "Foundational",
+      "hands-on": "Hands-on",
+      "applied": "Applied",
+      "professional": "Professional experience"
+    },
+    "categories": {
+      "operating-systems": "Operating Systems",
+      "networking": "Networking",
+      "cybersecurity": "Cybersecurity",
+      "security-operations": "Security Operations",
+      "cloud-security": "Cloud Security",
+      "programming-scripting": "Programming & Scripting",
+      "web-development": "Web Development",
+      "containers": "Containers",
+      "version-control": "Version Control",
+      "artificial-intelligence": "Artificial Intelligence",
+      "communication-teaching": "Communication & Teaching"
+    }
+  },
+  "portfolio": {
+    "kicker": "04 · Curated Repositories",
+    "title": "Technical Portfolio",
+    "subtitle": "From Web Development to Cybersecurity and Cloud Security.",
+    "transparencyNote": "Dates indicate repository update timestamps on GitHub, not creation dates. Educational repositories are listed transparently with original attribution and without claiming production readiness.",
+    "filters": {
+      "all": "All Projects",
+      "featured": "Featured Projects",
+      "cybersecurity": "Cybersecurity",
+      "azure-cloud-security": "Azure Cloud Security",
+      "linux-infrastructure": "Linux & Infrastructure",
+      "automation-scripting": "Automation & Scripting",
+      "web-development": "Web Development",
+      "ai-technology": "AI & Technology"
+    },
+    "controls": {
+      "technology": "Technology",
+      "allTechnologies": "All technologies",
+      "status": "Status",
+      "allStatuses": "All statuses",
+      "type": "Project type",
+      "allTypes": "All types",
+      "year": "Update year",
+      "allYears": "All years",
+      "sort": "Sort by",
+      "sortFeatured": "Featured first",
+      "sortRecent": "Most recent update",
+      "sortOldest": "Oldest update",
+      "sortAlpha": "Alphabetical (A–Z)",
+      "reset": "Reset filters"
+    },
+    "statuses": {
+      "planned": "Planned",
+      "in-progress": "In progress",
+      "completed": "Completed",
+      "maintaining": "Maintaining",
+      "archived": "Archived",
+      "unverified": "Unverified"
+    },
+    "types": {
+      "personal": "Personal project",
+      "educational": "Educational project",
+      "laboratory": "Laboratory",
+      "case-study": "Case study",
+      "fork": "Educational fork",
+      "open-source": "Open-source contribution"
+    },
+    "card": {
+      "updated": "Updated",
+      "repoId": "Repo",
+      "github": "GitHub Repository ↗",
+      "liveDemo": "Live Demo ↗",
+      "caseStudy": "Case Study"
+    },
+    "emptyState": "No published projects match the selected filters.",
+    "roadmapHeading": "Future Project Roadmap (Planned — Not Yet Published)",
+    "roadmapSubtitle": "Prepared data architecture for upcoming cybersecurity, Linux, automation, and Azure cloud security projects. Listed separately from completed or published repositories.",
+    "caseStudy": {
+      "overview": "1. Project Overview",
+      "problemStatement": "2. Problem Statement",
+      "learningObjectives": "3. Learning Objectives",
+      "technologies": "4. Technologies",
+      "architecture": "5. Architecture",
+      "implementation": "6. Implementation",
+      "securityConsiderations": "7. Security Considerations",
+      "testing": "8. Testing",
+      "resultsAndEvidence": "9. Results & Evidence",
+      "challenges": "10. Challenges",
+      "lessonsLearned": "11. Lessons Learned",
+      "futureImprovements": "12. Future Improvements",
+      "repository": "13. GitHub Repository",
+      "verificationNote": "Verification & Scope Note"
+    }
+  },
+  "labs": {
+    "kicker": "05 · Practical Practice",
+    "title": "Cybersecurity Labs",
+    "subtitle": "Documented home laboratories and technical exercises. Private host details, credentials, and raw sensitive telemetry are strictly excluded.",
+    "allCategories": "All Lab Categories",
+    "categories": {
+      "linux-security": "Linux Security",
+      "networking": "Networking",
+      "soc-operations": "SOC Operations",
+      "siem-log-analysis": "SIEM & Log Analysis",
+      "python-cybersecurity": "Python for Cybersecurity",
+      "docker-containers": "Docker & Containers",
+      "microsoft-azure": "Microsoft Azure",
+      "iam": "Identity & Access Management",
+      "cloud-security": "Cloud Security",
+      "security-awareness": "Security Awareness"
+    },
+    "fields": {
+      "date": "Period",
+      "difficulty": "Level",
+      "duration": "Duration",
+      "environment": "Environment",
+      "tools": "Tools",
+      "objectives": "Learning Objectives",
+      "implementation": "Implementation",
+      "evidence": "Evidence",
+      "results": "Results",
+      "lessons": "Lessons Learned",
+      "relatedSkills": "Related Skills",
+      "github": "View Lab Repository ↗"
+    },
+    "emptyState": "No laboratories published in this category yet."
+  },
+  "journey": {
+    "kicker": "06 · Technical Evolution",
+    "title": "Learning Journey",
+    "subtitle": "A coherent technical progression from foundational HTML/CSS in 2020 through JavaScript, AI, and cybersecurity toward Microsoft Azure Cloud Security."
+  },
+  "certifications": {
+    "kicker": "07 · Qualifications & Roadmap",
+    "title": "Certifications & Education",
+    "subtitle": "Clear separation between completed academic, technical, and language credentials, active studies, and planned future certifications.",
+    "tabs": {
+      "all": "All",
+      "completed": "Completed",
+      "inProgress": "In Progress",
+      "planned": "Planned"
+    },
+    "allCategories": "All Categories",
+    "categories": {
+      "academic": "Academic Education",
+      "professional": "Professional Training",
+      "cybersecurity": "Cybersecurity",
+      "ai": "Artificial Intelligence",
+      "career": "Career Development",
+      "languages": "Languages",
+      "cloud": "Cloud Computing"
+    },
+    "types": {
+      "academic": "Academic Qualification",
+      "technical": "Technical Qualification",
+      "certification": "Professional Certificate",
+      "language": "Language Certification",
+      "course": "Learning Course"
+    },
+    "statuses": {
+      "completed": "Completed",
+      "in-progress": "In progress",
+      "planned": "Planned"
+    },
+    "fields": {
+      "issuer": "Issuer",
+      "platform": "Platform",
+      "completedDate": "Completed",
+      "expirationDate": "Expires",
+      "level": "Level",
+      "skills": "Skills",
+      "status": "Status"
+    },
+    "actions": {
+      "viewCertificate": "View Certificate ↗",
+      "verifyCredential": "Verify Credential ↗"
+    },
+    "hoverHint": "Hover to magnify on desktop, or select to open the full viewer",
+    "imageAlt": "Certificate document for",
+    "certificateIconLabel": "Verified qualification record",
+    "inProgressNotice": "Study in progress — credential not yet awarded.",
+    "emptyState": "No credentials match the selected status and category filters.",
+    "lightbox": {
+      "title": "Certificate Viewer",
+      "close": "Close certificate viewer",
+      "zoomIn": "Zoom in",
+      "zoomOut": "Zoom out",
+      "resetZoom": "Reset zoom",
+      "fullscreen": "Enter fullscreen",
+      "exitFullscreen": "Exit fullscreen",
+      "prevCert": "Previous certificate",
+      "nextCert": "Next certificate",
+      "prevImage": "Previous image",
+      "nextImage": "Next image",
+      "imageOf": "Image {current} of {total}",
+      "keyboardHint": "Keys: Esc close · ←/→ navigate · +/- zoom · 0 reset",
+      "fallbackNotice": "Certificate image could not be loaded."
+    },
+    "privacyNote": "Only verified public qualifications and public learning plans are listed. Private study notes, scores, and job-search tracking remain strictly off-site."
+  },
+  "experience": {
+    "kicker": "08 · Career History",
+    "title": "Professional Experience",
+    "subtitle": "Over nine years of teaching, academic coordination, IT training, workstation maintenance, and operational vigilance.",
+    "languagesHeading": "Languages & Communication",
+    "cefrSubheading": "CEFR Proficiency Breakdown",
+    "languagesNote": "Summary aligned with the Common European Framework of Reference for Languages (A1–C2) and verified language credentials.",
+    "certifiedBadge": "CLOE Certified",
+    "viewCertificate": "View Certificate",
+    "table": {
+      "language": "Language",
+      "listening": "Listening",
+      "reading": "Reading",
+      "interaction": "Interaction",
+      "writing": "Writing"
+    }
+  },
+  "blog": {
+    "kicker": "09 · Technical Writing",
+    "title": "Technical Blog",
+    "subtitle": "Structured writing space for cybersecurity labs, Linux administration, Azure security, web security, and career-transition lessons.",
+    "allCategories": "All Topics",
+    "categories": {
+      "cybersecurity": "Cybersecurity",
+      "linux": "Linux",
+      "azure": "Microsoft Azure",
+      "web-security": "Web Security",
+      "programming": "Programming",
+      "ai": "Artificial Intelligence",
+      "career-transition": "Career Transition"
+    },
+    "emptyTitle": "No articles published yet",
+    "emptyBody": "Rather than publishing placeholder or fictional posts, articles will be added here only once thoroughly written, reviewed, and backed by hands-on lab evidence.",
+    "plannedHeading": "Planned Upcoming Topics",
+    "readingTime": "min read",
+    "readArticle": "Read article →",
+    "tocHeading": "Table of Contents",
+    "relatedProjectsHeading": "Related Projects",
+    "referencesHeading": "References"
+  },
+  "contact": {
+    "kicker": "10 · Direct Communication",
+    "title": "Contact Me",
+    "intro": "Available for Junior Cybersecurity Analyst, SOC Analyst Tier 1, IT Security Technician, and Information Security Analyst opportunities in Marseille, across France, or remotely.",
+    "emailLabel": "Email",
+    "locationLabel": "Location",
+    "locationValue": "Marseille, France · On-site, Hybrid & Remote",
+    "copiedEmail": "Email address copied to clipboard.",
+    "copiedDraft": "Formatted message copied to clipboard.",
+    "form": {
+      "nameLabel": "Full name",
+      "namePlaceholder": "Your name",
+      "emailLabel": "Email address",
+      "emailPlaceholder": "you@organization.com",
+      "topicLabel": "Inquiry topic",
+      "topics": {
+        "soc": "SOC Analyst Tier 1 / Junior Cybersecurity Role",
+        "tech": "IT Security Technician / InfoSec Analyst",
+        "azure": "Azure Cloud Security / Career Mentorship",
+        "other": "Other professional inquiry"
+      },
+      "subjectLabel": "Subject",
+      "subjectPlaceholder": "Interview or collaboration",
+      "messageLabel": "Message",
+      "messagePlaceholder": "Share details about the role, team, or opportunity...",
+      "submit": "Prepare & Send Email",
+      "helper": "Opens your default email client locally — no external form backend or tracking.",
+      "openMailApp": "Open Email App",
+      "copyDraft": "Copy Message",
+      "readyMessage": "Your email draft for elisfreire1@gmail.com is ready. Use the buttons below if your email app did not open automatically.",
+      "errors": {
+        "name": "Please enter your name.",
+        "email": "Please enter a valid email address.",
+        "subject": "Please enter a subject.",
+        "message": "Please write a message of at least 10 characters."
+      }
+    }
+  },
+  "cvModal": {
+    "kicker": "Curriculum Vitae · Protected Preview",
+    "title": "Elisângelo Afonseca Freire",
+    "versionLabel": "CV Language:",
+    "enVersion": "English CV",
+    "frVersion": "French CV",
+    "requestPdf": "Request PDF Access",
+    "downloadPdf": "Download Official PDF",
+    "printBlockedToast": "Direct browser printing is disabled. Use Request PDF Access for the official file.",
+    "printBlockedTitle": "Protected Document — Authorization Required",
+    "printBlockedText": "Direct printing or saving of this CV preview is disabled. Please request authorized access to the official English or French PDF via elisfreire1@gmail.com.",
+    "privacyFooter": "Read-only web preview (phone number and date of birth omitted). Official English and French PDF versions are shared upon authorization.",
+    "requestPanel": {
+      "kicker": "Authorized PDF Access",
+      "title": "Request the Official English or French CV (PDF)",
+      "description": "Direct browser printing is disabled to protect personal details. Submit your name and organization below to request authorized access to the official PDF.",
+      "nameLabel": "Your Name",
+      "orgLabel": "Organization / Role",
+      "orgPlaceholder": "Company or Recruiter",
+      "sendEmail": "Request via Email",
+      "openCloud": "Open Cloud Request Link",
+      "copyRequest": "Copy Request Text",
+      "validationError": "Please enter both your name and your organization or role.",
+      "readyFeedback": "Access request prepared for elisfreire1@gmail.com.",
+      "copiedToast": "CV access request text copied."
+    }
+  },
+  "shareModal": {
+    "kicker": "Share Portfolio",
+    "title": "Share Elisângelo Freire's Portfolio",
+    "description": "Share this link with recruiters, SOC leads, or cybersecurity colleagues.",
+    "copyLink": "Copy Link",
+    "linkedin": "Share on LinkedIn",
+    "email": "Share via Email",
+    "copiedToast": "Portfolio link copied to clipboard.",
+    "shareText": "Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security"
+  },
+  "footer": {
+    "subtitle": "Cybersecurity Analyst in Training · Security Operations · Linux · Azure Cloud Security",
+    "backToTop": "Back to top",
+    "security": "Security Policy"
+  },
+  "pages": {
+    "backToHome": "← Back to Portfolio",
+    "allArticles": "All Articles",
+    "allProjects": "All Projects",
+    "allLabs": "All Labs",
+    "standaloneCv": "Open Standalone CV",
+    "breadcrumbsLabel": "Breadcrumb navigation",
+    "copyCode": "Copy code",
+    "codeCopied": "Code copied to clipboard.",
+    "publishedOn": "Published",
+    "updatedOn": "Updated",
+    "translation": {
+      "originalLanguage": "Original language",
+      "availableLanguages": "Available languages",
+      "fallbackNotice": "This article is currently displayed in its original language while the localized version is being reviewed or generated.",
+      "machineTranslatedNotice": "Translated automatically from the original article with technical terms and code preserved.",
+      "reviewedNotice": "Human-reviewed translation."
+    }
+  }
+}

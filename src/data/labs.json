@@ -1,0 +1,80 @@
+{
+  "categories": [
+    "linux-security",
+    "networking",
+    "soc-operations",
+    "siem-log-analysis",
+    "python-cybersecurity",
+    "docker-containers",
+    "microsoft-azure",
+    "iam",
+    "cloud-security",
+    "security-awareness"
+  ],
+  "labs": [
+    {
+      "id": "LAB-001",
+      "title": {
+        "en": "Home SOC Lab — Containerized Wazuh SIEM & Linux auditd",
+        "fr": "Laboratoire SOC Domestique — Wazuh SIEM conteneurisé & Linux auditd",
+        "pt": "Laboratório SOC Doméstico — Wazuh SIEM em contentores e Linux auditd"
+      },
+      "category": "siem-log-analysis",
+      "additionalCategories": ["soc-operations", "linux-security", "docker-containers"],
+      "date": "2026",
+      "status": "in-progress",
+      "published": true,
+      "difficulty": {
+        "en": "Foundational / Hands-on",
+        "fr": "Fondamental / Pratique",
+        "pt": "Fundamental / Prático"
+      },
+      "estimatedDuration": {
+        "en": "Ongoing home lab",
+        "fr": "Laboratoire continu",
+        "pt": "Laboratório contínuo"
+      },
+      "environment": "Ubuntu Linux · Docker Containers · Wazuh SIEM · Linux auditd",
+      "tools": ["Wazuh SIEM", "Docker", "Ubuntu Linux", "auditd"],
+      "learningObjectives": {
+        "en": [
+          "Practice centralized security monitoring and alert triage workflows",
+          "Inspect Linux auditd system events and authentication logs",
+          "Develop structured incident response documentation habits"
+        ],
+        "fr": [
+          "Pratiquer la surveillance de sécurité centralisée et le triage d'alertes",
+          "Analyser les événements système Linux auditd et les journaux d'authentification",
+          "Développer une documentation structurée de réponse aux incidents"
+        ],
+        "pt": [
+          "Praticar monitorização de segurança centralizada e triagem de alertas",
+          "Analisar eventos de sistema Linux auditd e registos de autenticação",
+          "Desenvolver hábitos estruturados de documentação de resposta a incidentes"
+        ]
+      },
+      "implementation": {
+        "en": "Local containerized Wazuh deployment paired with Linux auditd telemetry on Ubuntu to safely rehearse SOC Tier 1 log inspection in an isolated home environment.",
+        "fr": "Déploiement local conteneurisé de Wazuh associé à la télémétrie Linux auditd sous Ubuntu afin d'exercer l'analyse de logs SOC Niveau 1 dans un environnement isolé.",
+        "pt": "Implementação local em contentores do Wazuh combinada com telemetria Linux auditd em Ubuntu para treinar análise de logs SOC Nível 1 num ambiente doméstico isolado."
+      },
+      "evidence": {
+        "en": "Documentation and sanitized write-ups will be published once the laboratory documentation is finalized. No private hosts, credentials, or sensitive telemetry are published.",
+        "fr": "La documentation et les comptes rendus anonymisés seront publiés une fois finalisés. Aucun hôte privé, identifiant ou télémétrie sensible n'est publié.",
+        "pt": "A documentação e relatórios anonimizados serão publicados após finalização. Nenhum host privado, credencial ou telemetria sensível é publicado."
+      },
+      "results": {
+        "en": "In active development — no final lab report published yet.",
+        "fr": "En développement actif — aucun rapport final publié pour le moment.",
+        "pt": "Em desenvolvimento ativo — sem relatório final publicado de momento."
+      },
+      "lessonsLearned": {
+        "en": "Building a reproducible containerized lab reinforces Linux troubleshooting, structured log reading, and careful separation between local lab data and public documentation.",
+        "fr": "Construire un laboratoire conteneurisé reproductible renforce le dépannage Linux, la lecture structurée des logs et la séparation stricte entre données privées et documentation publique.",
+        "pt": "Construir um laboratório reproduzível em contentores reforça o diagnóstico Linux, a leitura estruturada de logs e a separação rigorosa entre dados locais e documentação pública."
+      },
+      "relatedSkills": ["ubuntu-linux", "log-analysis", "soc-triage", "docker-lxd"],
+      "githubUrl": ""
+    }
+  ]
+}

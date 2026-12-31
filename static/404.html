@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    http-equiv="Content-Security-Policy"
+    content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'self';"
+  />
+  <title>404 — Page Not Found | Elisângelo Freire</title>
+  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <style>
+    :root {
+      color-scheme: light;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      padding: 2rem;
+      background: #F5F3FA;
+      color: #18181B;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    main {
+      width: 100%;
+      max-width: 520px;
+      background: #FFFFFF;
+      border: 1px solid #E5E1EF;
+      border-top: 4px solid #2E1065;
+      border-radius: 12px;
+      padding: 2.25rem;
+      box-shadow: 0 8px 24px rgba(46, 16, 101, 0.08);
+    }
+    .code {
+      margin: 0;
+      font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+      font-size: 0.85rem;
+      font-weight: 700;
+      color: #805B07;
+    }
+    h1 {
+      margin: 0.5rem 0 0.75rem;
+      font-size: 1.75rem;
+      color: #2E1065;
+      line-height: 1.2;
+    }
+    p {
+      margin: 0 0 1.5rem;
+      color: #30343B;
+      line-height: 1.6;
+      font-size: 0.95rem;
+    }
+    .actions {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.65rem;
+    }
+    a {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      min-height: 40px;
+      padding: 0.5rem 1.1rem;
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .btn-primary {
+      background: #2E1065;
+      color: #FFFFFF;
+    }
+    .btn-primary:hover {
+      background: #4C1D95;
+    }
+    .btn-secondary {
+      background: #FFFFFF;
+      color: #2E1065;
+      border: 1px solid #CEC7DF;
+    }
+    .btn-secondary:hover {
+      border-color: #B8860B;
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <p class="code">HTTP 404 · RESOURCE NOT FOUND</p>
+    <h1>Page not found</h1>
+    <p>
+      The requested path does not exist on this portfolio. Return to the main page in English,
+      French, or Portuguese.
+    </p>
+    <div class="actions">
+      <a href="./" class="btn-primary">Return Home (EN)</a>
+      <a href="./?lang=fr" class="btn-secondary">Accueil (FR)</a>
+      <a href="./?lang=pt" class="btn-secondary">Início (PT)</a>
+    </div>
+  </main>
+</body>
+</html>

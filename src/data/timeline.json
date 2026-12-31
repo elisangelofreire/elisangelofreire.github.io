@@ -1,0 +1,94 @@
+{
+  "milestones": [
+    {
+      "id": "tl-2020",
+      "period": { "en": "2020", "fr": "2020", "pt": "2020" },
+      "status": "completed",
+      "title": {
+        "en": "HTML, CSS & Codecademy Projects",
+        "fr": "HTML, CSS et projets Codecademy",
+        "pt": "HTML, CSS e projetos Codecademy"
+      },
+      "detail": {
+        "en": "Started self-directed web development learning with semantic HTML, CSS layouts, Git, and first public GitHub repositories (Excursion, Colmar Academy).",
+        "fr": "Début de l'apprentissage autodidacte du développement web : HTML sémantique, mises en page CSS, Git et premiers dépôts publics GitHub (Excursion, Colmar Academy).",
+        "pt": "Início da aprendizagem autodidata em desenvolvimento web com HTML semântico, layouts CSS, Git e primeiros repositórios públicos no GitHub (Excursion, Colmar Academy)."
+      }
+    },
+    {
+      "id": "tl-2022",
+      "period": { "en": "2022", "fr": "2022", "pt": "2022" },
+      "status": "completed",
+      "title": {
+        "en": "Additional Web Development Exercises",
+        "fr": "Exercices complémentaires de développement web",
+        "pt": "Exercícios adicionais de desenvolvimento web"
+      },
+      "detail": {
+        "en": "Continued off-platform HTML/CSS and GitHub repository workflow practice alongside teaching and academic coordination responsibilities.",
+        "fr": "Poursuite de la pratique hors plateforme HTML/CSS et des flux GitHub en parallèle de l'enseignement et de la coordination pédagogique.",
+        "pt": "Continuação da prática off-platform em HTML/CSS e fluxos GitHub em paralelo com a docência e coordenação pedagógica."
+      }
+    },
+    {
+      "id": "tl-2025",
+      "period": { "en": "2025", "fr": "2025", "pt": "2025" },
+      "status": "completed",
+      "title": {
+        "en": "JavaScript & Responsive Web Design",
+        "fr": "JavaScript et Responsive Web Design",
+        "pt": "JavaScript e Design Web Responsivo"
+      },
+      "detail": {
+        "en": "Built vanilla JavaScript exercises (calculator, interactive quiz) and freeCodeCamp responsive design modules while completing French FLEA training and Google AI credentials.",
+        "fr": "Réalisation d'exercices JavaScript pur (calculatrice, quiz interactif) et de modules freeCodeCamp tout en validant le parcours FLEA et les certificats Google AI.",
+        "pt": "Desenvolvimento de exercícios em JavaScript puro (calculadora, quiz interativo) e módulos freeCodeCamp, concluindo ainda o curso FLEA e certificações Google AI."
+      }
+    },
+    {
+      "id": "tl-2026",
+      "period": { "en": "2026", "fr": "2026", "pt": "2026" },
+      "status": "in-progress",
+      "title": {
+        "en": "Artificial Intelligence & Cybersecurity Professional Learning",
+        "fr": "Apprentissage professionnel en IA et Cybersécurité",
+        "pt": "Formação profissional em IA e Cibersegurança"
+      },
+      "detail": {
+        "en": "Actively pursuing the Google Cybersecurity Professional Certificate (currently studying Assets, Threats, and Vulnerabilities) and practicing with a containerized Wazuh SIEM and Linux auditd home lab.",
+        "fr": "Préparation active du Google Cybersecurity Professional Certificate (cours actuel : Assets, Threats, and Vulnerabilities) et pratique sur un laboratoire domestique conteneurisé Wazuh SIEM et Linux auditd.",
+        "pt": "A frequentar o Google Cybersecurity Professional Certificate (curso atual: Assets, Threats, and Vulnerabilities) e a praticar num laboratório doméstico em contentores com Wazuh SIEM e Linux auditd."
+      }
+    },
+    {
+      "id": "tl-next",
+      "period": { "en": "Next Stage", "fr": "Étape suivante", "pt": "Próxima etapa" },
+      "status": "planned",
+      "title": {
+        "en": "SOC Operations, Linux Security, Azure Foundations & French B2 Objective",
+        "fr": "Opérations SOC, Sécurité Linux, Fondamentaux Azure & Objectif Français B2",
+        "pt": "Operações SOC, Segurança Linux, Fundamentos Azure e Objetivo Francês B2"
+      },
+      "detail": {
+        "en": "Enter the cybersecurity workforce as a Junior SOC Analyst (Tier 1), Junior Cybersecurity Analyst, IT Security Technician, or Information Security Analyst while publishing documented Linux and SOC labs and progressing from certified French B1 toward a future French B2 objective.",
+        "fr": "Intégrer le secteur en tant qu'Analyste SOC Junior (Niveau 1), Analyste Cybersécurité Junior, Technicien Sécurité IT ou Analyste Sécurité de l'Information tout en publiant des laboratoires Linux et SOC et en poursuivant la progression du Français B1 certifié vers un objectif futur de niveau B2.",
+        "pt": "Entrar no mercado de cibersegurança como Analista SOC Júnior (Nível 1), Analista Júnior de Cibersegurança, Técnico de Segurança IT ou Analista de Segurança da Informação, publicando laboratórios Linux e SOC e progredindo do Francês B1 certificado rumo ao objetivo futuro de nível B2."
+      }
+    },
+    {
+      "id": "tl-longterm",
+      "period": { "en": "Long-Term Objective", "fr": "Objectif long terme", "pt": "Objetivo longo prazo" },
+      "status": "planned",
+      "title": {
+        "en": "Cloud Security Engineer (Microsoft Azure)",
+        "fr": "Ingénieur Sécurité Cloud (Microsoft Azure)",
+        "pt": "Engenheiro de Segurança na Cloud (Microsoft Azure)"
+      },
+      "detail": {
+        "en": "Specialize in Microsoft Azure Cloud Security engineering — combining operational SOC defense, secure coding awareness, automation, DevSecOps, and Azure identity/network protection.",
+        "fr": "Se spécialiser en ingénierie de sécurité cloud Microsoft Azure — en combinant défense SOC opérationnelle, sensibilisation au code sûr, automatisation, DevSecOps et sécurité identité/réseau Azure.",
+        "pt": "Especializar-se em Engenharia de Segurança na Cloud Microsoft Azure — combinando defesa SOC operacional, código seguro, automação, DevSecOps e proteção de identidades/redes no Azure."
+      }
+    }
+  ]
+}

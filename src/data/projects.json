@@ -1,0 +1,543 @@
+{
+  "categories": [
+    "cybersecurity",
+    "azure-cloud-security",
+    "linux-infrastructure",
+    "automation-scripting",
+    "web-development",
+    "ai-technology"
+  ],
+  "projects": [
+    {
+      "id": "javascript-calculator",
+      "repository": "Calculator_with_JavaScrit",
+      "displayName": {
+        "en": "JavaScript Calculator",
+        "fr": "Calculatrice JavaScript",
+        "pt": "Calculadora em JavaScript"
+      },
+      "shortDescription": {
+        "en": "JavaScript calculator developed as part of a structured JavaScript learning course.",
+        "fr": "Calculatrice JavaScript développée dans le cadre d'un cours d'apprentissage JavaScript.",
+        "pt": "Calculadora em JavaScript desenvolvida no âmbito de um curso de aprendizagem de JavaScript."
+      },
+      "categories": ["web-development"],
+      "technologies": ["JavaScript", "HTML", "CSS"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": true,
+      "published": true,
+      "updatedAt": "2025-01",
+      "year": 2025,
+      "attribution": {
+        "en": "JavaScript course learning repository",
+        "fr": "Dépôt d'apprentissage issu d'un cours JavaScript",
+        "pt": "Repositório de aprendizagem de curso JavaScript"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Public GitHub repository containing a browser-based calculator exercise created while studying core JavaScript logic, DOM event handling, and state updates.",
+          "fr": "Dépôt GitHub public contenant un exercice de calculatrice web réalisé lors de l'apprentissage de la logique JavaScript, des événements DOM et de la gestion d'état.",
+          "pt": "Repositório público no GitHub com um exercício de calculadora web criado durante o estudo de lógica JavaScript, eventos DOM e gestão de estado."
+        },
+        "problemStatement": {
+          "en": "Practice deterministic input parsing, operator precedence, and interactive UI updates in vanilla JavaScript without external libraries.",
+          "fr": "Pratiquer l'analyse déterministe des entrées utilisateur, la gestion des opérations et la mise à jour interactive de l'interface en JavaScript pur.",
+          "pt": "Praticar o tratamento determinístico de entradas de utilizador, gestão de operações e atualização interativa da interface em JavaScript puro."
+        },
+        "learningObjectives": {
+          "en": [
+            "Handle user input events safely and predictably",
+            "Structure modular JavaScript functions for arithmetic operations",
+            "Avoid unsafe dynamic evaluation patterns when parsing input"
+          ],
+          "fr": [
+            "Gérer les événements d'entrée utilisateur de façon fiable et prévisible",
+            "Structurer des fonctions JavaScript modulaires pour les opérations arithmétiques",
+            "Éviter l'évaluation dynamique non sécurisée lors du traitement des entrées"
+          ],
+          "pt": [
+            "Gerir eventos de entrada do utilizador de forma previsível e segura",
+            "Estruturar funções JavaScript modulares para operações aritméticas",
+            "Evitar avaliação dinâmica insegura ao processar entradas"
+          ]
+        },
+        "securityConsiderations": {
+          "en": "Input handling exercises directly connect to application security fundamentals: validating user input and avoiding dynamic code execution (such as eval) prevents injection flaws.",
+          "fr": "Les exercices de traitement des entrées sont directement liés aux fondamentaux de la sécurité applicative : valider les saisies et éviter eval prévient les failles d'injection.",
+          "pt": "Exercícios de tratamento de entradas ligam-se diretamente aos fundamentos de segurança aplicacional: validar dados e evitar eval previne falhas de injeção."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the January 2025 GitHub update date. This educational repository has not been audited as production software.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub de janvier 2025. Ce dépôt pédagogique n'a pas fait l'objet d'un audit pour un usage en production.",
+          "pt": "Os metadados refletem a data de atualização de janeiro de 2025 no GitHub. Este repositório educativo não foi auditado como software de produção."
+        }
+      }
+    },
+    {
+      "id": "responsive-web-design-freecodecamp",
+      "repository": "Responsive-Web-Design_freeCodeCamp",
+      "displayName": {
+        "en": "Responsive Web Design Collection",
+        "fr": "Collection Responsive Web Design",
+        "pt": "Coleção Responsive Web Design"
+      },
+      "shortDescription": {
+        "en": "Responsive web design learning projects associated with the freeCodeCamp curriculum.",
+        "fr": "Projets d'apprentissage en conception web responsive associés au parcours freeCodeCamp.",
+        "pt": "Projetos de aprendizagem de design web responsivo associados ao currículo freeCodeCamp."
+      },
+      "categories": ["web-development"],
+      "technologies": ["HTML", "CSS", "Responsive Design"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": true,
+      "published": true,
+      "updatedAt": "2025-01",
+      "year": 2025,
+      "attribution": {
+        "en": "Associated with freeCodeCamp curriculum",
+        "fr": "Associé au parcours freeCodeCamp",
+        "pt": "Associado ao currículo freeCodeCamp"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Collection of semantic HTML5 and CSS3 layout exercises completed alongside the freeCodeCamp Responsive Web Design track.",
+          "fr": "Collection d'exercices HTML5 sémantique et CSS3 réalisés dans le cadre du parcours Responsive Web Design de freeCodeCamp.",
+          "pt": "Coleção de exercícios de HTML5 semântico e CSS3 realizados no âmbito do percurso Responsive Web Design da freeCodeCamp."
+        },
+        "problemStatement": {
+          "en": "Build accessible, fluid multi-viewport layouts using core CSS Flexbox, Grid, and semantic markup.",
+          "fr": "Construire des mises en page accessibles et fluides multi-écrans à l'aide de Flexbox, Grid et de balises sémantiques.",
+          "pt": "Construir layouts acessíveis e fluidos para múltiplos ecrãs usando Flexbox, Grid e marcação semântica."
+        },
+        "learningObjectives": {
+          "en": [
+            "Apply semantic HTML document structure and accessibility landmarks",
+            "Design responsive breakpoints across desktop, tablet, and mobile viewports",
+            "Maintain clean version history with Git and GitHub"
+          ],
+          "fr": [
+            "Appliquer une structure HTML sémantique et des repères d'accessibilité",
+            "Concevoir des points de rupture responsives sur ordinateur, tablette et mobile",
+            "Maintenir un historique Git propre sur GitHub"
+          ],
+          "pt": [
+            "Aplicar estrutura HTML semântica e marcos de acessibilidade",
+            "Conceber layouts responsivos para desktop, tablet e telemóvel",
+            "Manter histórico limpo de versões com Git e GitHub"
+          ]
+        },
+        "securityConsiderations": {
+          "en": "Clean semantic markup and minimal third-party dependencies reduce client-side attack surface and improve maintainability.",
+          "fr": "Un balisage sémantique propre et peu de dépendances tierces réduisent la surface d'attaque côté client et améliorent la maintenabilité.",
+          "pt": "Marcação semântica limpa e mínimas dependências de terceiros reduzem a superfície de ataque no cliente e melhoram a manutenção."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the January 2025 GitHub update date. Archived as educational coursework rather than production deployment.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub de janvier 2025. Conservé en tant que travaux pédagogiques et non déploiement en production.",
+          "pt": "Os metadados refletem a data de atualização de janeiro de 2025 no GitHub. Mantido como trabalho educativo e não como implementação em produção."
+        }
+      }
+    },
+    {
+      "id": "interactive-javascript-quiz",
+      "repository": "Quizz_with_JavaScript",
+      "displayName": {
+        "en": "Interactive JavaScript Quiz",
+        "fr": "Quiz Interactif JavaScript",
+        "pt": "Quiz Interativo em JavaScript"
+      },
+      "shortDescription": {
+        "en": "Interactive quiz application built using vanilla JavaScript, HTML, and CSS.",
+        "fr": "Application de quiz interactif développée en JavaScript pur, HTML et CSS.",
+        "pt": "Aplicação de quiz interativo desenvolvida com JavaScript puro, HTML e CSS."
+      },
+      "categories": ["web-development"],
+      "technologies": ["HTML", "CSS", "JavaScript"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": true,
+      "published": true,
+      "updatedAt": "2025-01",
+      "year": 2025,
+      "attribution": {
+        "en": "Self-directed JavaScript educational project",
+        "fr": "Projet pédagogique JavaScript autodidacte",
+        "pt": "Projeto educativo autodidata em JavaScript"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Interactive quiz exercise built to practice client-side state transitions, question rendering, and score calculation in vanilla JavaScript.",
+          "fr": "Exercice de quiz interactif conçu pour pratiquer les transitions d'état côté client, l'affichage dynamique des questions et le calcul de score en JavaScript pur.",
+          "pt": "Exercício de quiz interativo criado para praticar transições de estado no cliente, apresentação dinâmica de perguntas e cálculo de pontuação em JavaScript puro."
+        },
+        "problemStatement": {
+          "en": "Coordinate interactive question flows, user selections, and feedback states without relying on a front-end framework.",
+          "fr": "Coordonner l'enchaînement des questions, les choix utilisateur et le retour immédiat sans recourir à un framework front-end.",
+          "pt": "Coordenar o fluxo de perguntas, seleções do utilizador e feedback imediato sem recorrer a uma framework front-end."
+        },
+        "learningObjectives": {
+          "en": [
+            "Manage application state in plain JavaScript",
+            "Render interactive DOM elements cleanly",
+            "Apply pedagogical feedback patterns applicable to future security awareness tools"
+          ],
+          "fr": [
+            "Gérer l'état applicatif en JavaScript pur",
+            "Manipuler le DOM de façon structurée",
+            "Appliquer des mécanismes pédagogiques utiles aux futurs outils de sensibilisation cybersécurité"
+          ],
+          "pt": [
+            "Gerir o estado da aplicação em JavaScript puro",
+            "Manipular elementos DOM de forma estruturada",
+            "Aplicar padrões pedagógicos úteis para futuras ferramentas de sensibilização em cibersegurança"
+          ]
+        },
+        "securityConsiderations": {
+          "en": "Forms the technical foundation for the planned Cybersecurity Awareness Quiz, emphasizing safe text rendering (textContent) over raw HTML injection.",
+          "fr": "Constitue une base technique pour le futur quiz de sensibilisation cybersécurité, en privilégiant le rendu texte sûr (textContent) plutôt que l'injection HTML.",
+          "pt": "Constitui base técnica para o futuro Quiz de Sensibilização em Cibersegurança, priorizando renderização segura de texto (textContent) em vez de injeção HTML."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the January 2025 GitHub update date. Listed as an unverified educational repository.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub de janvier 2025. Référencé comme dépôt pédagogique non audité.",
+          "pt": "Os metadados refletem a data de atualização de janeiro de 2025 no GitHub. Listado como repositório educativo não auditado."
+        }
+      }
+    },
+    {
+      "id": "react-fundamentals",
+      "repository": "Course003_React",
+      "displayName": {
+        "en": "React Fundamentals",
+        "fr": "Fondamentaux React",
+        "pt": "Fundamentos de React"
+      },
+      "shortDescription": {
+        "en": "React learning exercises associated with W3Schools tutorials.",
+        "fr": "Exercices d'apprentissage React associés aux tutoriels W3Schools.",
+        "pt": "Exercícios de aprendizagem de React associados aos tutoriais W3Schools."
+      },
+      "categories": ["web-development"],
+      "technologies": ["React", "JavaScript"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": false,
+      "published": true,
+      "updatedAt": "2024-06",
+      "year": 2024,
+      "attribution": {
+        "en": "Associated with W3Schools React tutorials",
+        "fr": "Associé aux tutoriels React de W3Schools",
+        "pt": "Associado aos tutoriais React da W3Schools"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Introductory component-based UI exercises exploring React syntax, props, and state concepts through W3Schools practice modules.",
+          "fr": "Exercices d'introduction aux interfaces par composants explorant la syntaxe React, les props et la gestion d'état via W3Schools.",
+          "pt": "Exercícios introdutórios de interfaces baseadas em componentes, explorando sintaxe React, props e estado através da W3Schools."
+        },
+        "securityConsiderations": {
+          "en": "Understanding component lifecycles and JSX escaping helps cybersecurity analysts recognize client-side XSS boundaries in modern single-page applications.",
+          "fr": "Comprendre le cycle de vie des composants et l'échappement JSX aide un analyste cybersécurité à identifier les risques XSS dans les SPA modernes.",
+          "pt": "Compreender ciclos de vida de componentes e escape JSX ajuda analistas de cibersegurança a identificar limites de XSS em SPAs modernas."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the June 2024 GitHub update date. Represents exploratory coursework.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub de juin 2024. Représente des exercices d'exploration.",
+          "pt": "Os metadados refletem a data de atualização de junho de 2024 no GitHub. Representa exercícios exploratórios."
+        }
+      }
+    },
+    {
+      "id": "wedding-rsvp-fork",
+      "repository": "wedding-rsvp-off-platform-project",
+      "displayName": {
+        "en": "Wedding RSVP Project",
+        "fr": "Projet Wedding RSVP (Fork)",
+        "pt": "Projeto Wedding RSVP (Fork)"
+      },
+      "shortDescription": {
+        "en": "Educational repository forked from Codecademy for off-platform web development practice.",
+        "fr": "Dépôt pédagogique forké depuis Codecademy pour la pratique hors plateforme en développement web.",
+        "pt": "Repositório educativo obtido por fork da Codecademy para prática off-platform de desenvolvimento web."
+      },
+      "categories": ["web-development"],
+      "technologies": ["HTML", "CSS", "Git"],
+      "type": "fork",
+      "status": "unverified",
+      "featured": false,
+      "published": true,
+      "updatedAt": "2022-05",
+      "year": 2022,
+      "attribution": {
+        "en": "Educational fork — Forked from Codecademy",
+        "fr": "Fork pédagogique — Forké depuis Codecademy",
+        "pt": "Fork educativo — Fork original da Codecademy"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Off-platform Codecademy educational fork preserved transparently to document early Git/GitHub workflow practice.",
+          "fr": "Fork pédagogique hors plateforme issu de Codecademy, conservé de manière transparente pour documenter la pratique initiale de Git et GitHub.",
+          "pt": "Fork educativo off-platform da Codecademy, mantido de forma transparente para documentar a prática inicial de fluxos Git e GitHub."
+        },
+        "verificationNote": {
+          "en": "Explicitly identified as a fork of a Codecademy educational repository. Repository metadata reflects the May 2022 GitHub update date.",
+          "fr": "Explicitement identifié comme un fork d'un dépôt pédagogique Codecademy. Mise à jour GitHub enregistrée en mai 2022.",
+          "pt": "Identificado explicitamente como fork de um repositório educativo da Codecademy. Atualização no GitHub registada em maio de 2022."
+        }
+      }
+    },
+    {
+      "id": "colmar-academy-website",
+      "repository": "colmar-site-codecademy",
+      "displayName": {
+        "en": "Colmar Academy Website",
+        "fr": "Site Colmar Academy",
+        "pt": "Website Colmar Academy"
+      },
+      "shortDescription": {
+        "en": "Codecademy educational project practicing multi-section HTML and CSS layout design.",
+        "fr": "Projet pédagogique Codecademy axé sur la mise en page HTML et CSS multi-sections.",
+        "pt": "Projeto educativo da Codecademy focado no design de layout multi-secção em HTML e CSS."
+      },
+      "categories": ["web-development"],
+      "technologies": ["HTML", "CSS"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": false,
+      "published": true,
+      "updatedAt": "2020-11",
+      "year": 2020,
+      "attribution": {
+        "en": "Codecademy educational project",
+        "fr": "Projet pédagogique Codecademy",
+        "pt": "Projeto educativo Codecademy"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Capstone HTML and CSS layout exercise from the Codecademy Build a Website with HTML, CSS, and GitHub Pages skill path.",
+          "fr": "Exercice de mise en page HTML et CSS issu du parcours Codecademy « Build a Website with HTML, CSS, and GitHub Pages ».",
+          "pt": "Exercício de layout HTML e CSS do percurso Codecademy «Build a Website with HTML, CSS, and GitHub Pages»."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the November 2020 GitHub update date. Preserved as part of the technical learning timeline.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub de novembre 2020. Conservé dans le cadre de la chronologie technique.",
+          "pt": "Os metadados refletem a data de atualização de novembro de 2020 no GitHub. Preservado como parte da cronologia técnica."
+        }
+      }
+    },
+    {
+      "id": "excursion-landing-page",
+      "repository": "excursion",
+      "displayName": {
+        "en": "Excursion Landing Page",
+        "fr": "Page Excursion",
+        "pt": "Página Excursion"
+      },
+      "shortDescription": {
+        "en": "Codecademy educational project introducing HTML/CSS structure and GitHub Pages publishing.",
+        "fr": "Projet pédagogique Codecademy d'introduction à la structure HTML/CSS et à la publication GitHub Pages.",
+        "pt": "Projeto educativo da Codecademy de introdução à estrutura HTML/CSS e publicação no GitHub Pages."
+      },
+      "categories": ["web-development"],
+      "technologies": ["HTML", "CSS"],
+      "type": "educational",
+      "status": "unverified",
+      "featured": false,
+      "published": true,
+      "updatedAt": "2020-08",
+      "year": 2020,
+      "attribution": {
+        "en": "Codecademy educational project",
+        "fr": "Projet pédagogique Codecademy",
+        "pt": "Projeto educativo Codecademy"
+      },
+      "liveDemoUrl": "",
+      "image": "",
+      "caseStudy": {
+        "overview": {
+          "en": "Foundational static landing page exercise completed in 2020 during initial web development and Git/GitHub Pages training.",
+          "fr": "Exercice fondamental de page statique réalisé en 2020 lors de l'initiation au développement web et à GitHub Pages.",
+          "pt": "Exercício fundamental de página estática realizado em 2020 durante a iniciação ao desenvolvimento web e GitHub Pages."
+        },
+        "verificationNote": {
+          "en": "Repository metadata reflects the August 2020 GitHub update date. Preserved transparently as early learning work.",
+          "fr": "Les métadonnées reflètent la date de mise à jour GitHub d'août 2020. Conservé en toute transparence comme travail initial.",
+          "pt": "Os metadados refletem a data de atualização de agosto de 2020 no GitHub. Preservado com transparência como trabalho inicial."
+        }
+      }
+    }
+  ],
+  "plannedRoadmap": [
+    {
+      "id": "roadmap-secure-portfolio",
+      "displayName": {
+        "en": "Secure Personal Portfolio",
+        "fr": "Portefeuille Personnel Sécurisé",
+        "pt": "Portefólio Pessoal Seguro"
+      },
+      "categories": ["cybersecurity", "web-development"],
+      "technologies": ["HTML5", "CSS3", "JavaScript", "CSP", "GitHub Actions"],
+      "status": "in-progress",
+      "published": false
+    },
+    {
+      "id": "roadmap-awareness-quiz",
+      "displayName": {
+        "en": "Cybersecurity Awareness Quiz",
+        "fr": "Quiz de Sensibilisation Cybersécurité",
+        "pt": "Quiz de Sensibilização em Cibersegurança"
+      },
+      "categories": ["cybersecurity", "web-development"],
+      "technologies": ["JavaScript", "Security Awareness"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-phishing-analysis",
+      "displayName": {
+        "en": "Phishing Email Analysis",
+        "fr": "Analyse d'E-mails de Phishing",
+        "pt": "Análise de E-mails de Phishing"
+      },
+      "categories": ["cybersecurity"],
+      "technologies": ["SPF/DKIM/DMARC", "Header Analysis", "SOC Triage"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-linux-hardening",
+      "displayName": {
+        "en": "Linux System Hardening",
+        "fr": "Durcissement Système Linux",
+        "pt": "Hardening de Sistemas Linux"
+      },
+      "categories": ["cybersecurity", "linux-infrastructure"],
+      "technologies": ["Ubuntu", "UFW", "SSH", "auditd"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-linux-log-analysis",
+      "displayName": {
+        "en": "Linux Log Analysis",
+        "fr": "Analyse de Journaux Linux",
+        "pt": "Análise de Registos (Logs) Linux"
+      },
+      "categories": ["cybersecurity", "linux-infrastructure"],
+      "technologies": ["journalctl", "auditd", "Bash"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-wazuh-soc-lab",
+      "displayName": {
+        "en": "Home SOC Lab with Wazuh",
+        "fr": "Laboratoire SOC Domestique avec Wazuh",
+        "pt": "Laboratório SOC Doméstico com Wazuh"
+      },
+      "categories": ["cybersecurity", "linux-infrastructure"],
+      "technologies": ["Wazuh SIEM", "Docker", "Linux auditd"],
+      "status": "in-progress",
+      "published": false
+    },
+    {
+      "id": "roadmap-network-traffic",
+      "displayName": {
+        "en": "Network Traffic Analysis",
+        "fr": "Analyse de Trafic Réseau",
+        "pt": "Análise de Tráfego de Rede"
+      },
+      "categories": ["cybersecurity", "linux-infrastructure"],
+      "technologies": ["TCP/IP", "Packet Analysis", "Wireshark"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-docker-security",
+      "displayName": {
+        "en": "Docker Security Lab",
+        "fr": "Laboratoire Sécurité Docker",
+        "pt": "Laboratório de Segurança Docker"
+      },
+      "categories": ["cybersecurity", "linux-infrastructure"],
+      "technologies": ["Docker", "LXC", "Least Privilege"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-python-automation",
+      "displayName": {
+        "en": "Python Security Automation",
+        "fr": "Automatisation Sécurité avec Python",
+        "pt": "Automação de Segurança com Python"
+      },
+      "categories": ["cybersecurity", "automation-scripting"],
+      "technologies": ["Python", "Log Parsing", "Automation"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-azure-identity",
+      "displayName": {
+        "en": "Azure Identity Security",
+        "fr": "Sécurité des Identités Azure",
+        "pt": "Segurança de Identidades no Azure"
+      },
+      "categories": ["azure-cloud-security", "cybersecurity"],
+      "technologies": ["Microsoft Entra ID", "RBAC", "Conditional Access"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-azure-network",
+      "displayName": {
+        "en": "Azure Network Security",
+        "fr": "Sécurité Réseau Azure",
+        "pt": "Segurança de Rede no Azure"
+      },
+      "categories": ["azure-cloud-security", "cybersecurity"],
+      "technologies": ["NSG", "VNet", "Azure Firewall"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-sentinel-monitoring",
+      "displayName": {
+        "en": "Microsoft Sentinel Monitoring",
+        "fr": "Surveillance Microsoft Sentinel",
+        "pt": "Monitorização com Microsoft Sentinel"
+      },
+      "categories": ["azure-cloud-security", "cybersecurity"],
+      "technologies": ["Microsoft Sentinel", "KQL", "SIEM"],
+      "status": "planned",
+      "published": false
+    },
+    {
+      "id": "roadmap-azure-swa",
+      "displayName": {
+        "en": "Azure Static Web Apps Deployment",
+        "fr": "Déploiement Azure Static Web Apps",
+        "pt": "Implementação em Azure Static Web Apps"
+      },
+      "categories": ["azure-cloud-security", "web-development"],
+      "technologies": ["Azure Static Web Apps", "CI/CD", "Security Headers"],
+      "status": "planned",
+      "published": false
+    }
+  ]
+}

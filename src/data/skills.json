@@ -1,0 +1,270 @@
+{
+  "categories": [
+    {
+      "id": "operating-systems",
+      "skills": [
+        {
+          "id": "ubuntu-linux",
+          "name": {
+            "en": "Linux Administration & Maintenance (Ubuntu, Linux Mint, Fedora, openSUSE)",
+            "fr": "Administration et maintenance Linux (Ubuntu, Linux Mint, Fedora, openSUSE)",
+            "pt": "Administração e manutenção Linux (Ubuntu, Linux Mint, Fedora, openSUSE)"
+          },
+          "level": "hands-on",
+          "detail": {
+            "en": "System installation, configuration, Bash command line, local security fundamentals, and system hardening practice.",
+            "fr": "Installation et configuration système, ligne de commande Bash, principes de sécurité locale et pratique du durcissement.",
+            "pt": "Instalação e configuração de sistemas, linha de comandos Bash, princípios de segurança local e prática de hardening."
+          },
+          "evidence": ["cert-lfs101x", "LAB-001"]
+        },
+        {
+          "id": "windows-maintenance",
+          "name": {
+            "en": "Windows Workstation Maintenance & Support",
+            "fr": "Maintenance et support des postes Windows",
+            "pt": "Manutenção e suporte de estações Windows"
+          },
+          "level": "applied",
+          "detail": {
+            "en": "OS installation, workstation troubleshooting, preventive maintenance, endpoint protection, and data recovery.",
+            "fr": "Installation OS, diagnostic de postes, maintenance préventive, protection des endpoints et récupération de données.",
+            "pt": "Instalação de sistemas operativos, diagnóstico, manutenção preventiva, proteção de endpoints e recuperação de dados."
+          },
+          "evidence": ["cert-iefpp", "exp-azm", "exp-fif"]
+        }
+      ]
+    },
+    {
+      "id": "networking",
+      "skills": [
+        {
+          "id": "network-troubleshooting",
+          "name": {
+            "en": "Network Troubleshooting & Client/Enterprise LAN",
+            "fr": "Dépannage réseau et réseaux locaux (LAN)",
+            "pt": "Resolução de problemas de rede e LAN cliente/empresa"
+          },
+          "level": "hands-on",
+          "detail": {
+            "en": "Connectivity diagnostics, workstation network configuration, and physical LAN / RJ45 cable maintenance.",
+            "fr": "Diagnostic de connectivité, configuration réseau des postes et maintenance physique LAN / câbles RJ45.",
+            "pt": "Diagnóstico de conectividade, configuração de rede em estações e manutenção física de cabos LAN / RJ45."
+          },
+          "evidence": ["cert-iefpp", "exp-azm"]
+        }
+      ]
+    },
+    {
+      "id": "cybersecurity",
+      "skills": [
+        {
+          "id": "assets-threats-vulns",
+          "name": {
+            "en": "Assets, Threats & Vulnerabilities · System Hardening",
+            "fr": "Actifs, menaces et vulnérabilités · Durcissement système",
+            "pt": "Ativos, ameaças e vulnerabilidades · System Hardening"
+          },
+          "level": "learning",
+          "detail": {
+            "en": "Currently studying Assets, Threats, and Vulnerabilities within the Google Cybersecurity Professional Certificate, alongside practical endpoint protection and malware removal.",
+            "fr": "Actuellement en cours sur « Assets, Threats, and Vulnerabilities » (Google Cybersecurity Certificate), complété par la protection des postes et la suppression de malwares.",
+            "pt": "Atualmente a estudar «Assets, Threats, and Vulnerabilities» (Google Cybersecurity Certificate), aliado à proteção de endpoints e remoção de malware."
+          },
+          "evidence": ["cert-google-cyber", "LAB-001"]
+        },
+        {
+          "id": "endpoint-protection",
+          "name": {
+            "en": "Endpoint Protection, Malware Removal & Data Recovery",
+            "fr": "Protection des postes, suppression de malwares et récupération de données",
+            "pt": "Proteção de endpoints, remoção de malware e recuperação de dados"
+          },
+          "level": "hands-on",
+          "detail": {
+            "en": "Practical remediation of infected workstations, preventive security hygiene, and structured backup/recovery workflows.",
+            "fr": "Remédiation pratique de postes infectés, hygiène de sécurité préventive et procédures de récupération.",
+            "pt": "Remediação prática de equipamentos infetados, higiene de segurança preventiva e processos de recuperação de dados."
+          },
+          "evidence": ["exp-fif", "exp-azm"]
+        }
+      ]
+    },
+    {
+      "id": "security-operations",
+      "skills": [
+        {
+          "id": "soc-triage",
+          "name": {
+            "en": "SOC Operations, Security Monitoring & Log Analysis",
+            "fr": "Opérations SOC, surveillance de sécurité et analyse de logs",
+            "pt": "Operações SOC, monitorização de segurança e análise de logs"
+          },
+          "level": "learning",
+          "detail": {
+            "en": "Developing practical alert triage, Linux auditd inspection, and Wazuh SIEM workflows in a containerized home lab.",
+            "fr": "Développement de la pratique de triage d'alertes, d'inspection Linux auditd et de Wazuh SIEM en laboratoire domestique conteneurisé.",
+            "pt": "Desenvolvimento prático de triagem de alertas, inspeção Linux auditd e Wazuh SIEM em laboratório doméstico em contentores."
+          },
+          "evidence": ["LAB-001", "cert-google-cyber"]
+        }
+      ]
+    },
+    {
+      "id": "cloud-security",
+      "skills": [
+        {
+          "id": "azure-cloud-security",
+          "name": {
+            "en": "Microsoft Azure Cloud Security (Career Objective)",
+            "fr": "Sécurité Cloud Microsoft Azure (Objectif de carrière)",
+            "pt": "Segurança na Cloud Microsoft Azure (Objetivo de carreira)"
+          },
+          "level": "learning",
+          "detail": {
+            "en": "Long-term specialization target following entry into SOC/IT security operations and completion of core cybersecurity foundations.",
+            "fr": "Spécialisation visée à long terme après l'entrée en opérations SOC/sécurité et la finalisation du socle cybersécurité.",
+            "pt": "Especialização alvo a longo prazo após entrada em operações SOC/segurança e conclusão da base de cibersegurança."
+          },
+          "evidence": ["cert-azure-planned"]
+        }
+      ]
+    },
+    {
+      "id": "programming-scripting",
+      "skills": [
+        {
+          "id": "javascript-bash",
+          "name": {
+            "en": "JavaScript & Bash Shell Fundamentals",
+            "fr": "Fondamentaux JavaScript et Shell Bash",
+            "pt": "Fundamentos de JavaScript e Shell Bash"
+          },
+          "level": "foundational",
+          "detail": {
+            "en": "Interactive scripting, DOM manipulation, input validation concepts, and Linux Bash shell fundamentals.",
+            "fr": "Scripts interactifs, manipulation DOM, validation d'entrées et bases du shell Bash sous Linux.",
+            "pt": "Scripting interativo, manipulação DOM, validação de entradas e fundamentos da shell Bash em Linux."
+          },
+          "evidence": ["javascript-calculator", "interactive-javascript-quiz", "cert-lfs101x"]
+        }
+      ]
+    },
+    {
+      "id": "web-development",
+      "skills": [
+        {
+          "id": "html-css-web",
+          "name": {
+            "en": "HTML5, CSS3, Responsive Design & Secure Coding Mindset",
+            "fr": "HTML5, CSS3, Responsive Design et sensibilisation au code sûr",
+            "pt": "HTML5, CSS3, Design Responsivo e mentalidade de código seguro"
+          },
+          "level": "hands-on",
+          "detail": {
+            "en": "Self-directed web development practice since 2020, forming a strong bridge to application security and DevSecOps.",
+            "fr": "Pratique autodidacte du développement web depuis 2020, offrant un socle solide vers la sécurité applicative et le DevSecOps.",
+            "pt": "Prática autodidata de desenvolvimento web desde 2020, criando uma ponte sólida para segurança aplicacional e DevSecOps."
+          },
+          "evidence": ["responsive-web-design-freecodecamp", "colmar-academy-website"]
+        }
+      ]
+    },
+    {
+      "id": "containers",
+      "skills": [
+        {
+          "id": "docker-lxd",
+          "name": {
+            "en": "Docker, LXD & LXC Familiarity",
+            "fr": "Familiarité avec Docker, LXD et LXC",
+            "pt": "Familiaridade com Docker, LXD e LXC"
+          },
+          "level": "foundational",
+          "detail": {
+            "en": "Using Linux containers to isolate local cybersecurity labs and run reproducible Wazuh SIEM environments.",
+            "fr": "Utilisation des conteneurs Linux pour isoler les laboratoires cybersécurité locaux et exécuter des environnements Wazuh SIEM reproductibles.",
+            "pt": "Utilização de contentores Linux para isolar laboratórios locais de cibersegurança e executar ambientes Wazuh SIEM reproduzíveis."
+          },
+          "evidence": ["LAB-001"]
+        }
+      ]
+    },
+    {
+      "id": "version-control",
+      "skills": [
+        {
+          "id": "git-github",
+          "name": {
+            "en": "Git, GitHub & GitHub Pages",
+            "fr": "Git, GitHub et GitHub Pages",
+            "pt": "Git, GitHub e GitHub Pages"
+          },
+          "level": "hands-on",
+          "detail": {
+            "en": "Public repository maintenance dating back to 2020, branching workflows, documentation, and static site deployment.",
+            "fr": "Gestion de dépôts publics depuis 2020, gestion de versions, documentation technique et déploiement de sites statiques.",
+            "pt": "Manutenção de repositórios públicos desde 2020, controlo de versões, documentação técnica e publicação de sites estáticos."
+          },
+          "evidence": ["excursion-landing-page", "wedding-rsvp-fork"]
+        }
+      ]
+    },
+    {
+      "id": "artificial-intelligence",
+      "skills": [
+        {
+          "id": "applied-ai",
+          "name": {
+            "en": "Responsible AI Productivity & Prompt Engineering",
+            "fr": "Productivité IA responsable et ingénierie de prompts",
+            "pt": "Produtividade com IA responsável e engenharia de prompts"
+          },
+          "level": "applied",
+          "detail": {
+            "en": "Applying structured AI workflows for research, documentation review, and career transition backed by completed Google AI credentials.",
+            "fr": "Application de méthodes IA structurées pour la recherche, la relecture documentaire et la reconversion, appuyée par les certificats Google AI obtenus.",
+            "pt": "Aplicação de fluxos estruturados de IA para investigação, revisão documental e transição de carreira, sustentada pelas certificações Google AI concluídas."
+          },
+          "evidence": ["cert-google-ai", "cert-google-job-ai"]
+        }
+      ]
+    },
+    {
+      "id": "communication-teaching",
+      "skills": [
+        {
+          "id": "teaching-awareness",
+          "name": {
+            "en": "Teaching, Academic Coordination & Security Awareness Training",
+            "fr": "Enseignement, coordination pédagogique et sensibilisation sécurité",
+            "pt": "Ensino, coordenação pedagógica e sensibilização em segurança"
+          },
+          "level": "professional",
+          "detail": {
+            "en": "More than 9 years teaching, coordinating programs, mentoring as class tutor, delivering IT training, and translating complex concepts clearly.",
+            "fr": "Plus de 9 ans d'enseignement, coordination de programmes, tutorat de classe, formation IT et vulgarisation claire de sujets complexes.",
+            "pt": "Mais de 9 anos de ensino, coordenação de programas, tutoria de turma, formação informática e explicação clara de temas complexos."
+          },
+          "evidence": ["exp-ldr", "exp-fif", "exp-azm", "cert-unicv"]
+        },
+        {
+          "id": "french-b1-cloe",
+          "name": {
+            "en": "French — B1 Intermediate (CLOE Certified)",
+            "fr": "Français — B1 Intermédiaire (Certifié CLOE)",
+            "pt": "Francês — B1 Intermédio (Certificado CLOE)"
+          },
+          "level": "applied",
+          "detail": {
+            "en": "Professional workplace communication in France backed by completed CLOE Français B1 certification and FLEA training; Portuguese (Advanced) and English (Intermediate).",
+            "fr": "Communication professionnelle en France validée par la certification CLOE Français B1 et la formation FLEA ; Portugais (Avancé) et Anglais (Intermédiaire).",
+            "pt": "Comunicação profissional em França validada pela certificação CLOE Français B1 e formação FLEA; Português (Avançado) e Inglês (Intermédio)."
+          },
+          "certificateId": "cloe-french-b1",
+          "evidence": ["cloe-french-b1", "cert-flea"]
+        }
+      ]
+    }
+  ]
+}
