@@ -1,7 +1,8 @@
 import { SITE_CONFIG } from '../config/site.config.js';
 
 /**
- * Resolves the initial theme from localStorage (defaults to light).
+ * Resolves the initial theme from localStorage, falling back to OS prefers-color-scheme
+ * on first visit when no explicit user preference has been saved.
  */
 export function resolveInitialTheme() {
   try {
@@ -9,6 +10,9 @@ export function resolveInitialTheme() {
     if (stored === 'dark' || stored === 'light') return stored;
   } catch {
     // Storage unavailable
+  }
+  if (typeof window.matchMedia === 'function' && window.matchMedia('(prefers-color-scheme: dark)').matches) {
+    return 'dark';
   }
   return 'light';
 }
@@ -19,6 +23,7 @@ export function resolveInitialTheme() {
 export function applyTheme(theme, { persist = false, t = null } = {}) {
   const normalized = theme === 'dark' ? 'dark' : 'light';
   document.documentElement.setAttribute('data-theme', normalized);
+  document.documentElement.style.colorScheme = normalized;
 
   const btn = document.getElementById('theme-toggle-btn');
   if (btn) {

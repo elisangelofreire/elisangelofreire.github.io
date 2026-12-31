@@ -5,72 +5,20 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests"
+    content="default-src 'self'; script-src 'self'; style-src 'self'; font-src 'self'; img-src 'self' data:; object-src 'none'; base-uri 'self'; form-action 'self' mailto:; upgrade-insecure-requests"
   />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <!-- SEO:START -->
   <title>Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security</title>
   <meta
     name="description"
     content="Former educator and IT trainer transitioning into cybersecurity in France. Developing hands-on skills in Linux security, security monitoring, incident analysis, and Microsoft Azure Cloud Security."
   />
-  <meta property="og:type" content="website" />
-  <meta property="og:site_name" content="Elisângelo Freire — Cybersecurity Portfolio" />
-  <meta property="og:title" content="Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security" />
-  <meta
-    property="og:description"
-    content="Former educator and IT trainer transitioning into cybersecurity. Linux security, security monitoring, incident analysis, and Microsoft Azure Cloud Security."
-  />
-  <meta name="twitter:card" content="summary" />
-  <meta name="twitter:title" content="Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations · Linux · Azure Cloud Security" />
-  <meta
-    name="twitter:description"
-    content="Professional cybersecurity portfolio and CV in English, French, and Portuguese."
-  />
-
-  <!-- Multilingual hreflang annotations (GitHub Pages compatible query routes) -->
-  <link rel="canonical" href="https://elisangelofreire.github.io/" id="canonical-link" />
-  <link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/?lang=en" />
-  <link rel="alternate" hreflang="fr" href="https://elisangelofreire.github.io/?lang=fr" />
-  <link rel="alternate" hreflang="pt" href="https://elisangelofreire.github.io/?lang=pt" />
-  <link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/" />
+  <!-- SEO:END -->
 
   <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link
-    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap"
-    rel="stylesheet"
-  />
+  <script src="./theme-init.js"></script>
   <link rel="stylesheet" href="./src/styles/main.css" />
-
-  <!-- Person Structured Data (JSON-LD — strictly public professional info, no phone/DOB) -->
-  <script type="application/ld+json">
-    {
-      "@context": "https://schema.org",
-      "@type": "Person",
-      "name": "Elisângelo Freire",
-      "jobTitle": "Cybersecurity Analyst in Training",
-      "address": {
-        "@type": "PostalAddress",
-        "addressLocality": "Marseille",
-        "addressCountry": "FR"
-      },
-      "email": "mailto:elisfreire1@gmail.com",
-      "sameAs": [
-        "https://github.com/elisangelofreire",
-        "https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1",
-        "https://www.credly.com/users/elisangelo-afonseca-freire"
-      ],
-      "knowsAbout": [
-        "Cybersecurity",
-        "SOC Operations",
-        "Linux Administration",
-        "Endpoint Protection",
-        "Network Troubleshooting",
-        "Microsoft Azure Cloud Security",
-        "Web Development"
-      ]
-    }
-  </script>
 </head>
 <body>
   <a href="#main-content" class="skip-link" data-i18n="a11y.skipToContent">Skip to main content</a>
@@ -88,17 +36,25 @@
         </button>
 
         <div class="avatar-frame">
-          <img
-            src="./profile-photo.jpg"
-            alt="Portrait of Elisângelo Freire"
-            class="avatar-photo"
-            width="82"
-            height="82"
-            loading="eager"
-            decoding="async"
-          />
+          <picture class="avatar-picture">
+            <source
+              type="image/webp"
+              srcset="./profile-photo-164.webp 164w, ./profile-photo.webp 301w"
+              sizes="82px"
+            />
+            <img
+              src="./profile-photo.jpg"
+              alt="Portrait of Elisângelo Freire"
+              class="avatar-photo"
+              width="82"
+              height="82"
+              loading="eager"
+              decoding="async"
+              fetchpriority="high"
+            />
+          </picture>
         </div>
-        <h1 class="sidebar-name">Elisângelo Freire</h1>
+        <p class="sidebar-name">Elisângelo Freire</p>
         <p class="sidebar-positioning" data-i18n="profile.positioning">Cybersecurity Analyst in Training</p>
         <p class="sidebar-location">
           <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -111,7 +67,7 @@
 
       <nav class="sidebar-nav" aria-label="Main sections">
         <ul class="sidebar-nav-list">
-          <li><a href="#home" class="sidebar-link active" data-section="home"><span class="sidebar-num">01</span><span data-i18n="nav.home">Home</span></a></li>
+          <li><a href="#home" class="sidebar-link active" aria-current="location" data-section="home"><span class="sidebar-num">01</span><span data-i18n="nav.home">Home</span></a></li>
           <li><a href="#about" class="sidebar-link" data-section="about"><span class="sidebar-num">02</span><span data-i18n="nav.about">About</span></a></li>
           <li><a href="#skills" class="sidebar-link" data-section="skills"><span class="sidebar-num">03</span><span data-i18n="nav.skills">Skills</span></a></li>
           <li><a href="#portfolio" class="sidebar-link" data-section="portfolio"><span class="sidebar-num">04</span><span data-i18n="nav.portfolio">Portfolio</span></a></li>
@@ -134,7 +90,6 @@
           data-i18n-aria="a11y.githubProfile"
           data-tooltip="GitHub"
           aria-label="View GitHub profile"
-          title="View GitHub profile"
         >
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M12 2A10 10 0 0 0 2 12C2 16.42 4.87 20.17 8.84 21.5C9.34 21.58 9.5 21.27 9.5 21C9.5 20.77 9.5 20.14 9.5 19.31C6.73 19.91 6.14 17.97 6.14 17.97C5.68 16.81 5.03 16.5 5.03 16.5C4.12 15.88 5.1 15.9 5.1 15.9C6.1 15.97 6.63 16.93 6.63 16.93C7.5 18.45 8.97 18 9.54 17.76C9.63 17.11 9.89 16.67 10.17 16.42C7.95 16.17 5.62 15.31 5.62 11.5C5.62 10.39 6 9.5 6.65 8.79C6.55 8.54 6.2 7.5 6.75 6.15C6.75 6.15 7.59 5.88 9.5 7.17C10.29 6.95 11.15 6.84 12 6.84C12.85 6.84 13.71 6.95 14.5 7.17C16.41 5.88 17.25 6.15 17.25 6.15C17.8 7.5 17.45 8.54 17.35 8.79C18 9.5 18.38 10.39 18.38 11.5C18.38 15.32 16.04 16.16 13.81 16.41C14.17 16.72 14.5 17.33 14.5 18.26C14.5 19.6 14.5 20.68 14.5 21C14.5 21.27 14.66 21.59 15.17 21.5C19.14 20.16 22 16.42 22 12A10 10 0 0 0 12 2Z" />
@@ -149,7 +104,6 @@
           data-i18n-aria="a11y.linkedinProfile"
           data-tooltip="LinkedIn"
           aria-label="View LinkedIn profile"
-          title="View LinkedIn profile"
         >
           <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
             <path d="M19 3A2 2 0 0 1 21 5V19A2 2 0 0 1 19 21H5A2 2 0 0 1 3 19V5A2 2 0 0 1 5 3H19M18.5 18.5V13.2A3.26 3.26 0 0 0 15.24 9.94C14.39 9.94 13.4 10.46 12.92 11.24V10.13H10.13V18.5H12.92V13.57C12.92 12.8 13.54 12.17 14.31 12.17A1.4 1.4 0 0 1 15.71 13.57V18.5H18.5M6.88 8.56A1.68 1.68 0 0 0 8.56 6.88C8.56 5.95 7.81 5.19 6.88 5.19A1.69 1.69 0 0 0 5.19 6.88C5.19 7.81 5.95 8.56 6.88 8.56M8.27 18.5V10.13H5.5V18.5H8.27Z" />
@@ -164,7 +118,6 @@
           data-i18n-aria="a11y.credlyProfile"
           data-tooltip="Credly"
           aria-label="View Credly credentials"
-          title="View Credly credentials"
         >
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="12" cy="8" r="6"></circle>
@@ -178,7 +131,6 @@
           data-i18n-aria="a11y.sharePortfolio"
           data-tooltip="Share"
           aria-label="Share this portfolio"
-          title="Share this portfolio"
         >
           <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
             <circle cx="18" cy="5" r="3"></circle>
@@ -193,7 +145,7 @@
 
     <!-- Main Editorial Workspace -->
     <div class="workspace">
-      <!-- Minimal Top Bar: Mobile Drawer Trigger + 3 Core Actions (Language, Theme, Download CV) -->
+      <!-- Minimal Top Bar: Mobile Drawer Trigger + 3 Core Actions (Language, Theme, View CV) -->
       <header class="topbar">
         <div class="topbar-mobile-brand">
           <button
@@ -215,9 +167,9 @@
 
         <div class="topbar-actions">
           <div class="lang-switcher" role="group" aria-label="Language selector">
-            <button type="button" class="lang-btn active" data-lang="en" aria-pressed="true" title="English">EN</button>
-            <button type="button" class="lang-btn" data-lang="fr" aria-pressed="false" title="Français">FR</button>
-            <button type="button" class="lang-btn" data-lang="pt" aria-pressed="false" title="Português">PT</button>
+            <button type="button" class="lang-btn active" data-lang="en" lang="en" aria-label="English" aria-pressed="true">EN</button>
+            <button type="button" class="lang-btn" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+            <button type="button" class="lang-btn" data-lang="pt" lang="pt-PT" aria-label="Português (Portugal)" aria-pressed="false">PT</button>
           </div>
 
           <button
@@ -245,7 +197,7 @@
           </button>
 
           <button type="button" id="header-cv-btn" class="btn btn-primary btn-sm" data-i18n="actions.downloadCv">
-            Download CV
+            View CV
           </button>
         </div>
       </header>
@@ -257,7 +209,7 @@
             <div class="hero-grid">
               <div>
                 <p class="hero-eyebrow" data-i18n="home.eyebrow">Career Transition</p>
-                <h2 id="hero-title" class="hero-headline" data-i18n="home.headline">Cybersecurity Analyst in Training</h2>
+                <h1 id="hero-title" class="hero-headline" data-i18n="home.headline">Cybersecurity Analyst in Training</h1>
                 <p class="hero-subtitle" data-i18n="home.subtitle">Security Operations · Linux · Azure Cloud Security</p>
                 <div id="hero-intro-group" class="hero-intro-group"></div>
                 <div class="hero-actions">
@@ -275,7 +227,7 @@
               </div>
 
               <aside class="focus-card" aria-labelledby="focus-card-heading">
-                <h3 id="focus-card-heading" class="focus-card-title" data-i18n="home.focusHeading">Current Focus</h3>
+                <h2 id="focus-card-heading" class="focus-card-title" data-i18n="home.focusHeading">Current Focus</h2>
                 <div id="home-focus-groups" class="focus-groups"></div>
                 <div class="focus-card-footer">
                   <a href="#learning-journey" class="focus-card-link" data-i18n="actions.viewLearningJourney">View Learning Journey →</a>
@@ -337,16 +289,19 @@
         <!-- 04. Technical Portfolio -->
         <section id="portfolio" class="section section-alt" aria-labelledby="portfolio-title">
           <div class="container">
-            <div class="section-head">
-              <p class="section-kicker" data-i18n="portfolio.kicker">04 · Curated Repositories</p>
-              <h2 id="portfolio-title" class="section-title" data-i18n="portfolio.title">Technical Portfolio</h2>
-              <p class="section-subtitle" data-i18n="portfolio.subtitle">From Web Development to Cybersecurity and Cloud Security.</p>
+            <div class="section-head section-head--with-action">
+              <div>
+                <p class="section-kicker" data-i18n="portfolio.kicker">04 · Curated Repositories</p>
+                <h2 id="portfolio-title" class="section-title" data-i18n="portfolio.title">Technical Portfolio</h2>
+                <p class="section-subtitle" data-i18n="portfolio.subtitle">From Web Development to Cybersecurity and Cloud Security.</p>
+              </div>
+              <a href="./projects/" class="inline-link section-view-all" data-preserve-lang data-i18n="pages.viewAll.projects">View all projects →</a>
             </div>
 
             <p class="portfolio-note" data-i18n="portfolio.transparencyNote"></p>
 
-            <!-- Dynamic Category Tabs (Empty categories automatically hidden) -->
-            <div id="portfolio-category-tabs" class="filter-tabs" role="tablist" aria-label="Portfolio categories"></div>
+            <!-- Dynamic Category Filters (Empty categories automatically hidden) -->
+            <div id="portfolio-category-tabs" class="filter-tabs" role="group" aria-label="Portfolio categories"></div>
 
             <!-- Optional Facet Filters + Sorting -->
             <div class="portfolio-controls">
@@ -372,7 +327,8 @@
               </div>
             </div>
 
-            <div id="portfolio-grid" class="projects-grid" aria-live="polite"></div>
+            <p id="portfolio-results-status" class="sr-only" role="status" aria-live="polite"></p>
+            <div id="portfolio-grid" class="projects-grid"></div>
 
             <!-- Future Planned Roadmap (Strictly separated from published projects) -->
             <div class="roadmap-drawer">
@@ -388,13 +344,17 @@
         <!-- 05. Cybersecurity Labs -->
         <section id="labs" class="section" aria-labelledby="labs-title">
           <div class="container">
-            <div class="section-head">
-              <p class="section-kicker" data-i18n="labs.kicker">05 · Practical Practice</p>
-              <h2 id="labs-title" class="section-title" data-i18n="labs.title">Cybersecurity Labs</h2>
-              <p class="section-subtitle" data-i18n="labs.subtitle"></p>
+            <div class="section-head section-head--with-action">
+              <div>
+                <p class="section-kicker" data-i18n="labs.kicker">05 · Practical Practice</p>
+                <h2 id="labs-title" class="section-title" data-i18n="labs.title">Cybersecurity Labs</h2>
+                <p class="section-subtitle" data-i18n="labs.subtitle"></p>
+              </div>
+              <a href="./labs/" class="inline-link section-view-all" data-preserve-lang data-i18n="pages.viewAll.labs">View all labs →</a>
             </div>
-            <div id="labs-category-tabs" class="filter-tabs" role="tablist" aria-label="Laboratory categories"></div>
-            <div id="labs-list" class="labs-list" aria-live="polite"></div>
+            <div id="labs-category-tabs" class="filter-tabs" role="group" aria-label="Laboratory categories"></div>
+            <p id="labs-results-status" class="sr-only" role="status" aria-live="polite"></p>
+            <div id="labs-list" class="labs-list"></div>
           </div>
         </section>
 
@@ -419,16 +379,17 @@
               <p class="section-subtitle" data-i18n="certifications.subtitle"></p>
             </div>
 
-            <div id="cert-tabs" class="filter-tabs" role="tablist" aria-label="Credential status">
-              <button type="button" role="tab" class="filter-tab active" data-cert-tab="all" aria-selected="true" data-i18n="certifications.tabs.all">All</button>
-              <button type="button" role="tab" class="filter-tab" data-cert-tab="completed" aria-selected="false" data-i18n="certifications.tabs.completed">Completed</button>
-              <button type="button" role="tab" class="filter-tab" data-cert-tab="in-progress" aria-selected="false" data-i18n="certifications.tabs.inProgress">In Progress</button>
-              <button type="button" role="tab" class="filter-tab" data-cert-tab="planned" aria-selected="false" data-i18n="certifications.tabs.planned">Planned</button>
+            <div id="cert-tabs" class="filter-tabs" role="group" aria-label="Credential status">
+              <button type="button" class="filter-tab active" data-cert-tab="all" aria-pressed="true" data-i18n="certifications.tabs.all">All</button>
+              <button type="button" class="filter-tab" data-cert-tab="completed" aria-pressed="false" data-i18n="certifications.tabs.completed">Completed</button>
+              <button type="button" class="filter-tab" data-cert-tab="in-progress" aria-pressed="false" data-i18n="certifications.tabs.inProgress">In Progress</button>
+              <button type="button" class="filter-tab" data-cert-tab="planned" aria-pressed="false" data-i18n="certifications.tabs.planned">Planned</button>
             </div>
 
-            <div id="cert-category-tabs" class="filter-tabs filter-tabs--secondary" role="tablist" aria-label="Certificate categories"></div>
+            <div id="cert-category-tabs" class="filter-tabs filter-tabs--secondary" role="group" aria-label="Certificate categories"></div>
 
-            <div id="certifications-grid" class="credentials-grid" aria-live="polite"></div>
+            <p id="cert-results-status" class="sr-only" role="status" aria-live="polite"></p>
+            <div id="certifications-grid" class="credentials-grid"></div>
             <p class="section-footnote" data-i18n="certifications.privacyNote"></p>
           </div>
         </section>
@@ -436,10 +397,13 @@
         <!-- 08. Professional Experience -->
         <section id="experience" class="section section-alt" aria-labelledby="experience-title">
           <div class="container">
-            <div class="section-head">
-              <p class="section-kicker" data-i18n="experience.kicker">08 · Career History</p>
-              <h2 id="experience-title" class="section-title" data-i18n="experience.title">Professional Experience</h2>
-              <p class="section-subtitle" data-i18n="experience.subtitle"></p>
+            <div class="section-head section-head--with-action">
+              <div>
+                <p class="section-kicker" data-i18n="experience.kicker">08 · Career History</p>
+                <h2 id="experience-title" class="section-title" data-i18n="experience.title">Professional Experience</h2>
+                <p class="section-subtitle" data-i18n="experience.subtitle"></p>
+              </div>
+              <a href="./cv/" class="inline-link section-view-all" data-preserve-lang data-i18n="pages.viewAll.cv">Open CV page →</a>
             </div>
 
             <div id="experience-list" class="experience-list"></div>
@@ -449,7 +413,7 @@
               <p class="section-footnote" data-i18n="experience.languagesNote"></p>
               <div id="languages-summary" class="languages-summary-grid"></div>
               <h4 class="cefr-subheading" data-i18n="experience.cefrSubheading">CEFR Proficiency Breakdown</h4>
-              <div class="table-wrap">
+              <div class="table-wrap" tabindex="0" role="region" data-i18n-aria="a11y.scrollableTable" aria-label="Scrollable data table">
                 <table class="cefr-table">
                   <thead>
                     <tr>
@@ -470,13 +434,36 @@
         <!-- 09. Technical Blog -->
         <section id="blog" class="section" aria-labelledby="blog-title">
           <div class="container">
-            <div class="section-head">
-              <p class="section-kicker" data-i18n="blog.kicker">09 · Technical Writing</p>
-              <h2 id="blog-title" class="section-title" data-i18n="blog.title">Technical Blog</h2>
-              <p class="section-subtitle" data-i18n="blog.subtitle"></p>
+            <div class="section-head section-head--with-action">
+              <div>
+                <p class="section-kicker" data-i18n="blog.kicker">09 · Technical Writing</p>
+                <h2 id="blog-title" class="section-title" data-i18n="blog.title">Technical Blog</h2>
+                <p class="section-subtitle" data-i18n="blog.subtitle"></p>
+              </div>
+              <div class="section-head-actions">
+                <a
+                  href="./rss/en.xml"
+                  class="rss-feed-link"
+                  data-rss-link
+                  data-rss-prefix="./"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  data-i18n-aria="blog.rssTitle"
+                  aria-label="Subscribe via RSS (XML)"
+                >
+                  <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                    <path d="M4 11a9 9 0 0 1 9 9"></path>
+                    <path d="M4 4a16 16 0 0 1 16 16"></path>
+                    <circle cx="5" cy="19" r="1"></circle>
+                  </svg>
+                  <span data-i18n="blog.rssLabel">RSS Feed</span>
+                </a>
+                <a href="./blog/" class="inline-link section-view-all" data-preserve-lang data-i18n="pages.viewAll.blog">View all articles →</a>
+              </div>
             </div>
-            <div id="blog-category-tabs" class="filter-tabs" role="tablist" aria-label="Blog categories"></div>
-            <div id="blog-content" aria-live="polite"></div>
+            <div id="blog-category-tabs" class="filter-tabs" role="group" aria-label="Blog categories"></div>
+            <p id="blog-results-status" class="sr-only" role="status" aria-live="polite"></p>
+            <div id="blog-content"></div>
           </div>
         </section>
 
@@ -520,16 +507,17 @@
 
               <div class="contact-form-card">
                 <form id="contact-form" class="contact-form" novalidate>
+                  <p class="form-required-note" data-i18n="a11y.requiredFieldNote">Fields marked with * are required.</p>
                   <div class="form-row-2">
                     <div class="form-field">
-                      <label for="contact-name" data-i18n="contact.form.nameLabel">Full name</label>
-                      <input id="contact-name" name="name" type="text" autocomplete="name" required data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
-                      <span class="field-error" id="error-name" role="alert"></span>
+                      <label for="contact-name"><span data-i18n="contact.form.nameLabel">Full name</span><span class="required-mark" aria-hidden="true">*</span></label>
+                      <input id="contact-name" name="name" type="text" autocomplete="name" required aria-describedby="error-name" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
+                      <span class="field-error" id="error-name"></span>
                     </div>
                     <div class="form-field">
-                      <label for="contact-email" data-i18n="contact.form.emailLabel">Email address</label>
-                      <input id="contact-email" name="email" type="email" autocomplete="email" required data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="you@organization.com" />
-                      <span class="field-error" id="error-email" role="alert"></span>
+                      <label for="contact-email"><span data-i18n="contact.form.emailLabel">Email address</span><span class="required-mark" aria-hidden="true">*</span></label>
+                      <input id="contact-email" name="email" type="email" autocomplete="email" required aria-describedby="error-email" data-i18n-placeholder="contact.form.emailPlaceholder" placeholder="you@organization.com" />
+                      <span class="field-error" id="error-email"></span>
                     </div>
                   </div>
 
@@ -544,16 +532,16 @@
                       </select>
                     </div>
                     <div class="form-field">
-                      <label for="contact-subject" data-i18n="contact.form.subjectLabel">Subject</label>
-                      <input id="contact-subject" name="subject" type="text" required data-i18n-placeholder="contact.form.subjectPlaceholder" placeholder="Interview or collaboration" />
-                      <span class="field-error" id="error-subject" role="alert"></span>
+                      <label for="contact-subject"><span data-i18n="contact.form.subjectLabel">Subject</span><span class="required-mark" aria-hidden="true">*</span></label>
+                      <input id="contact-subject" name="subject" type="text" required aria-describedby="error-subject" data-i18n-placeholder="contact.form.subjectPlaceholder" placeholder="Interview or collaboration" />
+                      <span class="field-error" id="error-subject"></span>
                     </div>
                   </div>
 
                   <div class="form-field">
-                    <label for="contact-message" data-i18n="contact.form.messageLabel">Message</label>
-                    <textarea id="contact-message" name="message" rows="4" required data-i18n-placeholder="contact.form.messagePlaceholder"></textarea>
-                    <span class="field-error" id="error-message" role="alert"></span>
+                    <label for="contact-message"><span data-i18n="contact.form.messageLabel">Message</span><span class="required-mark" aria-hidden="true">*</span></label>
+                    <textarea id="contact-message" name="message" rows="4" required aria-describedby="error-message" data-i18n-placeholder="contact.form.messagePlaceholder"></textarea>
+                    <span class="field-error" id="error-message"></span>
                   </div>
 
                   <div class="form-actions">
@@ -583,10 +571,16 @@
           </p>
           <div class="footer-links">
             <a href="#home" data-i18n="footer.backToTop">Back to top</a>
+            <a href="./projects/" data-preserve-lang data-i18n="nav.portfolio">Portfolio</a>
+            <a href="./labs/" data-preserve-lang data-i18n="nav.labs">Cybersecurity Labs</a>
+            <a href="./blog/" data-preserve-lang data-i18n="nav.blog">Technical Blog</a>
+            <a href="./cv/" data-preserve-lang>CV</a>
             <a href="https://github.com/elisangelofreire" target="_blank" rel="noopener noreferrer">GitHub</a>
             <a href="https://www.linkedin.com/in/elis%C3%A2ngelo-freire-elisfreire1" target="_blank" rel="noopener noreferrer">LinkedIn</a>
             <a href="https://www.credly.com/users/elisangelo-afonseca-freire" target="_blank" rel="noopener noreferrer">Credly</a>
             <a href="mailto:elisfreire1@gmail.com">elisfreire1@gmail.com</a>
+            <a href="./privacy/" data-preserve-lang data-i18n="footer.privacy">Privacy Policy</a>
+            <a href="./legal/" data-preserve-lang data-i18n="footer.legal">Legal Notice</a>
           </div>
         </div>
       </footer>
@@ -599,7 +593,7 @@
       <div class="modal-header">
         <div>
           <p id="project-modal-meta" class="modal-kicker"></p>
-          <h3 id="project-modal-title" class="modal-title"></h3>
+          <h2 id="project-modal-title" class="modal-title"></h2>
         </div>
         <button type="button" class="modal-close-btn" data-close-modal="project-modal" aria-label="Close dialog">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -622,7 +616,7 @@
       <div class="modal-header">
         <div>
           <p id="article-modal-meta" class="modal-kicker"></p>
-          <h3 id="article-modal-title" class="modal-title"></h3>
+          <h2 id="article-modal-title" class="modal-title"></h2>
         </div>
         <button type="button" class="modal-close-btn" data-close-modal="article-modal" aria-label="Close dialog">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -641,9 +635,10 @@
       <div class="modal-header">
         <div>
           <p class="modal-kicker" data-i18n="cvModal.kicker">Curriculum Vitae · Protected Preview</p>
-          <h3 id="cv-modal-title" class="modal-title" data-i18n="cvModal.title">Elisângelo Afonseca Freire</h3>
+          <h2 id="cv-modal-title" class="modal-title" data-i18n="cvModal.title">Elisângelo Afonseca Freire</h2>
         </div>
         <div class="modal-header-actions">
+          <a href="./cv/" class="btn btn-ghost btn-sm" data-preserve-lang data-i18n="pages.viewAll.cv">Open CV page →</a>
           <button type="button" class="btn btn-ghost btn-sm share-trigger-btn" data-i18n="actions.shareProfile">Share Profile</button>
           <button type="button" class="modal-close-btn" data-close-modal="cv-modal" aria-label="Close dialog">
             <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -664,7 +659,7 @@
         </div>
         <div class="modal-header-actions">
           <a id="cv-direct-download-link" href="#" class="btn btn-primary btn-sm" download hidden data-i18n="cvModal.downloadPdf">Download Official PDF</a>
-          <button type="button" id="cv-request-toggle-btn" class="btn btn-primary btn-sm" data-i18n="cvModal.requestPdf">Request PDF Access</button>
+          <button type="button" id="cv-request-toggle-btn" class="btn btn-primary btn-sm" aria-expanded="false" aria-controls="cv-request-panel" data-i18n="cvModal.requestPdf">Request PDF</button>
         </div>
       </div>
 
@@ -672,14 +667,15 @@
         <p class="cv-request-title" data-i18n="cvModal.requestPanel.title"></p>
         <p class="cv-request-desc" data-i18n="cvModal.requestPanel.description"></p>
         <form id="cv-request-form" class="contact-form" novalidate>
+          <p class="form-required-note" data-i18n="a11y.requiredFieldNote">Fields marked with * are required.</p>
           <div class="form-row-2">
             <div class="form-field">
-              <label for="cv-req-name" data-i18n="cvModal.requestPanel.nameLabel">Your Name</label>
-              <input id="cv-req-name" type="text" required data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
+              <label for="cv-req-name"><span data-i18n="cvModal.requestPanel.nameLabel">Your Name</span><span class="required-mark" aria-hidden="true">*</span></label>
+              <input id="cv-req-name" type="text" autocomplete="name" required aria-describedby="cv-request-feedback" data-i18n-placeholder="contact.form.namePlaceholder" placeholder="Your name" />
             </div>
             <div class="form-field">
-              <label for="cv-req-org" data-i18n="cvModal.requestPanel.orgLabel">Organization / Role</label>
-              <input id="cv-req-org" type="text" required data-i18n-placeholder="cvModal.requestPanel.orgPlaceholder" placeholder="Company or Recruiter" />
+              <label for="cv-req-org"><span data-i18n="cvModal.requestPanel.orgLabel">Organization / Role</span><span class="required-mark" aria-hidden="true">*</span></label>
+              <input id="cv-req-org" type="text" autocomplete="organization" required aria-describedby="cv-request-feedback" data-i18n-placeholder="cvModal.requestPanel.orgPlaceholder" placeholder="Company or Recruiter" />
             </div>
           </div>
           <div class="modal-header-actions">
@@ -701,7 +697,7 @@
       <div class="modal-header">
         <div>
           <p class="modal-kicker" data-i18n="shareModal.kicker">Share Portfolio</p>
-          <h3 id="share-modal-title" class="modal-title" data-i18n="shareModal.title">Share Elisângelo Freire's Portfolio</h3>
+          <h2 id="share-modal-title" class="modal-title" data-i18n="shareModal.title">Share Elisângelo Freire's Portfolio</h2>
         </div>
         <button type="button" class="modal-close-btn" data-close-modal="share-modal" aria-label="Close dialog">
           <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
@@ -723,9 +719,6 @@
       </div>
     </div>
   </div>
-
-  <!-- Interactive Certificate Lightbox -->
-  <div id="certificate-lightbox" class="cert-lightbox" role="dialog" aria-modal="true" aria-labelledby="lightbox-title" hidden></div>
 
   <!-- Print Protection Notice -->
   <div id="print-blocked-notice" class="print-only-notice" aria-hidden="true">

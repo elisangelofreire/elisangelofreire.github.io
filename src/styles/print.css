@@ -1,0 +1,42 @@
+/* Scoped CV Print Protection & Clean Printing for Public Portfolio Pages */
+@media print {
+  body.cv-print-protected .app-shell,
+  body.cv-print-protected .sidebar-backdrop,
+  body.cv-print-protected .modal-overlay,
+  body.cv-print-protected #toast,
+  body.cv-modal-print-protected .app-shell,
+  body.cv-modal-print-protected .sidebar-backdrop,
+  body.cv-modal-print-protected .modal-overlay,
+  body.cv-modal-print-protected #toast {
+    display: none !important;
+  }
+
+  body.cv-print-protected .print-only-notice,
+  body.cv-modal-print-protected .print-only-notice {
+    display: block !important;
+    max-width: 620px;
+    margin: 4rem auto;
+    padding: 2rem;
+    border: 1px solid var(--color-purple-imperial);
+    font-family: var(--font-sans);
+  }
+
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .sidebar,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .sidebar-backdrop,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .topbar,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .modal-overlay,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) #toast,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .skip-link,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .share-trigger-btn,
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .article-code-copy-btn {
+    display: none !important;
+  }
+
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .workspace {
+    margin-left: 0 !important;
+  }
+
+  body:not(.cv-print-protected):not(.cv-modal-print-protected) .section {
+    padding: 1.5rem 0;
+  }
+}

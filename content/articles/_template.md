@@ -1,53 +1,55 @@
 ---
-# Canonical Article Frontmatter Template
-# Rename this folder/file when creating a new article (files starting with "_" are ignored by builds).
-# You may author the original article in English ("en"), French ("fr"), or European Portuguese ("pt").
-
-id: "article-slug-example"
+title: "Article Title"
+contentId: "article-slug-example"
 slug: "article-slug-example"
-sourceLang: "en" # Allowed values: "en" | "fr" | "pt"
-status: "draft" # Allowed values: "draft" | "review" | "published" | "archived" (only "published" is built or translated)
-visibility: "public" # Allowed values: "public" | "private" ("private" is strictly excluded from builds and translation APIs)
-translate: true # Set to false to disable automatic translation for this article
-containsSensitiveData: false # Must remain false for any public article; true blocks automatic translation
-
-# Languages whose translations have been manually reviewed & locked.
-# Approved translations are NEVER overwritten by automated regeneration.
-approvedTranslations: []
-
-category: "cybersecurity" # cybersecurity | linux | azure | web-security | programming | ai | career-transition
+description: "Concise 1-2 sentence technical summary used for article cards and SEO metadata."
+author: "Elisângelo Freire"
+date: 2026-01-15
+updated: 2026-01-15
+language: en
+category: cybersecurity
 tags:
-  - "SOC"
-  - "Linux"
-  - "Wazuh"
-
-publishedAt: "2026-01-01"
-updatedAt: "2026-01-01"
-
-title: "Article Title in Source Language"
-summary: "Concise 1–2 sentence technical summary in the source language."
-seoTitle: "Article Title — Elisângelo Freire"
-seoDescription: "Search-engine meta description (120–160 characters) in the source language."
-
+  - SOC
+  - Linux
+  - Wazuh
+status: draft
+visibility: public
+containsSensitiveData: false
+# Optional Phase 3.3 automatic translation metadata (engine disabled by default)
+translate: true
+translationState: source # source | generated | approved
+translationReviewed: false
+approvedTranslations: [] # e.g. [fr, pt] to lock human-reviewed sibling translations
+coverImage: ""
 relatedProjects: []
-relatedLabs: []
+relatedLabs:
+  - LAB-01
 references:
-  - label: "Official Documentation"
-    url: "https://example.com"
+  - label: "Wazuh Documentation"
+    url: "https://documentation.wazuh.com/"
 ---
 
-## 1. Context & Objective
+## Context and Objective
 
-Write clear, evidence-based technical notes here.
+Describe the technical problem, scope, and defensive security objective clearly. Files prefixed with `_` (such as `_template.md`) and any article with `status: draft` are excluded from production builds.
 
-## 2. Lab Environment & Commands
+## Environment and Implementation
 
-Fenced code blocks, inline `commands`, file paths (`/etc/audit/rules.d/audit.rules`), URLs, log excerpts, and cybersecurity identifiers (`Wazuh`, `auditd`, `MITRE ATT&CK`) are preserved verbatim during automated translation.
+Document reproducible steps using headings, lists, tables, quotations, and fenced code blocks.
+
+> Keep hostnames, internal IP addresses, credentials, and private data strictly out of public articles.
+
+| Component | Role | Notes |
+| --- | --- | --- |
+| Ubuntu Host | Monitored endpoint | Collects `auditd` telemetry |
+| Wazuh Manager | SIEM analysis | Aggregates and correlates alerts |
 
 ```bash
 sudo auditctl -l
 ```
 
-## 3. Observations & Lessons Learned
+## Key Takeaways
 
-Summarize verified results without publishing private hostnames, IP addresses, or credentials.
+- Summarize verified technical findings concisely.
+- Link related projects (`relatedProjects`) or labs (`relatedLabs`) using IDs from `src/data/projects.json` and `src/data/labs.json`.
+- Change `status: draft` to `status: published` only when the article is ready for public release.

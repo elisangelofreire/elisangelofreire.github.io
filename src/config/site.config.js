@@ -14,10 +14,36 @@ export const SITE_CONFIG = {
   credlyUrl: 'https://www.credly.com/users/elisangelo-afonseca-freire',
 
   /**
-   * Public site base URL used for SEO metadata (canonical / hreflang / sitemap).
-   * Update if deploying to a custom domain or project subpath.
+   * Single configurable production site base URL used for all SEO metadata
+   * (canonical URLs, hreflang, Open Graph, JSON-LD, sitemap.xml, robots.txt, RSS).
+   *
+   * Supported deployment modes:
+   * - User site root:     'https://elisangelofreire.github.io/'
+   * - Custom domain:      'https://elisangelofreire.com/'
+   * - Repository subpath: 'https://elisangelofreire.github.io/portfolio/'
+   *
+   * Can also be overridden at build time via the `SITE_URL` environment variable
+   * (production https:// URLs only; localhost/development hosts are rejected).
    */
   publicSiteUrl: 'https://elisangelofreire.github.io/',
+
+  /**
+   * Centralized SEO, Open Graph, Twitter Card, and RSS configuration.
+   * Never references private photos or certificate images unless explicitly configured.
+   */
+  seo: {
+    siteName: 'Elisângelo Freire — Cybersecurity Portfolio',
+    defaultSocialImagePath: 'og-default.png',
+    defaultSocialImageAlt:
+      'Elisângelo Freire — Cybersecurity Analyst in Training | Security Operations, Linux & Azure Cloud Security',
+    defaultSocialImageWidth: 1200,
+    defaultSocialImageHeight: 630,
+    rssFeeds: {
+      en: 'rss/en.xml',
+      fr: 'rss/fr.xml',
+      pt: 'rss/pt.xml',
+    },
+  },
 
   /**
    * Language configuration.
@@ -30,21 +56,23 @@ export const SITE_CONFIG = {
 
   /**
    * Locale metadata for language-specific static routes (/en/, /fr/, /pt/),
-   * localized SEO metadata, canonical URLs, and hreflang tags.
+   * localized SEO metadata, canonical URLs, Open Graph locales, and hreflang tags.
    */
   locales: {
     en: {
       code: 'en',
       htmlLang: 'en',
       hreflang: 'en',
+      ogLocale: 'en_US',
       pathPrefix: '/en',
       label: 'English',
       nativeLabel: 'English',
     },
     fr: {
       code: 'fr',
-      htmlLang: 'fr',
-      hreflang: 'fr',
+      htmlLang: 'fr-FR',
+      hreflang: 'fr-FR',
+      ogLocale: 'fr_FR',
       pathPrefix: '/fr',
       label: 'French',
       nativeLabel: 'Français',
@@ -53,6 +81,7 @@ export const SITE_CONFIG = {
       code: 'pt',
       htmlLang: 'pt-PT',
       hreflang: 'pt-PT',
+      ogLocale: 'pt_PT',
       pathPrefix: '/pt',
       label: 'European Portuguese',
       nativeLabel: 'Português (Europeu)',
@@ -68,12 +97,13 @@ export const SITE_CONFIG = {
     projects: 'projects',
     labs: 'labs',
     cv: 'cv',
+    privacy: 'privacy',
+    legal: 'legal',
   },
 
   /**
    * Multilingual content publishing & translation architecture contract.
-   * Phase 1: Architecture prepared only; translation engine remains inactive
-   * until Phase 3 and explicit API approval.
+   * Automatic translation remains disabled by default unless explicitly enabled.
    */
   multilingualContent: {
     translationEngineEnabled: false,
@@ -118,6 +148,52 @@ export const SITE_CONFIG = {
   },
 };
 
+const FORBIDDEN_SEO_HOST_PATTERNS = [
+  /^localhost$/i,
+  /^127\./,
+  /^0\.0\.0\.0$/,
+  /^\[?::1\]?$/,
+  /\.local$/i,
+  /\.internal$/i,
+  /\.run\.app$/i,
+];
+
+/**
+ * Validates and normalizes the configured production site URL (with trailing slash).
+ * Rejects localhost, loopback, local network, preview, or non-HTTPS URLs so development
+ * hosts can never leak into production SEO metadata, sitemaps, or RSS feeds.
+ */
+export function resolveProductionSiteUrl(overrideUrl = '') {
+  const candidate = String(overrideUrl || SITE_CONFIG.publicSiteUrl || '').trim();
+  let parsed;
+  try {
+    parsed = new URL(candidate);
+  } catch {
+    throw new Error(`Invalid production site URL "${candidate}". Expected an absolute https:// URL.`);
+  }
+
+  if (parsed.protocol !== 'https:') {
+    throw new Error(`Production site URL must use https:// (received "${parsed.protocol}").`);
+  }
+
+  if (FORBIDDEN_SEO_HOST_PATTERNS.some((pattern) => pattern.test(parsed.hostname))) {
+    throw new Error(`Refusing development/local host "${parsed.hostname}" in production SEO URL.`);
+  }
+
+  const normalizedPath = parsed.pathname.replace(/\/+$/, '');
+  return `${parsed.origin}${normalizedPath}/`;
+}
+
+/**
+ * Resolves a site-relative path (e.g. "blog/", "og-default.png", "en/labs/lab-001/")
+ * against the centralized production site URL while preserving any repository subpath.
+ */
+export function buildAbsoluteSiteUrl(relativePath = '', baseUrl = SITE_CONFIG.publicSiteUrl) {
+  const normalizedBase = resolveProductionSiteUrl(baseUrl);
+  const cleaned = String(relativePath || '').replace(/^\/+/, '');
+  return cleaned ? `${normalizedBase}${cleaned}` : normalizedBase;
+}
+
 /**
  * Normalizes a language code against supportedLangs, falling back to defaultLang.
  */
@@ -128,17 +204,18 @@ export function normalizeLang(rawLang) {
 
 /**
  * Extracts a leading language segment (/en/, /fr/, /pt/) from a URL pathname if present.
+ * Works both at domain root (/fr/blog/...) and under a repository subpath (/repo/fr/blog/...).
  */
 export function extractLangFromPathname(pathname) {
   if (typeof pathname !== 'string') return '';
-  const match = pathname.match(/^\/(en|fr|pt)(?:\/|$)/i);
+  const match = pathname.match(/(?:^|\/)(en|fr|pt)\/(?:blog|projects|labs)(?:\/|$)/i) || pathname.match(/^\/(en|fr|pt)(?:\/|$)/i);
   if (!match) return '';
   const candidate = match[1].toLowerCase();
   return SITE_CONFIG.supportedLangs.includes(candidate) ? candidate : '';
 }
 
 /**
- * Builds a clean language-prefixed static path (e.g. "/fr/blog/wazuh-lab/").
+ * Builds a clean language-prefixed static relative path (e.g. "fr/blog/wazuh-lab/").
  */
 export function buildLocalizedPath(lang, subPath = '') {
   const safeLang = normalizeLang(lang);
@@ -149,31 +226,38 @@ export function buildLocalizedPath(lang, subPath = '') {
 }
 
 /**
- * Builds an absolute canonical URL for a localized static route.
+ * Builds an absolute canonical URL for a localized static route, preserving any repository subpath.
  */
-export function buildCanonicalUrl(lang, subPath = '') {
-  const base = SITE_CONFIG.publicSiteUrl.replace(/\/+$/, '');
-  return `${base}${buildLocalizedPath(lang, subPath)}`;
+export function buildCanonicalUrl(lang, subPath = '', baseUrl = SITE_CONFIG.publicSiteUrl) {
+  const rel = buildLocalizedPath(lang, subPath).replace(/^\/+/, '');
+  return buildAbsoluteSiteUrl(rel, baseUrl);
 }
 
 /**
- * Generates reciprocal hreflang entries (en, fr, pt-PT, plus x-default) for localized static pages.
+ * Generates reciprocal hreflang entries (en, fr-FR, pt-PT, plus x-default) for actual
+ * available static localized pages only.
  */
-export function buildHreflangAlternates(subPath = '', availableLangs = SITE_CONFIG.supportedLangs) {
-  const validLangs = (availableLangs || []).filter((code) => SITE_CONFIG.supportedLangs.includes(code));
-  const langs = validLangs.length > 0 ? validLangs : SITE_CONFIG.supportedLangs;
+export function buildHreflangAlternates(
+  subPath = '',
+  availableLangs = SITE_CONFIG.supportedLangs,
+  baseUrl = SITE_CONFIG.publicSiteUrl
+) {
+  const validLangs = Array.from(
+    new Set((availableLangs || []).filter((code) => SITE_CONFIG.supportedLangs.includes(code)))
+  );
+  const langs = validLangs.length > 0 ? validLangs : [SITE_CONFIG.defaultLang];
 
   const entries = langs.map((code) => ({
     lang: code,
     hreflang: SITE_CONFIG.locales[code]?.hreflang || code,
-    href: buildCanonicalUrl(code, subPath),
+    href: buildCanonicalUrl(code, subPath, baseUrl),
   }));
 
   const defaultCode = langs.includes(SITE_CONFIG.defaultLang) ? SITE_CONFIG.defaultLang : langs[0];
   entries.push({
     lang: defaultCode,
     hreflang: 'x-default',
-    href: buildCanonicalUrl(defaultCode, subPath),
+    href: buildCanonicalUrl(defaultCode, subPath, baseUrl),
   });
 
   return entries;

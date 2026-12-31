@@ -4,26 +4,49 @@
  */
 
 const ALLOWED_PROTOCOLS = new Set(['https:', 'http:', 'mailto:']);
+const CONTROL_CHAR_REGEX = /[\u0000-\u001F\u007F]/;
 
 /**
  * Validates that a URL uses an explicit safe protocol or safe relative path.
- * Blocks javascript:, data:, vbscript:, and malformed URLs.
+ * Blocks protocol-relative URLs (//host, /\host), control characters,
+ * javascript:, data:, vbscript:, file:, blob:, and malformed URLs.
  */
 export function safeHref(rawUrl) {
   if (typeof rawUrl !== 'string') return '';
+  if (CONTROL_CHAR_REGEX.test(rawUrl)) return '';
+
   const trimmed = rawUrl.trim();
   if (!trimmed) return '';
 
-  if (trimmed.startsWith('#') || trimmed.startsWith('./') || trimmed.startsWith('/')) {
+  // Block protocol-relative URLs (e.g. //evil.example, ///evil.example, /\evil.example)
+  if (trimmed.startsWith('//') || trimmed.startsWith('/\\') || trimmed.startsWith('\\')) {
+    return '';
+  }
+
+  // Allow safe in-page fragments and relative internal navigation paths
+  if (
+    trimmed.startsWith('#') ||
+    trimmed.startsWith('./') ||
+    trimmed.startsWith('../') ||
+    trimmed.startsWith('/')
+  ) {
     return trimmed;
   }
 
   try {
     const parsed = new URL(trimmed);
-    if (ALLOWED_PROTOCOLS.has(parsed.protocol)) {
+    if (!ALLOWED_PROTOCOLS.has(parsed.protocol)) {
+      return '';
+    }
+    if ((parsed.protocol === 'https:' || parsed.protocol === 'http:') && !parsed.hostname) {
+      return '';
+    }
+    if (parsed.protocol === 'mailto:') {
+      // Ensure mailto target contains no embedded control characters or empty recipient-only abuse
+      if (CONTROL_CHAR_REGEX.test(parsed.href)) return '';
       return parsed.href;
     }
-    return '';
+    return parsed.href;
   } catch {
     return '';
   }
@@ -34,8 +57,11 @@ export function safeHref(rawUrl) {
  */
 export function safeHttpsUrl(rawUrl) {
   if (typeof rawUrl !== 'string') return '';
+  if (CONTROL_CHAR_REGEX.test(rawUrl)) return '';
+
   const trimmed = rawUrl.trim();
-  if (!trimmed) return '';
+  if (!trimmed || trimmed.startsWith('//') || trimmed.startsWith('/\\')) return '';
+
   try {
     const parsed = new URL(trimmed);
     if (parsed.protocol === 'https:' && parsed.hostname) {
@@ -45,24 +71,6 @@ export function safeHttpsUrl(rawUrl) {
   } catch {
     return '';
   }
-}
-
-/**
- * Validates a relative local image path compatible with Vite's `base: './'`
- * (blocks protocol injection and parent directory traversal `..`).
- */
-export function safeRelativeAssetPath(rawPath) {
-  if (typeof rawPath !== 'string') return '';
-  const trimmed = rawPath.trim();
-  if (!trimmed) return '';
-  if (/^[a-zA-Z][a-zA-Z\d+.-]*:/.test(trimmed) || trimmed.startsWith('//') || trimmed.includes('..')) {
-    return '';
-  }
-  const normalized = trimmed.replace(/^\/+/, '');
-  if (!/\.(webp|png|jpe?g)$/i.test(normalized)) {
-    return '';
-  }
-  return normalized.startsWith('./') ? normalized : `./${normalized}`;
 }
 
 /**

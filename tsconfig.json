@@ -14,6 +14,7 @@
     "isolatedModules": true,
     "moduleDetection": "force",
     "allowJs": true,
+    "checkJs": true,
     "resolveJsonModule": true,
     "paths": {
       "@/*": [
@@ -23,5 +24,12 @@
     "allowImportingTsExtensions": true,
     "noEmit": true
   },
-  "exclude": ["dist", "node_modules", "vite.config.ts"]
+  "include": [
+    "src/**/*.js",
+    "src/**/*.d.ts",
+    "vite.config.ts",
+    "static/theme-init.js",
+    "scripts/**/*.mjs"
+  ],
+  "exclude": ["dist", "node_modules"]
 }

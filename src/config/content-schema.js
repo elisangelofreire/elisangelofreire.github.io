@@ -155,14 +155,18 @@ export function shouldRegenerateTranslation({
 /**
  * Builds localized SEO route descriptors (canonical + reciprocal hreflang)
  * for a published multilingual article across /en/, /fr/, /pt/.
+ * @param {string} slug
+ * @param {readonly string[]} [availableLangs]
  */
 export function buildArticleSeoRoutes(slug, availableLangs = SUPPORTED_CONTENT_LANGS) {
   const cleanedSlug = String(slug || '')
     .trim()
     .replace(/^\/+|\/+$/g, '');
   const subPath = cleanedSlug ? `${SITE_CONFIG.routes.blog}/${cleanedSlug}` : SITE_CONFIG.routes.blog;
-  const alternates = buildHreflangAlternates(subPath, availableLangs);
+  const alternates = buildHreflangAlternates(subPath, [...availableLangs]);
 
+  /** @type {Record<string, { lang: string; htmlLang: string; canonicalUrl: string; alternates: ReturnType<typeof buildHreflangAlternates> }>} */
+  const routes = {};
   return availableLangs.reduce((acc, lang) => {
     const safeLang = normalizeLang(lang);
     acc[safeLang] = {
@@ -172,7 +176,7 @@ export function buildArticleSeoRoutes(slug, availableLangs = SUPPORTED_CONTENT_L
       alternates,
     };
     return acc;
-  }, {});
+  }, routes);
 }
 
 /**
@@ -181,6 +185,7 @@ export function buildArticleSeoRoutes(slug, availableLangs = SUPPORTED_CONTENT_L
  * - When disabled, `TRANSLATION_PROVIDER` and `TRANSLATION_API_KEY` are strictly optional
  *   and never required or validated.
  * - Actual translation execution is deferred to Phase 3.
+ * @param {Record<string, string | undefined>} [env]
  */
 export function resolveTranslationConfig(env = {}) {
   const source = env && typeof env === 'object' ? env : {};

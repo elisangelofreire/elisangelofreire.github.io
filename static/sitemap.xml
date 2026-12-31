@@ -3,21 +3,218 @@
         xmlns:xhtml="http://www.w3.org/1999/xhtml">
   <url>
     <loc>https://elisangelofreire.github.io/</loc>
-    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/?lang=en" />
-    <xhtml:link rel="alternate" hreflang="fr" href="https://elisangelofreire.github.io/?lang=fr" />
-    <xhtml:link rel="alternate" hreflang="pt" href="https://elisangelofreire.github.io/?lang=pt" />
-    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/" />
-    <changefreq>monthly</changefreq>
-    <priority>1.0</priority>
+    <lastmod>2026</lastmod>
   </url>
   <url>
-    <loc>https://elisangelofreire.github.io/?lang=fr</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://elisangelofreire.github.io/projects/</loc>
+    <lastmod>2025-01</lastmod>
   </url>
   <url>
-    <loc>https://elisangelofreire.github.io/?lang=pt</loc>
-    <changefreq>monthly</changefreq>
-    <priority>0.9</priority>
+    <loc>https://elisangelofreire.github.io/labs/</loc>
+    <lastmod>2026</lastmod>
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/blog/</loc>
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/cv/</loc>
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/privacy/</loc>
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/legal/</loc>
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/interactive-javascript-quiz/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/interactive-javascript-quiz/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/interactive-javascript-quiz/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/interactive-javascript-quiz/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/javascript-calculator/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/javascript-calculator/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/javascript-calculator/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/javascript-calculator/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/javascript-calculator/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/responsive-web-design-freecodecamp/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/responsive-web-design-freecodecamp/</loc>
+    <lastmod>2025-01</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/responsive-web-design-freecodecamp/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/responsive-web-design-freecodecamp/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/react-fundamentals/</loc>
+    <lastmod>2024-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/react-fundamentals/</loc>
+    <lastmod>2024-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/react-fundamentals/</loc>
+    <lastmod>2024-06</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/react-fundamentals/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/react-fundamentals/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/</loc>
+    <lastmod>2022-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/wedding-rsvp-fork/</loc>
+    <lastmod>2022-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/wedding-rsvp-fork/</loc>
+    <lastmod>2022-05</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/wedding-rsvp-fork/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/wedding-rsvp-fork/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/colmar-academy-website/</loc>
+    <lastmod>2020-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/colmar-academy-website/</loc>
+    <lastmod>2020-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/colmar-academy-website/</loc>
+    <lastmod>2020-11</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/colmar-academy-website/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/colmar-academy-website/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/projects/excursion-landing-page/</loc>
+    <lastmod>2020-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/projects/excursion-landing-page/</loc>
+    <lastmod>2020-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/projects/excursion-landing-page/</loc>
+    <lastmod>2020-08</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/projects/excursion-landing-page/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/projects/excursion-landing-page/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/en/labs/lab-001/</loc>
+    <lastmod>2026</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/fr/labs/lab-001/</loc>
+    <lastmod>2026</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
+  </url>
+  <url>
+    <loc>https://elisangelofreire.github.io/pt/labs/lab-001/</loc>
+    <lastmod>2026</lastmod>
+    <xhtml:link rel="alternate" hreflang="en" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="fr-FR" href="https://elisangelofreire.github.io/fr/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="pt-PT" href="https://elisangelofreire.github.io/pt/labs/lab-001/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://elisangelofreire.github.io/en/labs/lab-001/" />
   </url>
 </urlset>

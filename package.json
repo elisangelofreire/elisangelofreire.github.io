@@ -4,14 +4,25 @@
   "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "vite --port=3000 --host=0.0.0.0",
-    "build": "vite build",
+    "content:build": "node scripts/generate-content.mjs",
+    "dev": "node scripts/generate-content.mjs && vite --port=3000 --host=0.0.0.0",
+    "build": "node scripts/generate-content.mjs && vite build",
     "preview": "vite preview",
-    "clean": "rm -rf dist",
+    "clean": "rm -rf dist en/blog en/projects en/labs fr/blog fr/projects fr/labs pt/blog pt/projects pt/labs src/data/generated",
+    "translate:dry-run": "node scripts/translate-content.mjs --dry-run",
+    "translate:missing": "node scripts/translate-content.mjs --run",
+    "translate:check": "node scripts/translate-content.mjs --check-outdated",
+    "translate:validate": "node scripts/translate-content.mjs --validate",
+    "seo:validate": "node scripts/validate-seo.mjs",
+    "test:security": "node scripts/test-security-guards.mjs",
+    "typecheck": "tsc --noEmit",
     "lint": "tsc --noEmit"
   },
   "devDependencies": {
+    "@google/genai": "^3.12.0",
     "esbuild": "^0.25.0",
+    "gray-matter": "^4.0.3",
+    "markdown-it": "^15.3.0",
     "typescript": "~5.8.2",
     "vite": "^6.2.3"
   }

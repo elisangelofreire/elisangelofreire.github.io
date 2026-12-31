@@ -13,7 +13,20 @@
     "githubProfile": "Ver perfil no GitHub",
     "linkedinProfile": "Ver perfil no LinkedIn",
     "credlyProfile": "Ver credenciais no Credly",
-    "sharePortfolio": "Partilhar este portefólio"
+    "sharePortfolio": "Partilhar este portefólio",
+    "opensInNewTab": "abre num novo separador",
+    "languageChanged": "Idioma alterado para português.",
+    "requiredFieldNote": "Os campos assinalados com * são obrigatórios.",
+    "scrollableTable": "Tabela de dados com deslocação horizontal",
+    "scrollableCode": "Bloco de código com deslocação horizontal",
+    "resultsProjects": "{count} projetos apresentados.",
+    "resultsProjectsSingle": "1 projeto apresentado.",
+    "resultsLabs": "{count} laboratórios apresentados.",
+    "resultsLabsSingle": "1 laboratório apresentado.",
+    "resultsCerts": "{count} certificações apresentadas.",
+    "resultsCertsSingle": "1 certificação apresentada.",
+    "resultsArticles": "{count} artigos apresentados.",
+    "resultsArticlesSingle": "1 artigo apresentado."
   },
   "profile": {
     "positioning": "Analista de Cibersegurança em Formação",
@@ -32,7 +45,7 @@
     "contact": "Contacto"
   },
   "actions": {
-    "downloadCv": "Obter CV",
+    "downloadCv": "Ver CV",
     "explorePortfolio": "Explorar Portefólio",
     "viewGitHub": "Ver GitHub",
     "contactMe": "Contactar",
@@ -129,8 +142,6 @@
     "title": "Competências Técnicas e Transferíveis",
     "subtitle": "Organizadas por domínio com níveis baseados em evidências reais — sem barras arbitrárias de percentagem.",
     "evidenceLabel": "Evidência associada:",
-    "viewCertificate": "Ver Certificado",
-    "certifiedLabel": "Certificado",
     "levels": {
       "learning": "Em aprendizagem",
       "foundational": "Fundamental",
@@ -204,7 +215,9 @@
       "repoId": "Repo",
       "github": "Repositório GitHub ↗",
       "liveDemo": "Demo Online ↗",
-      "caseStudy": "Caso de Estudo"
+      "caseStudy": "Caso de Estudo",
+      "viewCaseStudy": "Ver Caso de Estudo →",
+      "quickView": "Pré-visualização"
     },
     "emptyState": "Nenhum projeto publicado corresponde aos filtros selecionados.",
     "roadmapHeading": "Roteiro de Projetos Futuros (Planeados — Ainda Não Publicados)",
@@ -255,7 +268,8 @@
       "results": "Resultados",
       "lessons": "Lições Aprendidas",
       "relatedSkills": "Competências Relacionadas",
-      "github": "Ver Repositório do Lab ↗"
+      "github": "Ver Repositório do Lab ↗",
+      "viewLab": "Ver Laboratório →"
     },
     "emptyState": "Ainda não existem laboratórios publicados nesta categoria."
   },
@@ -296,40 +310,11 @@
       "in-progress": "Em curso",
       "planned": "Planeado"
     },
-    "fields": {
-      "issuer": "Entidade Emissora",
-      "platform": "Plataforma",
-      "completedDate": "Conclusão",
-      "expirationDate": "Validade",
-      "level": "Nível",
-      "skills": "Competências",
-      "status": "Estado"
-    },
     "actions": {
       "viewCertificate": "Ver Certificado ↗",
       "verifyCredential": "Verificar Credencial ↗"
     },
-    "hoverHint": "Passe o cursor para ampliar no computador ou clique para abrir o visualizador",
-    "imageAlt": "Documento de certificado para",
-    "certificateIconLabel": "Registo de qualificação verificado",
-    "inProgressNotice": "Formação em curso — certificado ainda não atribuído.",
     "emptyState": "Nenhuma certificação corresponde aos filtros selecionados.",
-    "lightbox": {
-      "title": "Visualizador de Certificados",
-      "close": "Fechar visualizador de certificados",
-      "zoomIn": "Aumentar zoom",
-      "zoomOut": "Reduzir zoom",
-      "resetZoom": "Repor zoom",
-      "fullscreen": "Ecrã inteiro",
-      "exitFullscreen": "Sair do ecrã inteiro",
-      "prevCert": "Certificado anterior",
-      "nextCert": "Próximo certificado",
-      "prevImage": "Imagem anterior",
-      "nextImage": "Próxima imagem",
-      "imageOf": "Imagem {current} de {total}",
-      "keyboardHint": "Teclas: Esc fechar · ←/→ navegar · +/- zoom · 0 repor",
-      "fallbackNotice": "Não foi possível carregar a imagem do certificado."
-    },
     "privacyNote": "Apenas são apresentadas qualificações públicas verificadas e metas públicas. Notas privadas, pontuações e registos de candidaturas permanecem fora do site."
   },
   "experience": {
@@ -340,7 +325,6 @@
     "cefrSubheading": "Detalhe de Proficiência (QECR)",
     "languagesNote": "Resumo alinhado com o Quadro Europeu Comum de Referência para as Línguas (A1–C2) e certificações linguísticas concluídas.",
     "certifiedBadge": "Certificado CLOE",
-    "viewCertificate": "Ver Certificado",
     "table": {
       "language": "Língua",
       "listening": "Compreensão oral",
@@ -370,7 +354,9 @@
     "readArticle": "Ler artigo →",
     "tocHeading": "Índice",
     "relatedProjectsHeading": "Projetos Relacionados",
-    "referencesHeading": "Referências"
+    "referencesHeading": "Referências",
+    "rssLabel": "Feed RSS",
+    "rssTitle": "Subscrever o feed RSS do blog técnico"
   },
   "contact": {
     "kicker": "10 · Comunicação Direta",
@@ -416,9 +402,9 @@
     "versionLabel": "Idioma do CV:",
     "enVersion": "CV Inglês",
     "frVersion": "CV Francês",
-    "requestPdf": "Solicitar Acesso ao PDF",
+    "requestPdf": "Solicitar PDF",
     "downloadPdf": "Transferir PDF Oficial",
-    "printBlockedToast": "A impressão direta está desativada. Utilize «Solicitar Acesso ao PDF» para pedir o ficheiro oficial.",
+    "printBlockedToast": "A impressão direta está desativada para a pré-visualização do CV. Utilize «Solicitar PDF» para pedir o ficheiro oficial.",
     "printBlockedTitle": "Documento Protegido — Autorização Necessária",
     "printBlockedText": "A impressão ou gravação direta desta pré-visualização está desativada. Solicite acesso autorizado ao PDF oficial (Inglês ou Francês) através de elisfreire1@gmail.com.",
     "privacyFooter": "Pré-visualização apenas de leitura (telefone e data de nascimento omitidos). As versões oficiais em PDF (Inglês e Francês) são partilhadas mediante autorização.",
@@ -434,7 +420,14 @@
       "copyRequest": "Copiar Pedido",
       "validationError": "Por favor, indique o seu nome e organização ou função.",
       "readyFeedback": "Pedido de acesso preparado para elisfreire1@gmail.com.",
-      "copiedToast": "Texto do pedido de acesso copiado."
+      "copiedToast": "Texto do pedido de acesso copiado.",
+      "email": {
+        "langEn": "Inglês (EN)",
+        "langFr": "Francês (FR)",
+        "fallbackName": "Recrutador",
+        "subjectTemplate": "Pedido de acesso ao CV em PDF ({lang}) — {name}",
+        "bodyTemplate": "Olá Elisângelo,\n\nGostaria de solicitar acesso autorizado ao seu CV oficial em formato PDF ({lang}).\n\nNome: {name}\nOrganização / Função: {org}\n\nObrigado."
+      }
     }
   },
   "shareModal": {
@@ -450,7 +443,9 @@
   "footer": {
     "subtitle": "Analista de Cibersegurança em Formação · Operações de Segurança · Linux · Segurança na Cloud Azure",
     "backToTop": "Voltar ao topo",
-    "security": "Política de Segurança"
+    "security": "Política de Segurança",
+    "privacy": "Política de Privacidade",
+    "legal": "Aviso Legal"
   },
   "pages": {
     "backToHome": "← Voltar ao portefólio",
@@ -469,6 +464,199 @@
       "fallbackNotice": "Este artigo encontra-se atualmente apresentado no idioma original enquanto a versão em português europeu é revista ou gerada.",
       "machineTranslatedNotice": "Traduzido automaticamente a partir do artigo original, preservando blocos de código e terminologia técnica.",
       "reviewedNotice": "Tradução revista e aprovada."
+    },
+    "viewAll": {
+      "projects": "Ver todos os projetos →",
+      "labs": "Ver todos os laboratórios →",
+      "blog": "Ver todos os artigos →",
+      "cv": "Abrir página do CV →"
+    },
+    "directory": {
+      "blog": {
+        "pageTitle": "Blog Técnico — Elisângelo Freire | Cibersegurança e Segurança Azure",
+        "metaDescription": "Diretório de artigos técnicos sobre laboratórios de cibersegurança, segurança Linux, segurança na Cloud Microsoft Azure e transição de carreira.",
+        "breadcrumb": "Blog Técnico"
+      },
+      "projects": {
+        "pageTitle": "Portefólio Técnico — Elisângelo Freire | Projetos e Casos de Estudo",
+        "metaDescription": "Diretório completo de repositórios públicos, bases de desenvolvimento web e futuros projetos de cibersegurança e segurança na Cloud Azure.",
+        "breadcrumb": "Portefólio Técnico"
+      },
+      "labs": {
+        "pageTitle": "Laboratórios de Cibersegurança — Elisângelo Freire | Wazuh SIEM e Linux",
+        "metaDescription": "Laboratórios práticos documentados em casa, incluindo Wazuh SIEM em contentores, Linux auditd e análise de incidentes.",
+        "breadcrumb": "Laboratórios de Cibersegurança"
+      },
+      "cv": {
+        "pageTitle": "Curriculum Vitae — Elisângelo Afonseca Freire | Analista de Cibersegurança em Formação",
+        "metaDescription": "Pré-visualização protegida do CV em inglês e francês de Elisângelo Afonseca Freire — Analista de Cibersegurança em Formação, SOC, Linux e Azure.",
+        "breadcrumb": "Curriculum Vitae",
+        "kicker": "Curriculum Vitae · Pré-visualização Web Protegida",
+        "subtitle": "Pré-visualização apenas de leitura em inglês e francês (telefone e data de nascimento omitidos). Solicite acesso autorizado para o ficheiro PDF oficial."
+      },
+      "privacy": {
+        "pageTitle": "Política de Privacidade — Elisângelo Freire | Portefólio Estático",
+        "metaDescription": "Aviso de privacidade deste portefólio estático: alojamento GitHub Pages, preferências em localStorage, tipos de letra locais, formulários mailto e ligações externas.",
+        "breadcrumb": "Política de Privacidade",
+        "kicker": "Transparência · Minimização de Dados",
+        "subtitle": "Descrição factual da forma como este portefólio estático trata registos técnicos de alojamento, preferências locais do navegador, contactos e ligações externas."
+      },
+      "legal": {
+        "pageTitle": "Aviso Legal — Elisângelo Freire | Editor, Alojamento e Licenças",
+        "metaDescription": "Aviso legal, informações de alojamento estático, propriedade intelectual e licenças de tipos de letra open source do portefólio de Elisângelo Afonseca Freire.",
+        "breadcrumb": "Aviso Legal",
+        "kicker": "Informações de Publicação · Licenças Open Source",
+        "subtitle": "Identificação do editor, prestador de alojamento estático, propriedade intelectual e licenças dos tipos de letra alojados localmente."
+      }
+    }
+  },
+  "privacyPage": {
+    "sections": [
+      {
+        "title": "1. Arquitetura estática e ausência de rastreamento",
+        "paragraphs": [
+          "Este sítio web é um portefólio profissional estático publicado por Elisângelo Afonseca Freire. Funciona sem servidor de aplicação backend, sem base de dados de visitantes e sem contas de utilizador.",
+          "Não são carregados quaisquer rastreadores publicitários, scripts de análise comportamental, píxeis de seguimento ou SDKs de marketing de terceiros."
+        ]
+      },
+      {
+        "title": "2. Cookies e armazenamento local no navegador",
+        "paragraphs": [
+          "Este sítio web não define quaisquer cookies HTTP ou JavaScript e não utiliza sessionStorage nem IndexedDB."
+        ],
+        "items": [
+          "eaf_portfolio_theme (localStorage): guarda apenas a sua preferência de modo claro ou escuro localmente no navegador.",
+          "eaf_portfolio_lang (localStorage): guarda apenas o idioma da interface selecionado (en, fr ou pt) localmente no navegador."
+        ],
+        "footer": "Estes dois registos permanecem exclusivamente no seu dispositivo, nunca são transmitidos a terceiros e podem ser removidos em qualquer momento nas definições do navegador."
+      },
+      {
+        "title": "3. Alojamento estático e registos técnicos do servidor",
+        "paragraphs": [
+          "Este portefólio foi concebido para alojamento estático no GitHub Pages (operado pela GitHub, Inc.). Ao aceder a uma página, a infraestrutura da GitHub processa automaticamente dados técnicos padrão de ligação (como endereço IP, data/hora, URL solicitado e agente de utilizador) para fornecer ficheiros estáticos e assegurar a disponibilidade e segurança do serviço.",
+          "O titular do sítio não tem acesso direto aos registos de endereços IP em bruto do GitHub Pages. Consulte a Declaração de Privacidade oficial da GitHub para obter mais detalhes."
+        ],
+        "links": [
+          {
+            "label": "Declaração de Privacidade da GitHub",
+            "href": "https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement"
+          }
+        ]
+      },
+      {
+        "title": "4. Tipos de letra alojados localmente e recursos próprios",
+        "paragraphs": [
+          "Toda a tipografia do sítio (Inter e JetBrains Mono em formato WOFF2), folhas de estilo, ícones e imagens são alojados localmente no pacote estático.",
+          "O carregamento de uma página não efetua pedidos automáticos a terceiros como Google Fonts ou redes de rastreamento externas."
+        ]
+      },
+      {
+        "title": "5. Formulário de contacto e pedido de acesso ao CV",
+        "paragraphs": [
+          "O formulário de contacto e o formulário de pedido de acesso ao CV em PDF funcionam exclusivamente no seu navegador, preparando um rascunho mailto: no seu próprio cliente de correio eletrónico.",
+          "Nenhum dado introduzido nos formulários é enviado para um servidor web nem armazenado por este sítio. Caso opte por enviar um e-mail para elisfreire1@gmail.com, a mensagem e o endereço serão utilizados apenas para responder ao seu contacto profissional."
+        ]
+      },
+      {
+        "title": "6. Ligações externas e plataformas de terceiros",
+        "paragraphs": [
+          "Este portefólio inclui ligações para sítios externos, como GitHub, LinkedIn, Credly, plataformas de formação, entidades certificadoras e referências técnicas. Ao seguir uma ligação externa, o tratamento de dados passa a reger-se exclusivamente pela política de privacidade da plataforma de destino."
+        ]
+      },
+      {
+        "title": "7. Contacto e pedidos de esclarecimento",
+        "paragraphs": [
+          "Para qualquer questão relacionada com correspondência eletrónica voluntária ou tratamento de dados associados a este portefólio, pode contactar Elisângelo Afonseca Freire através de elisfreire1@gmail.com."
+        ],
+        "links": [
+          {
+            "label": "Consultar Aviso Legal",
+            "href": "../legal/",
+            "internal": true
+          }
+        ]
+      }
+    ],
+    "ownerConfirmation": {
+      "title": "Pontos a confirmar pelo titular antes da publicação pública",
+      "paragraphs": [
+        "Esta página descreve o funcionamento técnico verificado do código estático e não constitui aconselhamento jurídico nem certificação de conformidade legal. Antes do lançamento público, o titular deverá confirmar:"
+      ],
+      "items": [
+        "Confirmar os dados finais de alojamento e registo de domínio caso migre do GitHub Pages para um domínio próprio (ex.: elisangelofreire.com) ou serviço CDN/proxy.",
+        "Definir e confirmar o prazo de conservação das mensagens profissionais ou de recrutamento recebidas voluntariamente em elisfreire1@gmail.com.",
+        "Verificar se existem requisitos adicionais aplicáveis ao seu enquadramento profissional em França / na União Europeia."
+      ]
+    }
+  },
+  "legalPage": {
+    "sections": [
+      {
+        "title": "1. Editor do sítio",
+        "paragraphs": [
+          "Editor: Elisângelo Afonseca Freire (portefólio profissional pessoal de caráter não comercial).",
+          "Localização geral: Marselha, França.",
+          "Correio eletrónico de contacto: elisfreire1@gmail.com."
+        ],
+        "footer": "Por razões de privacidade e segurança pessoal, a morada residencial e o número de telefone pessoal são intencionalmente omitidos das páginas públicas."
+      },
+      {
+        "title": "2. Prestador de alojamento",
+        "paragraphs": [
+          "Infraestrutura de alojamento estático: GitHub Pages, prestado pela GitHub, Inc. (88 Colin P Kelly Jr St, San Francisco, CA 94107, Estados Unidos).",
+          "Sítio web: https://pages.github.com/"
+        ],
+        "links": [
+          {
+            "label": "Documentação GitHub Pages",
+            "href": "https://pages.github.com/"
+          }
+        ]
+      },
+      {
+        "title": "3. Propriedade intelectual e licenças de tipos de letra",
+        "paragraphs": [
+          "Salvo indicação em contrário, os textos originais, casos de estudo, relatórios de laboratórios e apresentação editorial pertencem a Elisângelo Afonseca Freire. As marcas, plataformas e certificações referidas pertencem aos respetivos titulares.",
+          "Este portefólio aloja localmente os seguintes tipos de letra open source sob a licença SIL Open Font License 1.1:"
+        ],
+        "links": [
+          {
+            "label": "Inter — Licença SIL Open Font License 1.1",
+            "href": "../fonts/LICENSE-Inter-OFL.txt",
+            "internal": true
+          },
+          {
+            "label": "JetBrains Mono — Licença SIL Open Font License 1.1",
+            "href": "../fonts/LICENSE-JetBrains-Mono-OFL.txt",
+            "internal": true
+          }
+        ]
+      },
+      {
+        "title": "4. Documentação técnica e ligações externas",
+        "paragraphs": [
+          "As notas de laboratórios de cibersegurança, configurações defensivas e artigos técnicos destinam-se exclusivamente a fins educativos, defensivos e de documentação profissional.",
+          "As ligações externas (repositórios GitHub, LinkedIn, Credly e plataformas de certificação) são fornecidas apenas para referência; o editor não controla conteúdos de terceiros."
+        ],
+        "links": [
+          {
+            "label": "Consultar Política de Privacidade",
+            "href": "../privacy/",
+            "internal": true
+          }
+        ]
+      }
+    ],
+    "ownerConfirmation": {
+      "title": "Pontos a confirmar pelo titular antes da publicação pública",
+      "paragraphs": [
+        "Não foi inventada qualquer morada pessoal, número de registo comercial ou declaração de conformidade legal nesta página. Antes da publicação pública, o titular deverá verificar:"
+      ],
+      "items": [
+        "Confirmar se o sítio permanece estritamente um portefólio pessoal não profissional ao abrigo da lei francesa n.º 2004-575 (LCEN, artigo 6.º) — em caso de atividade comercial ou independente, deverão ser adicionados pelo titular os identificadores legais aplicáveis.",
+        "Confirmar que os seus dados de identificação pessoal se encontram corretamente registados junto do prestador de alojamento, conforme aplicável a sítios pessoais em França.",
+        "Atualizar os dados do prestador de alojamento e do registo de domínio caso migre para elisangelofreire.com ou outro fornecedor."
+      ]
     }
   }
 }

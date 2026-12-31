@@ -1,0 +1,62 @@
+/* ==========================================================================
+   Page Shell, Workspace & Section Layout
+   ========================================================================== */
+.app-shell {
+  display: flex;
+  min-height: 100vh;
+  width: 100%;
+}
+
+.workspace {
+  flex: 1;
+  min-width: 0;
+  margin-left: var(--sidebar-width);
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+.main-content {
+  flex: 1;
+}
+
+.section {
+  padding: 4rem 0;
+  scroll-margin-top: var(--topbar-height);
+}
+
+.section-alt {
+  background-color: var(--bg-alt);
+  border-top: 1px solid var(--border-subtle);
+  border-bottom: 1px solid var(--border-subtle);
+}
+
+.container {
+  width: 100%;
+  max-width: var(--container-max);
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.section-head {
+  margin-bottom: 2.1rem;
+  max-width: 68ch;
+}
+
+.section-head--with-action {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.section-view-all {
+  white-space: nowrap;
+  flex-shrink: 0;
+  margin-bottom: 0.2rem;
+}
+
+.directory-section {
+  padding-top: 2.5rem;
+}

@@ -34,17 +34,13 @@
       "credentialNumber": "",
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "certificates/languages/cloe-french-b1.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["french-b1-cloe"],
       "summary": {
         "en": "Completed CLOE French language certification validating B1 (Intermediate) professional communication proficiency.",
         "fr": "Certification de langue française CLOE validée attestant d'un niveau B1 (Intermédiaire) en communication professionnelle.",
         "pt": "Certificação de língua francesa CLOE concluída, validando o nível B1 (Intermédio) em comunicação profissional."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-google-ai",
@@ -65,17 +61,13 @@
       "expirationDate": null,
       "credentialUrl": "https://www.credly.com/users/elisangelo-afonseca-freire",
       "certificateUrl": "",
-      "image": "certificates/ai/google-ai-professional.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["applied-ai"],
       "summary": {
         "en": "Completed professional certificate covering practical AI workflows, prompt design, critical verification, and responsible AI adoption.",
         "fr": "Certificat professionnel validé couvrant les flux de travail IA pratiques, la conception de prompts, la vérification critique et l'usage responsable de l'IA.",
         "pt": "Certificado profissional concluído sobre fluxos práticos de IA, criação de prompts, verificação crítica e utilização responsável de IA."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-google-job-ai",
@@ -96,17 +88,13 @@
       "expirationDate": null,
       "credentialUrl": "https://www.credly.com/users/elisangelo-afonseca-freire",
       "certificateUrl": "",
-      "image": "certificates/career/google-job-search-ai.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["applied-ai", "teaching-awareness"],
       "summary": {
         "en": "Completed Google course focused on structured career positioning, technical portfolio presentation, and AI-assisted job search workflows.",
         "fr": "Cours Google validé axé sur le positionnement professionnel structuré, la valorisation de portfolio et la recherche d'emploi assistée par IA.",
         "pt": "Curso Google concluído focado em posicionamento profissional estruturado, apresentação de portefólio e procura de emprego apoiada por IA."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-unicv",
@@ -127,17 +115,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "certificates/academic/unicv-degree.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["teaching-awareness"],
       "summary": {
         "en": "Academic university degree in languages, textual analysis, communication, and pedagogy supporting over nine years of teaching and academic coordination.",
         "fr": "Diplôme universitaire en langues, analyse textuelle, communication et pédagogie soutenant plus de neuf ans d'enseignement et de coordination académique.",
         "pt": "Grau académico universitário em línguas, análise textual, comunicação e pedagogia que sustentou mais de nove anos de docência e coordenação."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-iefpp",
@@ -158,17 +142,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "certificates/professional/iefpp-it-level-2.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["windows-maintenance", "network-troubleshooting"],
       "summary": {
         "en": "Vocational technical training covering Windows OS deployment, workstation maintenance, client/enterprise LAN networking, and technical English.",
         "fr": "Formation technique professionnelle couvrant l'installation Windows, la maintenance de postes, les réseaux locaux clients/entreprises et l'anglais technique.",
         "pt": "Formação técnico-profissional em instalação Windows, manutenção de computadores, redes LAN cliente/empresa e inglês técnico."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-lfs101x",
@@ -189,17 +169,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["ubuntu-linux", "javascript-bash"],
       "summary": {
         "en": "Foundational Linux architecture, system startup, graphical and CLI configuration, Bash shell scripting, and local security principles.",
         "fr": "Architecture Linux, démarrage système, configuration graphique et CLI, scripts Bash et principes de sécurité locale.",
         "pt": "Arquitetura Linux, arranque de sistema, configuração gráfica e CLI, scripting Bash e princípios de segurança local."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-js-udemy",
@@ -220,17 +196,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["javascript-bash", "html-css-web"],
       "summary": {
         "en": "Interactive browser JavaScript, DOM events, CSS integration, and introductory Node.js/Express concepts.",
         "fr": "JavaScript interactif navigateur, événements DOM, intégration CSS et introduction à Node.js/Express.",
         "pt": "JavaScript interativo no navegador, eventos DOM, integração CSS e conceitos introdutórios de Node.js/Express."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-codecademy-web",
@@ -251,17 +223,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["html-css-web", "git-github"],
       "summary": {
         "en": "Responsive design, web accessibility, static publishing with Git and GitHub Pages, and core asynchronous JavaScript concepts.",
         "fr": "Conception responsive, accessibilité web, publication statique avec Git/GitHub Pages et bases de JavaScript asynchrone.",
         "pt": "Design responsivo, acessibilidade web, publicação estática com Git/GitHub Pages e fundamentos de JavaScript assíncrono."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-flea",
@@ -282,17 +250,13 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["french-b1-cloe"],
       "summary": {
         "en": "Professional French communication training supporting workplace integration and technical collaboration in France.",
         "fr": "Formation de communication professionnelle en français soutenant l'intégration en entreprise et la collaboration technique en France.",
         "pt": "Formação de comunicação profissional em francês para integração no mercado de trabalho e colaboração técnica em França."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-google-cyber",
@@ -313,9 +277,6 @@
       "expirationDate": null,
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "certificates/cybersecurity/google-cybersecurity.webp",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["assets-threats-vulns", "soc-triage", "ubuntu-linux"],
       "currentCourse": {
         "en": "Current course: Assets, Threats, and Vulnerabilities",
@@ -327,8 +288,7 @@
         "fr": "Formation structurée couvrant les cadres de sécurité, la gestion des risques, les réseaux, Linux, SQL, les SIEM et la détection d'incidents. Aucun pourcentage global n'est affiché tant que la formation est en cours.",
         "pt": "Formação estruturada sobre normas de segurança, gestão de riscos, redes, Linux, SQL, ferramentas SIEM e deteção de incidentes. Nenhuma percentagem global é estimada enquanto o curso decorre."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-azure-planned",
@@ -354,17 +314,13 @@
       },
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["azure-cloud-security"],
       "summary": {
         "en": "Planned cloud and security foundations bridging entry-level SOC experience toward Azure Cloud Security Engineering.",
         "fr": "Socle cloud et sécurité planifié pour relier l'expérience SOC junior à l'ingénierie de sécurité cloud Azure.",
         "pt": "Base planeada de cloud e segurança para ligar a experiência SOC júnior à Engenharia de Segurança na Cloud Azure."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     },
     {
       "id": "cert-az500-planned",
@@ -390,17 +346,13 @@
       },
       "credentialUrl": "",
       "certificateUrl": "",
-      "image": "",
-      "thumbnail": "",
-      "gallery": [],
       "skills": ["azure-cloud-security"],
       "summary": {
         "en": "Long-term career milestone covering identity governance, platform protection, security operations, and data/application defense in Azure.",
         "fr": "Objectif long terme couvrant la gouvernance des identités, la protection des plateformes, les opérations de sécurité et la défense des données dans Azure.",
         "pt": "Marco de carreira a longo prazo cobrindo governação de identidades, proteção de plataformas, operações de segurança e defesa de dados no Azure."
       },
-      "published": true,
-      "imageAvailable": false
+      "published": true
     }
   ]
 }

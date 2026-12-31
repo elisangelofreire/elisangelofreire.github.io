@@ -1,0 +1,145 @@
+/* ==========================================================================
+   Base Reset & Accessibility Foundations
+   ========================================================================== */
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  font-size: 16px;
+  -webkit-text-size-adjust: 100%;
+  overflow-x: clip;
+}
+
+body {
+  margin: 0;
+  background-color: var(--bg-page);
+  color: var(--ink-primary);
+  font-family: var(--font-sans);
+  font-size: 0.96875rem;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+  overflow-x: clip;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+body.modal-open,
+body.drawer-open {
+  overflow: hidden;
+}
+
+img,
+svg {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+  color: inherit;
+}
+
+h1,
+h2,
+h3,
+h4,
+p,
+ul,
+ol,
+dl,
+dd,
+blockquote {
+  margin: 0;
+}
+
+ul,
+ol {
+  padding: 0;
+  list-style: none;
+}
+
+:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: 2px;
+}
+
+.table-wrap:focus-visible,
+.article-table-wrap:focus-visible,
+.article-pre:focus-visible {
+  outline: 2px solid var(--focus-ring);
+  outline-offset: -2px;
+}
+
+.skip-link {
+  position: absolute;
+  left: -9999px;
+  top: 0;
+  z-index: 1000;
+  padding: 0.75rem 1.25rem;
+  background: var(--color-purple-imperial);
+  color: var(--color-white);
+  font-weight: 600;
+}
+
+.skip-link:focus {
+  left: 1rem;
+  top: 1rem;
+  border-radius: var(--radius-sm);
+}
+
+@media (forced-colors: active) {
+  :focus-visible,
+  .form-field input:focus,
+  .form-field select:focus,
+  .form-field textarea:focus {
+    outline: 2px solid Highlight !important;
+    outline-offset: 2px;
+  }
+
+  .btn,
+  .filter-tab,
+  .lang-switcher,
+  .theme-toggle-btn,
+  .mobile-menu-btn,
+  .modal-close-btn,
+  .sidebar-social-btn,
+  .sidebar-close-btn,
+  .article-code-copy-btn,
+  .rss-feed-link,
+  .control-select,
+  .form-field input,
+  .form-field select,
+  .form-field textarea {
+    border: 1px solid ButtonText;
+  }
+
+  .btn-primary,
+  .filter-tab.active,
+  .lang-btn.active,
+  .sidebar-link.active {
+    border: 2px solid Highlight;
+  }
+}

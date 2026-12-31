@@ -5,13 +5,65 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <meta
     http-equiv="Content-Security-Policy"
-    content="default-src 'self'; style-src 'self' 'unsafe-inline'; img-src 'self'; object-src 'none'; base-uri 'self';"
+    content="default-src 'self'; script-src 'sha256-oCb99RGueYLddpDMVNbLU0i35qMqgxQj6mm1uX8dh4A='; style-src 'sha256-S8NSz+ORV18nR4Z93bL71pa9iiYdGHbFwhbk3sgbc2c='; img-src 'self' data:; object-src 'none'; base-uri 'self'; upgrade-insecure-requests"
   />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
   <title>404 — Page Not Found | Elisângelo Freire</title>
-  <link rel="icon" type="image/svg+xml" href="./favicon.svg" />
+  <meta name="robots" content="noindex, nofollow" />
+  <link
+    rel="icon"
+    type="image/svg+xml"
+    href="data:image/svg+xml,%3Csvg%20xmlns='http://www.w3.org/2000/svg'%20viewBox='0%200%2064%2064'%3E%3Crect%20width='64'%20height='64'%20rx='14'%20fill='%232E1065'/%3E%3Crect%20x='3'%20y='3'%20width='58'%20height='58'%20rx='11'%20fill='none'%20stroke='%23B8860B'%20stroke-width='2.5'/%3E%3Ctext%20x='32'%20y='40'%20text-anchor='middle'%20fill='%23FFFFFF'%20font-family='Inter,sans-serif'%20font-size='22'%20font-weight='800'%3EEAF%3C/text%3E%3C/svg%3E"
+  />
+  <script>(function(){try{var saved=window.localStorage.getItem("eaf_portfolio_theme");var theme=saved==="dark"||saved==="light"?saved:(window.matchMedia&&window.matchMedia("(prefers-color-scheme: dark)").matches?"dark":"light");if(theme==="dark"||theme==="light"){document.documentElement.setAttribute("data-theme",theme);document.documentElement.style.colorScheme=theme;}}catch(_e){}var host=window.location.hostname||"";var segs=window.location.pathname.split("/").filter(Boolean);var known={blog:1,projects:1,labs:1,cv:1,privacy:1,legal:1,assets:1,fonts:1,en:1,fr:1,pt:1,"404.html":1,"index.html":1};var base="/";if(host.endsWith(".github.io")&&segs.length>0&&!known[segs[0].toLowerCase()]){base="/"+segs[0]+"/";}var lang="en";try{var params=new URLSearchParams(window.location.search);var q=params.get("lang");if(q==="fr"||q==="pt"||q==="en"){lang=q;}else if(segs.indexOf("fr")!==-1){lang="fr";}else if(segs.indexOf("pt")!==-1){lang="pt";}else{var storedLang=window.localStorage.getItem("eaf_portfolio_lang");if(storedLang==="fr"||storedLang==="pt"||storedLang==="en"){lang=storedLang;}}}catch(_e2){}var copy={en:{htmlLang:"en",title:"404 — Page Not Found | Elisângelo Freire",skip:"Skip to main content",code:"HTTP 404 · RESOURCE NOT FOUND",heading:"Page not found",body:"The requested path does not exist on this portfolio. Return to the homepage or navigate directly to one of the main sections below.",dirs:"Direct Directories",projects:"Portfolio",labs:"Cybersecurity Labs",blog:"Technical Blog",cv:"Curriculum Vitae"},fr:{htmlLang:"fr",title:"404 — Page introuvable | Elisângelo Freire",skip:"Aller au contenu principal",code:"HTTP 404 · RESSOURCE INTROUVABLE",heading:"Page introuvable",body:"Le chemin demandé n'existe pas sur ce portfolio. Retournez à l'accueil ou accédez directement à l'une des sections principales ci-dessous.",dirs:"Répertoires directs",projects:"Portfolio",labs:"Laboratoires Cybersécurité",blog:"Blog technique",cv:"Curriculum Vitae"},pt:{htmlLang:"pt-PT",title:"404 — Página não encontrada | Elisângelo Freire",skip:"Saltar para o conteúdo principal",code:"HTTP 404 · RECURSO NÃO ENCONTRADO",heading:"Página não encontrada",body:"O caminho solicitado não existe neste portefólio. Regresse à página inicial ou aceda diretamente a uma das secções principais abaixo.",dirs:"Diretórios diretos",projects:"Portefólio",labs:"Laboratórios de Cibersegurança",blog:"Blogue Técnico",cv:"Curriculum Vitae"}};var c=copy[lang]||copy.en;document.documentElement.setAttribute("lang",c.htmlLang);document.title=c.title;document.addEventListener("DOMContentLoaded",function(){var map={"skip-link":c.skip,"err-code":c.code,"err-heading":c.heading,"err-body":c.body,"err-dirs":c.dirs,"dir-projects":c.projects,"dir-labs":c.labs,"dir-blog":c.blog,"dir-cv":c.cv};for(var id in map){var el=document.getElementById(id);if(el){el.textContent=map[id];}}var langSuffix=lang==="en"?"":"?lang="+lang;var links=document.querySelectorAll("a[data-site-path]");for(var i=0;i<links.length;i++){var sp=links[i].getAttribute("data-site-path")||"";var keepLang=links[i].hasAttribute("data-keep-lang");var href=base+sp+(keepLang?langSuffix:"");links[i].setAttribute("href",href);}});})();</script>
   <style>
     :root {
-      color-scheme: light;
+      color-scheme: light dark;
+      --bg: #F5F3FA;
+      --card: #FFFFFF;
+      --border: #E5E1EF;
+      --border-control: #766E8C;
+      --purple: #2E1065;
+      --purple-hover: #4C1D95;
+      --gold: #805B07;
+      --focus-ring: #805B07;
+      --ink: #18181B;
+      --ink-muted: #30343B;
+      --primary-bg: #2E1065;
+      --primary-bg-hover: #4C1D95;
+      --primary-border: #2E1065;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root:not([data-theme="light"]) {
+        --bg: #18181B;
+        --card: #22202B;
+        --border: #312D3F;
+        --border-control: #766D96;
+        --purple: #F5F3FA;
+        --purple-hover: #E2B44F;
+        --gold: #E2B44F;
+        --focus-ring: #E2B44F;
+        --ink: #F4F4F5;
+        --ink-muted: #D4D4D8;
+        --primary-bg: #4C1D95;
+        --primary-bg-hover: #5B21B6;
+        --primary-border: #8B74BD;
+      }
+    }
+    [data-theme="dark"] {
+      --bg: #18181B;
+      --card: #22202B;
+      --border: #312D3F;
+      --border-control: #766D96;
+      --purple: #F5F3FA;
+      --purple-hover: #E2B44F;
+      --gold: #E2B44F;
+      --focus-ring: #E2B44F;
+      --ink: #F4F4F5;
+      --ink-muted: #D4D4D8;
+      --primary-bg: #4C1D95;
+      --primary-bg-hover: #5B21B6;
+      --primary-border: #8B74BD;
     }
     * { box-sizing: border-box; }
     body {
@@ -19,85 +71,142 @@
       min-height: 100vh;
       display: grid;
       place-items: center;
-      padding: 2rem;
-      background: #F5F3FA;
-      color: #18181B;
+      padding: 1.5rem;
+      background: var(--bg);
+      color: var(--ink);
       font-family: Inter, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+    .skip-link {
+      position: fixed;
+      top: -100px;
+      left: 1rem;
+      z-index: 100;
+      background: var(--primary-bg);
+      color: #FFFFFF;
+      padding: 0.6rem 1rem;
+      border: 2px solid var(--focus-ring);
+      border-radius: 6px;
+      font-size: 0.875rem;
+      font-weight: 600;
+      text-decoration: none;
+    }
+    .skip-link:focus {
+      top: 1rem;
     }
     main {
       width: 100%;
-      max-width: 520px;
-      background: #FFFFFF;
-      border: 1px solid #E5E1EF;
-      border-top: 4px solid #2E1065;
+      max-width: 560px;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-top: 4px solid var(--primary-border);
       border-radius: 12px;
       padding: 2.25rem;
-      box-shadow: 0 8px 24px rgba(46, 16, 101, 0.08);
+      box-shadow: 0 8px 24px rgba(24, 16, 48, 0.14);
     }
     .code {
       margin: 0;
       font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
       font-size: 0.85rem;
       font-weight: 700;
-      color: #805B07;
+      color: var(--gold);
     }
     h1 {
       margin: 0.5rem 0 0.75rem;
       font-size: 1.75rem;
-      color: #2E1065;
+      color: var(--purple);
       line-height: 1.2;
     }
     p {
-      margin: 0 0 1.5rem;
-      color: #30343B;
+      margin: 0 0 1.25rem;
+      color: var(--ink-muted);
       line-height: 1.6;
       font-size: 0.95rem;
+    }
+    .section-label {
+      margin: 1.25rem 0 0.55rem;
+      font-size: 0.76rem;
+      font-weight: 700;
+      letter-spacing: 0.04em;
+      text-transform: uppercase;
+      color: var(--gold);
     }
     .actions {
       display: flex;
       flex-wrap: wrap;
-      gap: 0.65rem;
+      gap: 0.6rem;
     }
-    a {
+    a.btn {
       display: inline-flex;
       align-items: center;
       justify-content: center;
       min-height: 40px;
-      padding: 0.5rem 1.1rem;
+      padding: 0.5rem 1rem;
       border-radius: 6px;
-      font-size: 0.875rem;
+      font-size: 0.86rem;
       font-weight: 600;
       text-decoration: none;
+      line-height: 1.25;
+      text-align: center;
+    }
+    a:focus-visible {
+      outline: 2px solid var(--focus-ring);
+      outline-offset: 2px;
     }
     .btn-primary {
-      background: #2E1065;
+      background: var(--primary-bg);
       color: #FFFFFF;
+      border: 1px solid var(--primary-border);
     }
     .btn-primary:hover {
-      background: #4C1D95;
+      background: var(--primary-bg-hover);
     }
     .btn-secondary {
-      background: #FFFFFF;
-      color: #2E1065;
-      border: 1px solid #CEC7DF;
+      background: transparent;
+      color: var(--purple);
+      border: 1px solid var(--border-control);
     }
     .btn-secondary:hover {
-      border-color: #B8860B;
+      border-color: var(--focus-ring);
+      color: var(--purple-hover);
+    }
+    @media (pointer: coarse) {
+      a.btn {
+        min-height: 44px;
+      }
+    }
+    @media (forced-colors: active) {
+      a:focus-visible {
+        outline: 2px solid Highlight;
+        outline-offset: 2px;
+      }
+      .btn-primary,
+      .btn-secondary {
+        border: 1px solid ButtonText;
+      }
     }
   </style>
 </head>
 <body>
-  <main>
-    <p class="code">HTTP 404 · RESOURCE NOT FOUND</p>
-    <h1>Page not found</h1>
-    <p>
-      The requested path does not exist on this portfolio. Return to the main page in English,
-      French, or Portuguese.
+  <a href="#main-content" id="skip-link" class="skip-link">Skip to main content</a>
+  <main id="main-content">
+    <p id="err-code" class="code">HTTP 404 · RESOURCE NOT FOUND</p>
+    <h1 id="err-heading">Page not found</h1>
+    <p id="err-body">
+      The requested path does not exist on this portfolio. Return to the homepage or navigate directly to one of the main sections below.
     </p>
+
     <div class="actions">
-      <a href="./" class="btn-primary">Return Home (EN)</a>
-      <a href="./?lang=fr" class="btn-secondary">Accueil (FR)</a>
-      <a href="./?lang=pt" class="btn-secondary">Início (PT)</a>
+      <a href="/" data-site-path="" lang="en" class="btn btn-primary">Return Home (EN)</a>
+      <a href="/?lang=fr" data-site-path="?lang=fr" lang="fr" class="btn btn-secondary">Accueil (FR)</a>
+      <a href="/?lang=pt" data-site-path="?lang=pt" lang="pt-PT" class="btn btn-secondary">Início (PT)</a>
+    </div>
+
+    <p id="err-dirs" class="section-label">Direct Directories</p>
+    <div class="actions">
+      <a id="dir-projects" href="/projects/" data-site-path="projects/" data-keep-lang class="btn btn-secondary">Portfolio</a>
+      <a id="dir-labs" href="/labs/" data-site-path="labs/" data-keep-lang class="btn btn-secondary">Cybersecurity Labs</a>
+      <a id="dir-blog" href="/blog/" data-site-path="blog/" data-keep-lang class="btn btn-secondary">Technical Blog</a>
+      <a id="dir-cv" href="/cv/" data-site-path="cv/" data-keep-lang class="btn btn-secondary">Curriculum Vitae</a>
     </div>
   </main>
 </body>
